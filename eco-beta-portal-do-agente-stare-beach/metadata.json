@@ -1,0 +1,6 @@
+{
+  "name": "Eco beta — Portal do Agente",
+  "description": "Portal operacional para agentes de coleta e validação da ECO BETA no programa Stare Beach e Stare School Luanda 2026/7.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_MICROSOFT_COPILOT"]
+}

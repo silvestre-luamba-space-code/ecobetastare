@@ -1,0 +1,6 @@
+{
+  "name": "Eco beta NET",
+  "description": "Portal administrativo Eco beta NET para gestão de utilizadores, agentes de coleta, validações de reciclagem, pagamentos manuais e catálogo do Market.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_MICROSOFT_COPILOT"]
+}

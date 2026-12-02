@@ -1,0 +1,1319 @@
+import React from "react";
+import styled from "styled-components";
+
+const StyledMeuhistricodetalhesdospontosquevaiaosaquespan01 = styled.span`
+  color: #181C2E;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledMeuhistricodetalhesdospontosquevaiaosaquespan02 = styled.span`
+  color: #181C2E;
+  font-size: 10px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledMeuHistricoDetalhesdospontosquevaiaosaque = styled.p`
+  left: 24px;
+  top: 184px;
+  position: absolute;
+`;
+
+const StyledRectangle4154 = styled.div`
+  width: 60px;
+  height: 60px;
+  left: 24px;
+  top: 233px;
+  position: absolute;
+  background: #98A8B8;
+  border-radius: 8px;
+`;
+
+const StyledLine1694 = styled.div`
+  width: 327px;
+  height: 0px;
+  left: 24px;
+  top: 217px;
+  position: absolute;
+  outline: 1px #EEF2F6 solid;
+  outline-offset: -0.50px;
+`;
+
+const StyledNamespan01 = styled.span`
+  color: #181C2E;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledNamespan02 = styled.span`
+  color: #059C6A;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledName = styled.p`
+  left: 98px;
+  top: 241px;
+  position: absolute;
+`;
+
+const Styled1000000ptsspan01 = styled.span`
+  color: #0097B2;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const Styled1000000ptsspan02 = styled.span`
+  color: #181C2E;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledLine1695 = styled.div`
+  width: 16px;
+  height: 0px;
+  transform: rotate(90deg);
+  transform-origin: top left;
+  outline: 1px #CACCDA solid;
+  outline-offset: -0.50px;
+`;
+
+const Styled13julh1230span = styled.span`
+  color: #6B6E82;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  text-transform: uppercase;
+  word-wrap: break-word;
+`;
+
+const StyledEllipse110 = styled.div`
+  width: 4px;
+  height: 4px;
+  background: #6B6E82;
+  border-radius: 9999px;
+`;
+
+const Styled1000kgspan = styled.span`
+  color: #6B6E82;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledRectangle = styled.div`
+  width: 139px;
+  height: 38px;
+  left: 0px;
+  top: 0px;
+  position: absolute;
+  border-radius: 8px;
+  outline: 1px #A03BB1 solid;
+  outline-offset: -0.50px;
+`;
+
+const StyledTextspan = styled.span`
+  color: #A03BB1;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledText = styled.p`
+  left: 20px;
+  top: 12px;
+  position: absolute;
+  text-align: center;
+`;
+
+const StyledLine1696 = styled.div`
+  width: 16px;
+  height: 0px;
+  left: 204px;
+  top: 293px;
+  position: absolute;
+  transform: rotate(90deg);
+  transform-origin: top left;
+  outline: 1px #CACCDA solid;
+  outline-offset: -0.50px;
+`;
+
+const Styled500000kzsspan01 = styled.span`
+  color: #0097B2;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const Styled500000kzsspan02 = styled.span`
+  color: #181C2E;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const Styled500000Kzs = styled.p`
+  left: 99px;
+  top: 293px;
+  position: absolute;
+`;
+
+const Styled13julh123001span = styled.span`
+  color: #6B6E82;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  text-transform: uppercase;
+  word-wrap: break-word;
+`;
+
+const StyledEllipse11001 = styled.div`
+  width: 4px;
+  height: 4px;
+  background: #6B6E82;
+  border-radius: 9999px;
+`;
+
+const Styled1000kg01span = styled.span`
+  color: #6B6E82;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledRectangle01 = styled.div`
+  width: 139px;
+  height: 38px;
+  left: 0px;
+  top: 0px;
+  position: absolute;
+  border-radius: 8px;
+  outline: 1px #FB4A59 solid;
+  outline-offset: -0.50px;
+`;
+
+const StyledText01span = styled.span`
+  color: #FB4A59;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledText01 = styled.p`
+  left: 39px;
+  top: 12px;
+  position: absolute;
+  text-align: center;
+`;
+
+const StyledSaquespan = styled.span`
+  color: #0097B2;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledSAQUE = styled.p`
+  left: 254px;
+  top: 122px;
+  position: absolute;
+  text-align: center;
+`;
+
+const StyledLine4 = styled.div`
+  width: 375px;
+  height: 0px;
+  left: 0px;
+  top: 155px;
+  position: absolute;
+  opacity: 0.50;
+  outline: 1px #CED7DF solid;
+  outline-offset: -0.50px;
+`;
+
+const StyledLine5 = styled.div`
+  width: 146px;
+  height: 0px;
+  left: 204px;
+  top: 155px;
+  position: absolute;
+  background: #0097B2;
+  outline: 2px #0097B2 solid;
+  outline-offset: -1px;
+`;
+
+const Styled656775001span = styled.span`
+  color: #6B6E82;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 400;
+  text-decoration: underline;
+  word-wrap: break-word;
+`;
+
+const Styled656775001 = styled.p`
+  left: 247px;
+  top: 245px;
+  position: absolute;
+  text-align: right;
+`;
+
+const StyledRectangle415401 = styled.div`
+  width: 60px;
+  height: 60px;
+  left: 18px;
+  top: 395px;
+  position: absolute;
+  background: #98A8B8;
+  border-radius: 8px;
+`;
+
+const StyledLine169401 = styled.div`
+  width: 327px;
+  height: 0px;
+  left: 18px;
+  top: 379px;
+  position: absolute;
+  outline: 1px #EEF2F6 solid;
+  outline-offset: -0.50px;
+`;
+
+const StyledName01span01 = styled.span`
+  color: #181C2E;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledName01span02 = styled.span`
+  color: #059C6A;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledName01 = styled.p`
+  left: 83px;
+  top: 387px;
+  position: absolute;
+`;
+
+const Styled1000000pts01span01 = styled.span`
+  color: #0097B2;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const Styled1000000pts01span02 = styled.span`
+  color: #181C2E;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledLine169501 = styled.div`
+  width: 16px;
+  height: 0px;
+  transform: rotate(90deg);
+  transform-origin: top left;
+  outline: 1px #CACCDA solid;
+  outline-offset: -0.50px;
+`;
+
+const Styled19julh730span = styled.span`
+  color: #6B6E82;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  text-transform: uppercase;
+  word-wrap: break-word;
+`;
+
+const StyledEllipse11002 = styled.div`
+  width: 4px;
+  height: 4px;
+  background: #6B6E82;
+  border-radius: 9999px;
+`;
+
+const Styled667kgspan = styled.span`
+  color: #6B6E82;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledRectangle02 = styled.div`
+  width: 139px;
+  height: 38px;
+  left: 0px;
+  top: 0px;
+  position: absolute;
+  border-radius: 8px;
+  outline: 1px #A03BB1 solid;
+  outline-offset: -0.50px;
+`;
+
+const StyledText02span = styled.span`
+  color: #A03BB1;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledText02 = styled.p`
+  left: 20px;
+  top: 12px;
+  position: absolute;
+  text-align: center;
+`;
+
+const StyledLine1697 = styled.div`
+  width: 16px;
+  height: 0px;
+  left: 198px;
+  top: 455px;
+  position: absolute;
+  transform: rotate(90deg);
+  transform-origin: top left;
+  outline: 1px #CACCDA solid;
+  outline-offset: -0.50px;
+`;
+
+const Styled500000kzs01span01 = styled.span`
+  color: #0097B2;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const Styled500000kzs01span02 = styled.span`
+  color: #181C2E;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const Styled500000Kzs01 = styled.p`
+  left: 93px;
+  top: 455px;
+  position: absolute;
+`;
+
+const Styled19julh1630span = styled.span`
+  color: #6B6E82;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  text-transform: uppercase;
+  word-wrap: break-word;
+`;
+
+const StyledEllipse11003 = styled.div`
+  width: 4px;
+  height: 4px;
+  background: #6B6E82;
+  border-radius: 9999px;
+`;
+
+const Styled667kg01span = styled.span`
+  color: #6B6E82;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledRectangle03 = styled.div`
+  width: 139px;
+  height: 38px;
+  left: 0px;
+  top: 0px;
+  position: absolute;
+  border-radius: 8px;
+  outline: 1px #FB4A59 solid;
+  outline-offset: -0.50px;
+`;
+
+const StyledText03span = styled.span`
+  color: #FB4A59;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledText03 = styled.p`
+  left: 39px;
+  top: 12px;
+  position: absolute;
+  text-align: center;
+`;
+
+const Styled656775111span = styled.span`
+  color: #6B6E82;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 400;
+  text-decoration: underline;
+  word-wrap: break-word;
+`;
+
+const Styled656775111 = styled.p`
+  left: 241px;
+  top: 407px;
+  position: absolute;
+  text-align: right;
+`;
+
+const StyledRectangle415402 = styled.div`
+  width: 60px;
+  height: 60px;
+  left: 18px;
+  top: 549px;
+  position: absolute;
+  background: #98A8B8;
+  border-radius: 8px;
+`;
+
+const StyledLine169402 = styled.div`
+  width: 327px;
+  height: 0px;
+  left: 18px;
+  top: 533px;
+  position: absolute;
+  outline: 1px #EEF2F6 solid;
+  outline-offset: -0.50px;
+`;
+
+const StyledName02span01 = styled.span`
+  color: #181C2E;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledName02span02 = styled.span`
+  color: #059C6A;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledName02 = styled.p`
+  left: 82px;
+  top: 541px;
+  position: absolute;
+`;
+
+const Styled1000000pts02span01 = styled.span`
+  color: #0097B2;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const Styled1000000pts02span02 = styled.span`
+  color: #181C2E;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledLine169502 = styled.div`
+  width: 16px;
+  height: 0px;
+  transform: rotate(90deg);
+  transform-origin: top left;
+  outline: 1px #CACCDA solid;
+  outline-offset: -0.50px;
+`;
+
+const Styled13julh1530span = styled.span`
+  color: #6B6E82;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  text-transform: uppercase;
+  word-wrap: break-word;
+`;
+
+const StyledEllipse11004 = styled.div`
+  width: 4px;
+  height: 4px;
+  background: #6B6E82;
+  border-radius: 9999px;
+`;
+
+const Styled500kgspan = styled.span`
+  color: #6B6E82;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledRectangle04 = styled.div`
+  width: 139px;
+  height: 38px;
+  left: 0px;
+  top: 0px;
+  position: absolute;
+  border-radius: 8px;
+  outline: 1px #A03BB1 solid;
+  outline-offset: -0.50px;
+`;
+
+const StyledText04span = styled.span`
+  color: #A03BB1;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledText04 = styled.p`
+  left: 20px;
+  top: 12px;
+  position: absolute;
+  text-align: center;
+`;
+
+const StyledLine1698 = styled.div`
+  width: 16px;
+  height: 0px;
+  left: 198px;
+  top: 609px;
+  position: absolute;
+  transform: rotate(90deg);
+  transform-origin: top left;
+  outline: 1px #CACCDA solid;
+  outline-offset: -0.50px;
+`;
+
+const Styled500000kzs02span01 = styled.span`
+  color: #0097B2;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const Styled500000kzs02span02 = styled.span`
+  color: #181C2E;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const Styled500000Kzs02 = styled.p`
+  left: 93px;
+  top: 609px;
+  position: absolute;
+`;
+
+const Styled13julh153001span = styled.span`
+  color: #6B6E82;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  text-transform: uppercase;
+  word-wrap: break-word;
+`;
+
+const StyledEllipse11005 = styled.div`
+  width: 4px;
+  height: 4px;
+  background: #6B6E82;
+  border-radius: 9999px;
+`;
+
+const Styled500kg01span = styled.span`
+  color: #6B6E82;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledRectangle05 = styled.div`
+  width: 139px;
+  height: 38px;
+  left: 0px;
+  top: 0px;
+  position: absolute;
+  border-radius: 8px;
+  outline: 1px #FB4A59 solid;
+  outline-offset: -0.50px;
+`;
+
+const StyledText05span = styled.span`
+  color: #FB4A59;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledText05 = styled.p`
+  left: 39px;
+  top: 12px;
+  position: absolute;
+  text-align: center;
+`;
+
+const Styled656775221span = styled.span`
+  color: #6B6E82;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 400;
+  text-decoration: underline;
+  word-wrap: break-word;
+`;
+
+const Styled656775221 = styled.p`
+  left: 241px;
+  top: 561px;
+  position: absolute;
+  text-align: right;
+`;
+
+const StyledRectangle415403 = styled.div`
+  width: 60px;
+  height: 60px;
+  left: 18px;
+  top: 687px;
+  position: absolute;
+  background: #98A8B8;
+  border-radius: 8px;
+`;
+
+const StyledLine169403 = styled.div`
+  width: 327px;
+  height: 0px;
+  left: 18px;
+  top: 671px;
+  position: absolute;
+  outline: 1px #EEF2F6 solid;
+  outline-offset: -0.50px;
+`;
+
+const StyledName03span01 = styled.span`
+  color: #181C2E;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledName03span02 = styled.span`
+  color: #059C6A;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledName03 = styled.p`
+  left: 82px;
+  top: 682px;
+  position: absolute;
+`;
+
+const Styled1000000pts03span01 = styled.span`
+  color: #0097B2;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const Styled1000000pts03span02 = styled.span`
+  color: #181C2E;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledLine169503 = styled.div`
+  width: 16px;
+  height: 0px;
+  transform: rotate(90deg);
+  transform-origin: top left;
+  outline: 1px #CACCDA solid;
+  outline-offset: -0.50px;
+`;
+
+const Styled26julh1230span = styled.span`
+  color: #6B6E82;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  text-transform: uppercase;
+  word-wrap: break-word;
+`;
+
+const StyledEllipse11006 = styled.div`
+  width: 4px;
+  height: 4px;
+  background: #6B6E82;
+  border-radius: 9999px;
+`;
+
+const Styled333kgspan = styled.span`
+  color: #6B6E82;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledRectangle06 = styled.div`
+  width: 139px;
+  height: 38px;
+  left: 0px;
+  top: 0px;
+  position: absolute;
+  border-radius: 8px;
+  outline: 1px #A03BB1 solid;
+  outline-offset: -0.50px;
+`;
+
+const StyledText06span = styled.span`
+  color: #A03BB1;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledText06 = styled.p`
+  left: 20px;
+  top: 12px;
+  position: absolute;
+  text-align: center;
+`;
+
+const StyledLine1699 = styled.div`
+  width: 16px;
+  height: 0px;
+  left: 198px;
+  top: 747px;
+  position: absolute;
+  transform: rotate(90deg);
+  transform-origin: top left;
+  outline: 1px #CACCDA solid;
+  outline-offset: -0.50px;
+`;
+
+const Styled500000kzs03span01 = styled.span`
+  color: #0097B2;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const Styled500000kzs03span02 = styled.span`
+  color: #181C2E;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const Styled500000Kzs03 = styled.p`
+  left: 93px;
+  top: 747px;
+  position: absolute;
+`;
+
+const Styled26julh123001span = styled.span`
+  color: #6B6E82;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  text-transform: uppercase;
+  word-wrap: break-word;
+`;
+
+const StyledEllipse11007 = styled.div`
+  width: 4px;
+  height: 4px;
+  background: #6B6E82;
+  border-radius: 9999px;
+`;
+
+const Styled333kg01span = styled.span`
+  color: #6B6E82;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledRectangle07 = styled.div`
+  width: 139px;
+  height: 38px;
+  left: 0px;
+  top: 0px;
+  position: absolute;
+  border-radius: 8px;
+  outline: 1px #FB4A59 solid;
+  outline-offset: -0.50px;
+`;
+
+const StyledText07span = styled.span`
+  color: #FB4A59;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledText07 = styled.p`
+  left: 39px;
+  top: 12px;
+  position: absolute;
+  text-align: center;
+`;
+
+const Styled666775001span = styled.span`
+  color: #6B6E82;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 400;
+  text-decoration: underline;
+  word-wrap: break-word;
+`;
+
+const Styled666775001 = styled.p`
+  left: 241px;
+  top: 699px;
+  position: absolute;
+  text-align: right;
+`;
+
+const StyledEllipse1294 = styled.div`
+  width: 45px;
+  height: 45px;
+  left: 29px;
+  top: 48px;
+  position: absolute;
+  background: #ECF0F4;
+  border-radius: 9999px;
+`;
+
+const StyledBack = styled.div`
+  width: 5px;
+  height: 10px;
+  left: 49px;
+  top: 65px;
+  position: absolute;
+  outline: 2px #181C2E solid;
+  outline-offset: -1px;
+`;
+
+const StyledEllipse129401 = styled.div`
+  width: 45px;
+  height: 45px;
+  left: 311px;
+  top: 48px;
+  position: absolute;
+  background: #ECF0F4;
+  border-radius: 9999px;
+`;
+
+const StyledVector = styled.div`
+  width: 2px;
+  height: 2px;
+  left: 332.41px;
+  top: 69.33px;
+  position: absolute;
+  outline: 2px #181C2E solid;
+  outline-offset: -1px;
+`;
+
+const StyledVector01 = styled.div`
+  width: 2px;
+  height: 2px;
+  left: 339.41px;
+  top: 69.33px;
+  position: absolute;
+  outline: 2px #181C2E solid;
+  outline-offset: -1px;
+`;
+
+const StyledVector02 = styled.div`
+  width: 2px;
+  height: 2px;
+  left: 325.41px;
+  top: 69.33px;
+  position: absolute;
+  outline: 2px #181C2E solid;
+  outline-offset: -1px;
+`;
+
+const StyledDetalhesdolevantamentospan = styled.span`
+  color: #181C2E;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 22px;
+  word-wrap: break-word;
+`;
+
+const StyledDETALHESDOLEVANTAMENTO = styled.p`
+  left: 79px;
+  top: 57px;
+  position: absolute;
+`;
+
+const StyledFrame8 = styled.div`
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  display: flex;
+`;
+
+const StyledButtonRate = styled.button`
+  width: 139px;
+  height: 38px;
+  left: 24px;
+  top: 317px;
+  position: absolute;
+`;
+
+const StyledFrame9 = styled.div`
+  left: 218px;
+  top: 294px;
+  position: absolute;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  display: inline-flex;
+`;
+
+const StyledButtonRate01 = styled.button`
+  width: 139px;
+  height: 38px;
+  left: 218px;
+  top: 317px;
+  position: absolute;
+  background: rgba(208, 217, 225, 0.24);
+`;
+
+const StyledFrame801 = styled.div`
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  display: flex;
+`;
+
+const StyledButtonRate02 = styled.button`
+  width: 139px;
+  height: 38px;
+  left: 18px;
+  top: 479px;
+  position: absolute;
+`;
+
+const StyledFrame10 = styled.div`
+  left: 212px;
+  top: 456px;
+  position: absolute;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  display: inline-flex;
+`;
+
+const StyledButtonRate03 = styled.button`
+  width: 139px;
+  height: 38px;
+  left: 212px;
+  top: 479px;
+  position: absolute;
+  background: rgba(208, 217, 225, 0.24);
+`;
+
+const StyledFrame802 = styled.div`
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  display: flex;
+`;
+
+const StyledButtonRate04 = styled.button`
+  width: 139px;
+  height: 38px;
+  left: 18px;
+  top: 633px;
+  position: absolute;
+`;
+
+const StyledFrame11 = styled.div`
+  left: 212px;
+  top: 610px;
+  position: absolute;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  display: inline-flex;
+`;
+
+const StyledButtonRate05 = styled.button`
+  width: 139px;
+  height: 38px;
+  left: 212px;
+  top: 633px;
+  position: absolute;
+  background: rgba(208, 217, 225, 0.24);
+`;
+
+const StyledFrame803 = styled.div`
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  display: flex;
+`;
+
+const StyledButtonRate06 = styled.button`
+  width: 139px;
+  height: 38px;
+  left: 18px;
+  top: 771px;
+  position: absolute;
+`;
+
+const StyledFrame12 = styled.div`
+  left: 212px;
+  top: 748px;
+  position: absolute;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  display: inline-flex;
+`;
+
+const StyledButtonRate07 = styled.button`
+  width: 139px;
+  height: 38px;
+  left: 212px;
+  top: 771px;
+  position: absolute;
+  background: rgba(208, 217, 225, 0.24);
+`;
+
+const StyledFrame3137 = styled.div`
+  left: 98px;
+  top: 268px;
+  position: absolute;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  display: inline-flex;
+`;
+
+const StyledFrame313701 = styled.div`
+  left: 92px;
+  top: 430px;
+  position: absolute;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  display: inline-flex;
+`;
+
+const StyledFrame313702 = styled.div`
+  left: 92px;
+  top: 584px;
+  position: absolute;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  display: inline-flex;
+`;
+
+const StyledFrame313703 = styled.div`
+  left: 92px;
+  top: 722px;
+  position: absolute;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  display: inline-flex;
+`;
+
+const StyledWalletModalValidate = styled.div`
+  width: 375px;
+  height: 812px;
+  position: relative;
+  background: white;
+  overflow: hidden;
+  border-radius: 20px;
+`;
+
+export const Walletmodalvalidate = () => {
+  return (
+    <StyledWalletModalValidate>
+      <StyledMeuHistricoDetalhesdospontosquevaiaosaque><StyledMeuhistricodetalhesdospontosquevaiaosaquespan01>Meu Histórico - </StyledMeuhistricodetalhesdospontosquevaiaosaquespan01><StyledMeuhistricodetalhesdospontosquevaiaosaquespan02>Detalhes dos pontos que vai ao saque</StyledMeuhistricodetalhesdospontosquevaiaosaquespan02></StyledMeuHistricoDetalhesdospontosquevaiaosaque>
+      <StyledRectangle4154 />
+      <div></div>
+      <StyledName><StyledNamespan01>Dia Normal </StyledNamespan01><StyledNamespan02>+</StyledNamespan02></StyledName>
+      <StyledFrame3137>
+        <div><Styled1000000ptsspan01>10.000,00</Styled1000000ptsspan01><Styled1000000ptsspan02> PTS</Styled1000000ptsspan02></div>
+        <div></div>
+        <StyledFrame8>
+          <div><Styled13julh1230span>13 JULH, 12:30</Styled13julh1230span></div>
+          <StyledEllipse110 />
+          <div><Styled1000kgspan>1000 KG</Styled1000kgspan></div>
+        </StyledFrame8>
+      </StyledFrame3137>
+      <StyledButtonRate>
+        <StyledRectangle />
+        <StyledText><StyledTextspan>Pedir verificação</StyledTextspan></StyledText>
+      </StyledButtonRate>
+      <div></div>
+      <Styled500000Kzs><Styled500000kzsspan01>5.000,00</Styled500000kzsspan01><Styled500000kzsspan02> Kzs</Styled500000kzsspan02></Styled500000Kzs>
+      <StyledFrame9>
+        <div><Styled13julh123001span>13 JULH, 12:30</Styled13julh123001span></div>
+        <StyledEllipse11001 />
+        <div><Styled1000kg01span>1000 KG</Styled1000kg01span></div>
+      </StyledFrame9>
+      <StyledButtonRate01>
+        <StyledRectangle01 />
+        <StyledText01><StyledText01span>Expirado?</StyledText01span></StyledText01>
+      </StyledButtonRate01>
+      <StyledSAQUE><StyledSaquespan>SAQUE</StyledSaquespan></StyledSAQUE>
+      <div></div>
+      <div></div>
+      <Styled656775001><Styled656775001span>#656*77500*1#</Styled656775001span></Styled656775001>
+      <StyledRectangle415401 />
+      <div></div>
+      <StyledName01><StyledName01span01>Fim de Semana 10×1,5 </StyledName01span01><StyledName01span02>+</StyledName01span02></StyledName01>
+      <StyledFrame313701>
+        <div><Styled1000000pts01span01>10.000,00</Styled1000000pts01span01><Styled1000000pts01span02> PTS</Styled1000000pts01span02></div>
+        <div></div>
+        <StyledFrame801>
+          <div><Styled19julh730span>19 JULH, 7:30</Styled19julh730span></div>
+          <StyledEllipse11002 />
+          <div><Styled667kgspan>667 KG</Styled667kgspan></div>
+        </StyledFrame801>
+      </StyledFrame313701>
+      <StyledButtonRate02>
+        <StyledRectangle02 />
+        <StyledText02><StyledText02span>Pedir verificação</StyledText02span></StyledText02>
+      </StyledButtonRate02>
+      <div></div>
+      <Styled500000Kzs01><Styled500000kzs01span01>5.000,00</Styled500000kzs01span01><Styled500000kzs01span02> Kzs</Styled500000kzs01span02></Styled500000Kzs01>
+      <StyledFrame10>
+        <div><Styled19julh1630span>19 JULH, 16:30</Styled19julh1630span></div>
+        <StyledEllipse11003 />
+        <div><Styled667kg01span>667 KG</Styled667kg01span></div>
+      </StyledFrame10>
+      <StyledButtonRate03>
+        <StyledRectangle03 />
+        <StyledText03><StyledText03span>Expirado?</StyledText03span></StyledText03>
+      </StyledButtonRate03>
+      <Styled656775111><Styled656775111span>#656*77511*1#</Styled656775111span></Styled656775111>
+      <StyledRectangle415402 />
+      <div></div>
+      <StyledName02><StyledName02span01>Campanha Normal - 10×2,0 </StyledName02span01><StyledName02span02>+</StyledName02span02></StyledName02>
+      <StyledFrame313702>
+        <div><Styled1000000pts02span01>10.000,00</Styled1000000pts02span01><Styled1000000pts02span02> PTS</Styled1000000pts02span02></div>
+        <div></div>
+        <StyledFrame802>
+          <div><Styled13julh1530span>13 JULH, 15:30</Styled13julh1530span></div>
+          <StyledEllipse11004 />
+          <div><Styled500kgspan>500 KG</Styled500kgspan></div>
+        </StyledFrame802>
+      </StyledFrame313702>
+      <StyledButtonRate04>
+        <StyledRectangle04 />
+        <StyledText04><StyledText04span>Pedir verificação</StyledText04span></StyledText04>
+      </StyledButtonRate04>
+      <div></div>
+      <Styled500000Kzs02><Styled500000kzs02span01>5.000,00</Styled500000kzs02span01><Styled500000kzs02span02> Kzs</Styled500000kzs02span02></Styled500000Kzs02>
+      <StyledFrame11>
+        <div><Styled13julh153001span>13 JULH, 15:30</Styled13julh153001span></div>
+        <StyledEllipse11005 />
+        <div><Styled500kg01span>500 KG</Styled500kg01span></div>
+      </StyledFrame11>
+      <StyledButtonRate05>
+        <StyledRectangle05 />
+        <StyledText05><StyledText05span>Expirado?</StyledText05span></StyledText05>
+      </StyledButtonRate05>
+      <Styled656775221><Styled656775221span>#656*77522*1#</Styled656775221span></Styled656775221>
+      <StyledRectangle415403 />
+      <div></div>
+      <StyledName03><StyledName03span01>SEMANA MALUCA 10×1,5×2,0 </StyledName03span01><StyledName03span02>+</StyledName03span02></StyledName03>
+      <StyledFrame313703>
+        <div><Styled1000000pts03span01>10.000,00</Styled1000000pts03span01><Styled1000000pts03span02> PTS</Styled1000000pts03span02></div>
+        <div></div>
+        <StyledFrame803>
+          <div><Styled26julh1230span>26 JULH, 12:30</Styled26julh1230span></div>
+          <StyledEllipse11006 />
+          <div><Styled333kgspan>333 KG</Styled333kgspan></div>
+        </StyledFrame803>
+      </StyledFrame313703>
+      <StyledButtonRate06>
+        <StyledRectangle06 />
+        <StyledText06><StyledText06span>Pedir verificação</StyledText06span></StyledText06>
+      </StyledButtonRate06>
+      <div></div>
+      <Styled500000Kzs03><Styled500000kzs03span01>5.000,00</Styled500000kzs03span01><Styled500000kzs03span02> Kzs</Styled500000kzs03span02></Styled500000Kzs03>
+      <StyledFrame12>
+        <div><Styled26julh123001span>26 JULH, 12:30</Styled26julh123001span></div>
+        <StyledEllipse11007 />
+        <div><Styled333kg01span>333 KG</Styled333kg01span></div>
+      </StyledFrame12>
+      <StyledButtonRate07>
+        <StyledRectangle07 />
+        <StyledText07><StyledText07span>Expirado?</StyledText07span></StyledText07>
+      </StyledButtonRate07>
+      <Styled666775001><Styled666775001span>#666*77500*1#</Styled666775001span></Styled666775001>
+      <StyledEllipse1294 />
+      <StyledBack />
+      <StyledEllipse129401 />
+      <StyledVector />
+      <StyledVector01 />
+      <StyledVector02 />
+      <StyledDETALHESDOLEVANTAMENTO><StyledDetalhesdolevantamentospan>DETALHES DO LEVANTAMENTO</StyledDetalhesdolevantamentospan></StyledDETALHESDOLEVANTAMENTO>
+    </StyledWalletModalValidate>
+  );
+};

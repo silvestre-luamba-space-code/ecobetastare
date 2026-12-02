@@ -1,0 +1,6 @@
+{
+  "name": "Praça Online — ECO BETA",
+  "description": "Portal de compras, troca de pontos e validação de pagamentos da ECO BETA e Stare School Luanda 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_MICROSOFT_COPILOT"]
+}

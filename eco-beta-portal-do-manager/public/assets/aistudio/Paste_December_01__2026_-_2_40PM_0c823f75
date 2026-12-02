@@ -1,0 +1,4991 @@
+import React from "react";
+import styled from "styled-components";
+
+const StyledHerologo4 = styled.div`
+  width: 73px;
+  height: 72px;
+`;
+
+const StyledProdutospan = styled.span`
+  color: white;
+  font-size: 19px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledDescriospan = styled.span`
+  color: white;
+  font-size: 10px;
+  font-family: Inter;
+  font-weight: 600;
+  text-transform: uppercase;
+  word-wrap: break-word;
+`;
+
+const StyledIniciaisspan = styled.span`
+  color: #16613F;
+  font-size: 12px;
+  font-family: Inter;
+  font-weight: 800;
+  word-wrap: break-word;
+`;
+
+const StyledEntidadespan = styled.span`
+  color: white;
+  font-size: 12px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledMbitospan = styled.span`
+  color: #8FA89C;
+  font-size: 10px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledVector = styled.div`
+  width: 5.83px;
+  height: 9.33px;
+  left: 4.08px;
+  top: 2.33px;
+  position: absolute;
+  outline: 1.50px #8FA89C solid;
+  outline-offset: -0.75px;
+`;
+
+const StyledSecospan = styled.span`
+  color: #718D80;
+  font-size: 10px;
+  font-family: Inter;
+  font-weight: 700;
+  text-transform: uppercase;
+  word-wrap: break-word;
+`;
+
+const StyledSeco = styled.p`
+  align-self: stretch;
+  height: 22px;
+`;
+
+const StyledVector01 = styled.div`
+  width: 13.50px;
+  height: 13.50px;
+  left: 2.25px;
+  top: 2.25px;
+  position: absolute;
+  outline: 1.80px #9CCB64 solid;
+  outline-offset: -0.90px;
+`;
+
+const StyledRtulospan = styled.span`
+  color: white;
+  font-size: 14px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledRtulo = styled.p`
+  flex: 1 1 0;
+`;
+
+const StyledVector02 = styled.div`
+  width: 13.50px;
+  height: 15px;
+  left: 2.25px;
+  top: 1.50px;
+  position: absolute;
+  outline: 1.80px #9DB2A8 solid;
+  outline-offset: -0.90px;
+`;
+
+const StyledRtulo01span = styled.span`
+  color: #C2D0C9;
+  font-size: 14px;
+  font-family: Inter;
+  font-weight: 500;
+  word-wrap: break-word;
+`;
+
+const StyledRtulo01 = styled.p`
+  flex: 1 1 0;
+`;
+
+const StyledVector03 = styled.div`
+  width: 13.50px;
+  height: 13.15px;
+  left: 2.25px;
+  top: 2.43px;
+  position: absolute;
+  outline: 1.80px #9DB2A8 solid;
+  outline-offset: -0.90px;
+`;
+
+const StyledRtulo02span = styled.span`
+  color: #C2D0C9;
+  font-size: 14px;
+  font-family: Inter;
+  font-weight: 500;
+  word-wrap: break-word;
+`;
+
+const StyledRtulo02 = styled.p`
+  flex: 1 1 0;
+`;
+
+const StyledVector04 = styled.div`
+  width: 13.50px;
+  height: 15px;
+  left: 2.25px;
+  top: 1.50px;
+  position: absolute;
+  outline: 1.80px #9DB2A8 solid;
+  outline-offset: -0.90px;
+`;
+
+const StyledRtulo03span = styled.span`
+  color: #C2D0C9;
+  font-size: 14px;
+  font-family: Inter;
+  font-weight: 500;
+  word-wrap: break-word;
+`;
+
+const StyledRtulo03 = styled.p`
+  flex: 1 1 0;
+`;
+
+const StyledVector05 = styled.div`
+  width: 13.50px;
+  height: 15px;
+  left: 2.25px;
+  top: 1.50px;
+  position: absolute;
+  outline: 1.80px #9DB2A8 solid;
+  outline-offset: -0.90px;
+`;
+
+const StyledRtulo04span = styled.span`
+  color: #C2D0C9;
+  font-size: 14px;
+  font-family: Inter;
+  font-weight: 500;
+  word-wrap: break-word;
+`;
+
+const StyledRtulo04 = styled.p`
+  flex: 1 1 0;
+`;
+
+const StyledValorspan = styled.span`
+  color: #10271E;
+  font-size: 10px;
+  font-family: Roboto Mono;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledSeco01span = styled.span`
+  color: #718D80;
+  font-size: 10px;
+  font-family: Inter;
+  font-weight: 700;
+  text-transform: uppercase;
+  word-wrap: break-word;
+`;
+
+const StyledSeco01 = styled.p`
+  align-self: stretch;
+  height: 22px;
+`;
+
+const StyledVector06 = styled.div`
+  width: 13.50px;
+  height: 13.50px;
+  left: 2.25px;
+  top: 2.25px;
+  position: absolute;
+  outline: 1.80px #9DB2A8 solid;
+  outline-offset: -0.90px;
+`;
+
+const StyledRtulo05span = styled.span`
+  color: #C2D0C9;
+  font-size: 14px;
+  font-family: Inter;
+  font-weight: 500;
+  word-wrap: break-word;
+`;
+
+const StyledRtulo05 = styled.p`
+  flex: 1 1 0;
+`;
+
+const StyledVector07 = styled.div`
+  width: 12px;
+  height: 15px;
+  left: 3px;
+  top: 1.50px;
+  position: absolute;
+  outline: 1.80px #9DB2A8 solid;
+  outline-offset: -0.90px;
+`;
+
+const StyledRtulo06span = styled.span`
+  color: #C2D0C9;
+  font-size: 14px;
+  font-family: Inter;
+  font-weight: 500;
+  word-wrap: break-word;
+`;
+
+const StyledRtulo06 = styled.p`
+  flex: 1 1 0;
+`;
+
+const StyledSeco02span = styled.span`
+  color: #718D80;
+  font-size: 10px;
+  font-family: Inter;
+  font-weight: 700;
+  text-transform: uppercase;
+  word-wrap: break-word;
+`;
+
+const StyledSeco02 = styled.p`
+  align-self: stretch;
+  height: 22px;
+`;
+
+const StyledVector08 = styled.div`
+  width: 15px;
+  height: 13.50px;
+  left: 1.50px;
+  top: 2.25px;
+  position: absolute;
+  outline: 1.80px #9DB2A8 solid;
+  outline-offset: -0.90px;
+`;
+
+const StyledRtulo07span = styled.span`
+  color: #C2D0C9;
+  font-size: 14px;
+  font-family: Inter;
+  font-weight: 500;
+  word-wrap: break-word;
+`;
+
+const StyledRtulo07 = styled.p`
+  flex: 1 1 0;
+`;
+
+const StyledVector09 = styled.div`
+  width: 9px;
+  height: 15px;
+  left: 4.50px;
+  top: 1.50px;
+  position: absolute;
+  outline: 1.80px #9DB2A8 solid;
+  outline-offset: -0.90px;
+`;
+
+const StyledRtulo08span = styled.span`
+  color: #C2D0C9;
+  font-size: 14px;
+  font-family: Inter;
+  font-weight: 500;
+  word-wrap: break-word;
+`;
+
+const StyledRtulo08 = styled.p`
+  flex: 1 1 0;
+`;
+
+const StyledVector10 = styled.div`
+  width: 13.43px;
+  height: 14.97px;
+  left: 2.28px;
+  top: 1.51px;
+  position: absolute;
+  outline: 1.80px #9DB2A8 solid;
+  outline-offset: -0.90px;
+`;
+
+const StyledRtulo09span = styled.span`
+  color: #C2D0C9;
+  font-size: 14px;
+  font-family: Inter;
+  font-weight: 500;
+  word-wrap: break-word;
+`;
+
+const StyledRtulo09 = styled.p`
+  flex: 1 1 0;
+`;
+
+const StyledIndicador = styled.div`
+  width: 7px;
+  height: 7px;
+  background: #9CCB64;
+  border-radius: 9999px;
+`;
+
+const StyledMensagemspan = styled.span`
+  color: white;
+  font-size: 12px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledMensagem = styled.p`
+  flex: 1 1 0;
+`;
+
+const StyledDisponibilidade = styled.div`
+  align-self: stretch;
+  height: 3px;
+  background: #19372B;
+  border-radius: 999px;
+`;
+
+const StyledSincronizaospan = styled.span`
+  color: #8FA89C;
+  font-size: 10px;
+  font-family: Roboto Mono;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledIniciais01span = styled.span`
+  color: white;
+  font-size: 11px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledNome01span = styled.span`
+  color: white;
+  font-size: 12px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledNome01 = styled.p`
+  width: 168px;
+`;
+
+const StyledFunospan = styled.span`
+  color: #8FA89C;
+  font-size: 10px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledVector11 = styled.div`
+  width: 10.67px;
+  height: 1.33px;
+  left: 2.67px;
+  top: 7.33px;
+  position: absolute;
+  outline: 1.50px #8FA89C solid;
+  outline-offset: -0.75px;
+`;
+
+const StyledTtulo01span = styled.span`
+  color: #17211D;
+  font-size: 26px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledIndicador01 = styled.div`
+  width: 6px;
+  height: 6px;
+  background: #23845A;
+  border-radius: 9999px;
+`;
+
+const StyledRtulo10span = styled.span`
+  color: #16613F;
+  font-size: 10px;
+  font-family: Inter;
+  font-weight: 700;
+  text-transform: uppercase;
+  word-wrap: break-word;
+`;
+
+const StyledPerodospan = styled.span`
+  color: #64706B;
+  font-size: 12px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledVector12 = styled.div`
+  width: 11.25px;
+  height: 12.50px;
+  left: 1.88px;
+  top: 1.25px;
+  position: absolute;
+  outline: 1.60px #64706B solid;
+  outline-offset: -0.80px;
+`;
+
+const StyledSeleospan = styled.span`
+  color: #17211D;
+  font-size: 12px;
+  font-family: Inter;
+  font-weight: 600;
+  word-wrap: break-word;
+`;
+
+const StyledVector13 = styled.div`
+  width: 6.50px;
+  height: 3.25px;
+  left: 3.25px;
+  top: 4.88px;
+  position: absolute;
+  outline: 1.50px #64706B solid;
+  outline-offset: -0.75px;
+`;
+
+const StyledVector14 = styled.div`
+  width: 11.25px;
+  height: 11.25px;
+  left: 1.88px;
+  top: 1.88px;
+  position: absolute;
+  outline: 1.70px white solid;
+  outline-offset: -0.85px;
+`;
+
+const StyledRtulo11span = styled.span`
+  color: white;
+  font-size: 12px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledTtulo02span = styled.span`
+  color: #17211D;
+  font-size: 14px;
+  font-family: Inter;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledDescrio01span = styled.span`
+  color: #64706B;
+  font-size: 11px;
+  font-family: Inter;
+  font-weight: 400;
+  line-height: 14.85px;
+  word-wrap: break-word;
+`;
+
+const StyledDescrio01 = styled.p`
+  align-self: stretch;
+`;
+
+const StyledVector15 = styled.div`
+  width: 15px;
+  height: 11.25px;
+  left: 1.50px;
+  top: 3px;
+  position: absolute;
+  outline: 1.80px #D99124 solid;
+  outline-offset: -0.90px;
+`;
+
+const StyledRtulo12span = styled.span`
+  color: #64706B;
+  font-size: 11px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledValor01span = styled.span`
+  color: #17211D;
+  font-size: 18px;
+  font-family: Roboto Mono;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledDetalhespan = styled.span`
+  color: #D99124;
+  font-size: 10px;
+  font-family: Inter;
+  font-weight: 600;
+  word-wrap: break-word;
+`;
+
+const StyledVector16 = styled.div`
+  width: 6px;
+  height: 15px;
+  left: 6px;
+  top: 1.50px;
+  position: absolute;
+  outline: 1.80px #23845A solid;
+  outline-offset: -0.90px;
+`;
+
+const StyledRtulo13span = styled.span`
+  color: #64706B;
+  font-size: 11px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledValor02span = styled.span`
+  color: #17211D;
+  font-size: 18px;
+  font-family: Roboto Mono;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledDetalhe01span = styled.span`
+  color: #23845A;
+  font-size: 10px;
+  font-family: Inter;
+  font-weight: 600;
+  word-wrap: break-word;
+`;
+
+const StyledVector17 = styled.div`
+  width: 15px;
+  height: 11.25px;
+  left: 1.50px;
+  top: 3.75px;
+  position: absolute;
+  outline: 1.80px #3A7D9A solid;
+  outline-offset: -0.90px;
+`;
+
+const StyledRtulo14span = styled.span`
+  color: #64706B;
+  font-size: 11px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledValor03span = styled.span`
+  color: #17211D;
+  font-size: 18px;
+  font-family: Roboto Mono;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledDetalhe02span = styled.span`
+  color: #3A7D9A;
+  font-size: 10px;
+  font-family: Inter;
+  font-weight: 600;
+  word-wrap: break-word;
+`;
+
+const StyledRtulo15span = styled.span`
+  color: #64706B;
+  font-size: 12px;
+  font-family: Inter;
+  font-weight: 600;
+  word-wrap: break-word;
+`;
+
+const StyledVector18 = styled.div`
+  width: 14.14px;
+  height: 13.46px;
+  left: 1.44px;
+  top: 1.42px;
+  position: absolute;
+  outline: 1.60px #8A9690 solid;
+  outline-offset: -0.80px;
+`;
+
+const StyledNmerospan = styled.span`
+  color: #17211D;
+  font-size: 30px;
+  font-family: Roboto Mono;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledUnidadespan = styled.span`
+  color: #64706B;
+  font-size: 12px;
+  font-family: Inter;
+  font-weight: 600;
+  word-wrap: break-word;
+`;
+
+const StyledVariaospan = styled.span`
+  color: #23845A;
+  font-size: 10px;
+  font-family: Roboto Mono;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledPerodo01span = styled.span`
+  color: #8A9690;
+  font-size: 10px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledRtulo16span = styled.span`
+  color: #64706B;
+  font-size: 12px;
+  font-family: Inter;
+  font-weight: 600;
+  word-wrap: break-word;
+`;
+
+const StyledVector19 = styled.div`
+  width: 12.74px;
+  height: 13.46px;
+  left: 2.13px;
+  top: 2.13px;
+  position: absolute;
+  outline: 1.60px #8A9690 solid;
+  outline-offset: -0.80px;
+`;
+
+const StyledNmero01span = styled.span`
+  color: #17211D;
+  font-size: 30px;
+  font-family: Roboto Mono;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledUnidade01span = styled.span`
+  color: #64706B;
+  font-size: 12px;
+  font-family: Inter;
+  font-weight: 600;
+  word-wrap: break-word;
+`;
+
+const StyledVariao01span = styled.span`
+  color: #23845A;
+  font-size: 10px;
+  font-family: Roboto Mono;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledPerodo02span = styled.span`
+  color: #8A9690;
+  font-size: 10px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledRtulo17span = styled.span`
+  color: #64706B;
+  font-size: 12px;
+  font-family: Inter;
+  font-weight: 600;
+  word-wrap: break-word;
+`;
+
+const StyledVector20 = styled.div`
+  width: 14.17px;
+  height: 9.92px;
+  left: 1.42px;
+  top: 3.54px;
+  position: absolute;
+  outline: 1.60px #8A9690 solid;
+  outline-offset: -0.80px;
+`;
+
+const StyledNmero02span = styled.span`
+  color: #17211D;
+  font-size: 30px;
+  font-family: Roboto Mono;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledUnidade02span = styled.span`
+  color: #64706B;
+  font-size: 12px;
+  font-family: Inter;
+  font-weight: 600;
+  word-wrap: break-word;
+`;
+
+const StyledVariao02span = styled.span`
+  color: #23845A;
+  font-size: 10px;
+  font-family: Roboto Mono;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledPerodo03span = styled.span`
+  color: #8A9690;
+  font-size: 10px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledRtulo18span = styled.span`
+  color: #64706B;
+  font-size: 12px;
+  font-family: Inter;
+  font-weight: 600;
+  word-wrap: break-word;
+`;
+
+const StyledVector21 = styled.div`
+  width: 14.20px;
+  height: 14.24px;
+  left: 1.40px;
+  top: 1.35px;
+  position: absolute;
+  outline: 1.60px #8A9690 solid;
+  outline-offset: -0.80px;
+`;
+
+const StyledNmero03span = styled.span`
+  color: #17211D;
+  font-size: 30px;
+  font-family: Roboto Mono;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledVariao03span = styled.span`
+  color: #23845A;
+  font-size: 10px;
+  font-family: Roboto Mono;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledPerodo04span = styled.span`
+  color: #8A9690;
+  font-size: 10px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledTtulo04span = styled.span`
+  color: #17211D;
+  font-size: 16px;
+  font-family: Inter;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledDescrio02span = styled.span`
+  color: #64706B;
+  font-size: 11px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledAmostra = styled.div`
+  width: 8px;
+  height: 8px;
+  background: #16613F;
+  border-radius: 2px;
+`;
+
+const StyledRtulo19span = styled.span`
+  color: #64706B;
+  font-size: 10px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledAmostra01 = styled.div`
+  width: 8px;
+  height: 8px;
+  background: #3A7D9A;
+  border-radius: 2px;
+`;
+
+const StyledRtulo20span = styled.span`
+  color: #64706B;
+  font-size: 10px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledAmostra02 = styled.div`
+  width: 8px;
+  height: 8px;
+  background: #9CCB64;
+  border-radius: 2px;
+`;
+
+const StyledRtulo21span = styled.span`
+  color: #64706B;
+  font-size: 10px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledValor08span = styled.span`
+  color: #17211D;
+  font-size: 22px;
+  font-family: Roboto Mono;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledVariao04span = styled.span`
+  color: #23845A;
+  font-size: 12px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledMdiaspan = styled.span`
+  color: #8A9690;
+  font-size: 12px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledPapelecarto = styled.div`
+  align-self: stretch;
+  height: 43px;
+  background: #16613F;
+`;
+
+const StyledVidro = styled.div`
+  align-self: stretch;
+  height: 30px;
+  background: #3A7D9A;
+`;
+
+const StyledEmbalagens = styled.div`
+  align-self: stretch;
+  height: 32px;
+  background: #9CCB64;
+`;
+
+const StyledDataspan = styled.span`
+  color: #8A9690;
+  font-size: 9px;
+  font-family: Roboto Mono;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledData = styled.p`
+  align-self: stretch;
+  text-align: center;
+`;
+
+const StyledPapelecarto01 = styled.div`
+  align-self: stretch;
+  height: 52px;
+  background: #16613F;
+`;
+
+const StyledVidro01 = styled.div`
+  align-self: stretch;
+  height: 33px;
+  background: #3A7D9A;
+`;
+
+const StyledEmbalagens01 = styled.div`
+  align-self: stretch;
+  height: 38px;
+  background: #9CCB64;
+`;
+
+const StyledData01span = styled.span`
+  color: #8A9690;
+  font-size: 9px;
+  font-family: Roboto Mono;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledData01 = styled.p`
+  align-self: stretch;
+  text-align: center;
+`;
+
+const StyledPapelecarto02 = styled.div`
+  align-self: stretch;
+  height: 47px;
+  background: #16613F;
+`;
+
+const StyledVidro02 = styled.div`
+  align-self: stretch;
+  height: 36px;
+  background: #3A7D9A;
+`;
+
+const StyledEmbalagens02 = styled.div`
+  align-self: stretch;
+  height: 35px;
+  background: #9CCB64;
+`;
+
+const StyledData02span = styled.span`
+  color: #8A9690;
+  font-size: 9px;
+  font-family: Roboto Mono;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledData02 = styled.p`
+  align-self: stretch;
+  text-align: center;
+`;
+
+const StyledPapelecarto03 = styled.div`
+  align-self: stretch;
+  height: 57px;
+  background: #16613F;
+`;
+
+const StyledVidro03 = styled.div`
+  align-self: stretch;
+  height: 38px;
+  background: #3A7D9A;
+`;
+
+const StyledEmbalagens03 = styled.div`
+  align-self: stretch;
+  height: 41px;
+  background: #9CCB64;
+`;
+
+const StyledData03span = styled.span`
+  color: #8A9690;
+  font-size: 9px;
+  font-family: Roboto Mono;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledData03 = styled.p`
+  align-self: stretch;
+  text-align: center;
+`;
+
+const StyledPapelecarto04 = styled.div`
+  align-self: stretch;
+  height: 55px;
+  background: #16613F;
+`;
+
+const StyledVidro04 = styled.div`
+  align-self: stretch;
+  height: 40px;
+  background: #3A7D9A;
+`;
+
+const StyledEmbalagens04 = styled.div`
+  align-self: stretch;
+  height: 45px;
+  background: #9CCB64;
+`;
+
+const StyledData04span = styled.span`
+  color: #8A9690;
+  font-size: 9px;
+  font-family: Roboto Mono;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledData04 = styled.p`
+  align-self: stretch;
+  text-align: center;
+`;
+
+const StyledPapelecarto05 = styled.div`
+  align-self: stretch;
+  height: 64px;
+  background: #16613F;
+`;
+
+const StyledVidro05 = styled.div`
+  align-self: stretch;
+  height: 43px;
+  background: #3A7D9A;
+`;
+
+const StyledEmbalagens05 = styled.div`
+  align-self: stretch;
+  height: 48px;
+  background: #9CCB64;
+`;
+
+const StyledData05span = styled.span`
+  color: #8A9690;
+  font-size: 9px;
+  font-family: Roboto Mono;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledData05 = styled.p`
+  align-self: stretch;
+  text-align: center;
+`;
+
+const StyledPapelecarto06 = styled.div`
+  align-self: stretch;
+  height: 60px;
+  background: #16613F;
+`;
+
+const StyledVidro06 = styled.div`
+  align-self: stretch;
+  height: 45px;
+  background: #3A7D9A;
+`;
+
+const StyledEmbalagens06 = styled.div`
+  align-self: stretch;
+  height: 50px;
+  background: #9CCB64;
+`;
+
+const StyledData06span = styled.span`
+  color: #8A9690;
+  font-size: 9px;
+  font-family: Roboto Mono;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledData06 = styled.p`
+  align-self: stretch;
+  text-align: center;
+`;
+
+const StyledPapelecarto07 = styled.div`
+  align-self: stretch;
+  height: 69px;
+  background: #16613F;
+`;
+
+const StyledVidro07 = styled.div`
+  align-self: stretch;
+  height: 47px;
+  background: #3A7D9A;
+`;
+
+const StyledEmbalagens07 = styled.div`
+  align-self: stretch;
+  height: 52px;
+  background: #9CCB64;
+`;
+
+const StyledData07span = styled.span`
+  color: #8A9690;
+  font-size: 9px;
+  font-family: Roboto Mono;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledData07 = styled.p`
+  align-self: stretch;
+  text-align: center;
+`;
+
+const StyledPapelecarto08 = styled.div`
+  align-self: stretch;
+  height: 73px;
+  background: #16613F;
+`;
+
+const StyledVidro08 = styled.div`
+  align-self: stretch;
+  height: 50px;
+  background: #3A7D9A;
+`;
+
+const StyledEmbalagens08 = styled.div`
+  align-self: stretch;
+  height: 56px;
+  background: #9CCB64;
+`;
+
+const StyledData08span = styled.span`
+  color: #8A9690;
+  font-size: 9px;
+  font-family: Roboto Mono;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledData08 = styled.p`
+  align-self: stretch;
+  text-align: center;
+`;
+
+const StyledPapelecarto09 = styled.div`
+  align-self: stretch;
+  height: 68px;
+  background: #16613F;
+`;
+
+const StyledVidro09 = styled.div`
+  align-self: stretch;
+  height: 51px;
+  background: #3A7D9A;
+`;
+
+const StyledEmbalagens09 = styled.div`
+  align-self: stretch;
+  height: 55px;
+  background: #9CCB64;
+`;
+
+const StyledData09span = styled.span`
+  color: #8A9690;
+  font-size: 9px;
+  font-family: Roboto Mono;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledData09 = styled.p`
+  align-self: stretch;
+  text-align: center;
+`;
+
+const StyledPapelecarto10 = styled.div`
+  align-self: stretch;
+  height: 78px;
+  background: #16613F;
+`;
+
+const StyledVidro10 = styled.div`
+  align-self: stretch;
+  height: 55px;
+  background: #3A7D9A;
+`;
+
+const StyledEmbalagens10 = styled.div`
+  align-self: stretch;
+  height: 60px;
+  background: #9CCB64;
+`;
+
+const StyledData10span = styled.span`
+  color: #8A9690;
+  font-size: 9px;
+  font-family: Roboto Mono;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledData10 = styled.p`
+  align-self: stretch;
+  text-align: center;
+`;
+
+const StyledPapelecarto11 = styled.div`
+  align-self: stretch;
+  height: 82px;
+  background: #16613F;
+`;
+
+const StyledVidro11 = styled.div`
+  align-self: stretch;
+  height: 57px;
+  background: #3A7D9A;
+`;
+
+const StyledEmbalagens11 = styled.div`
+  align-self: stretch;
+  height: 63px;
+  background: #9CCB64;
+`;
+
+const StyledData11span = styled.span`
+  color: #8A9690;
+  font-size: 9px;
+  font-family: Roboto Mono;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledData11 = styled.p`
+  align-self: stretch;
+  text-align: center;
+`;
+
+const StyledVector22 = styled.div`
+  width: 10.83px;
+  height: 10.83px;
+  left: 1.08px;
+  top: 1.08px;
+  position: absolute;
+  outline: 1.50px #8A9690 solid;
+  outline-offset: -0.75px;
+`;
+
+const StyledTextospan = styled.span`
+  color: #8A9690;
+  font-size: 10px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledTtulo06span = styled.span`
+  color: #17211D;
+  font-size: 16px;
+  font-family: Inter;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledDescrio03span = styled.span`
+  color: #64706B;
+  font-size: 11px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledVector23 = styled.div`
+  width: 11.68px;
+  height: 11.67px;
+  left: 1.17px;
+  top: 1.17px;
+  position: absolute;
+  outline: 1.50px #64706B solid;
+  outline-offset: -0.75px;
+`;
+
+const StyledRtulo22span = styled.span`
+  color: #17211D;
+  font-size: 11px;
+  font-family: Inter;
+  font-weight: 600;
+  word-wrap: break-word;
+`;
+
+const StyledMapabase = styled.div`
+  width: 532px;
+  height: 306px;
+  left: 0px;
+  top: 0px;
+  position: absolute;
+`;
+
+const StyledPontodecalor = styled.div`
+  width: 68px;
+  height: 68px;
+  left: 86px;
+  top: 62px;
+  position: absolute;
+  background: rgba(217, 78, 63, 0.80);
+  box-shadow: 7px 7px 7px ;
+  border-radius: 9999px;
+  filter: blur(3.50px);
+`;
+
+const StyledPontodecalor01 = styled.div`
+  width: 54px;
+  height: 54px;
+  left: 210px;
+  top: 148px;
+  position: absolute;
+  background: rgba(229, 163, 43, 0.72);
+  box-shadow: 7px 7px 7px ;
+  border-radius: 9999px;
+  filter: blur(3.50px);
+`;
+
+const StyledPontodecalor02 = styled.div`
+  width: 44px;
+  height: 44px;
+  left: 355px;
+  top: 78px;
+  position: absolute;
+  background: rgba(131, 184, 90, 0.60);
+  box-shadow: 7px 7px 7px ;
+  border-radius: 9999px;
+  filter: blur(3.50px);
+`;
+
+const StyledPontodecalor03 = styled.div`
+  width: 72px;
+  height: 72px;
+  left: 400px;
+  top: 206px;
+  position: absolute;
+  background: rgba(217, 78, 63, 0.80);
+  box-shadow: 7px 7px 7px ;
+  border-radius: 9999px;
+  filter: blur(3.50px);
+`;
+
+const StyledPontodecalor04 = styled.div`
+  width: 45px;
+  height: 45px;
+  left: 272px;
+  top: 228px;
+  position: absolute;
+  background: rgba(229, 163, 43, 0.72);
+  box-shadow: 7px 7px 7px ;
+  border-radius: 9999px;
+  filter: blur(3.50px);
+`;
+
+const StyledVector24 = styled.div`
+  width: 9px;
+  height: 10px;
+  left: 1.50px;
+  top: 1px;
+  position: absolute;
+  outline: 1.80px white solid;
+  outline-offset: -0.90px;
+`;
+
+const StyledIdentificadorspan = styled.span`
+  color: #9CCB64;
+  font-size: 10px;
+  font-family: Roboto Mono;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledLocalspan = styled.span`
+  color: white;
+  font-size: 12px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledEstado01span = styled.span`
+  color: #BFD0C7;
+  font-size: 10px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledSmbolospan = styled.span`
+  color: #17211D;
+  font-size: 18px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledSmbolo01span = styled.span`
+  color: #17211D;
+  font-size: 18px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledMnimospan = styled.span`
+  color: #64706B;
+  font-size: 10px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledEscala = styled.div`
+  width: 30px;
+  height: 6px;
+  background: #9CCB64;
+  border-top-left-radius: 3px;
+  border-bottom-left-radius: 3px;
+`;
+
+const StyledEscala01 = styled.div`
+  width: 30px;
+  height: 6px;
+  background: #D99124;
+`;
+
+const StyledEscala02 = styled.div`
+  width: 30px;
+  height: 6px;
+  background: #C45146;
+  border-top-right-radius: 3px;
+  border-bottom-right-radius: 3px;
+`;
+
+const StyledMximospan = styled.span`
+  color: #64706B;
+  font-size: 10px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledEcopontosspan = styled.span`
+  color: #64706B;
+  font-size: 10px;
+  font-family: Roboto Mono;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledTtulo08span = styled.span`
+  color: #17211D;
+  font-size: 16px;
+  font-family: Inter;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledDescrio04span = styled.span`
+  color: #64706B;
+  font-size: 11px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledRtulo23span = styled.span`
+  color: #16613F;
+  font-size: 11px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledVector25 = styled.div`
+  width: 5.42px;
+  height: 5.42px;
+  left: 3.79px;
+  top: 3.79px;
+  position: absolute;
+  outline: 1.60px #16613F solid;
+  outline-offset: -0.80px;
+`;
+
+const StyledMapa = styled.div`
+  width: 408px;
+  height: 118px;
+  left: 0px;
+  top: 0px;
+  position: absolute;
+`;
+
+const StyledPercurso = styled.div`
+  width: 346px;
+  height: 78px;
+  left: 32px;
+  top: 22px;
+  position: absolute;
+  border: 3px #16613F solid;
+`;
+
+const StyledRtulo24span = styled.span`
+  color: white;
+  font-size: 8px;
+  font-family: Roboto Mono;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledRtulo25span = styled.span`
+  color: white;
+  font-size: 8px;
+  font-family: Roboto Mono;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledTexto01span = styled.span`
+  color: #16613F;
+  font-size: 10px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledRtulo26span = styled.span`
+  color: #64706B;
+  font-size: 10px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledValor09span = styled.span`
+  color: #17211D;
+  font-size: 14px;
+  font-family: Roboto Mono;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledRtulo27span = styled.span`
+  color: #64706B;
+  font-size: 10px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledValor10span = styled.span`
+  color: #17211D;
+  font-size: 14px;
+  font-family: Roboto Mono;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledRtulo28span = styled.span`
+  color: #16613F;
+  font-size: 10px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledValor11span = styled.span`
+  color: #16613F;
+  font-size: 14px;
+  font-family: Roboto Mono;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledVector26 = styled.div`
+  width: 12.50px;
+  height: 10px;
+  left: 1.25px;
+  top: 2.50px;
+  position: absolute;
+  outline: 1.50px #64706B solid;
+  outline-offset: -0.75px;
+`;
+
+const StyledTexto02span = styled.span`
+  color: #64706B;
+  font-size: 11px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledHoraspan = styled.span`
+  color: #17211D;
+  font-size: 11px;
+  font-family: Roboto Mono;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledTtulo10span = styled.span`
+  color: #17211D;
+  font-size: 16px;
+  font-family: Inter;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledDescrio05span = styled.span`
+  color: #64706B;
+  font-size: 11px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledRtulo29span = styled.span`
+  color: #16613F;
+  font-size: 11px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledVector27 = styled.div`
+  width: 5.42px;
+  height: 5.42px;
+  left: 3.79px;
+  top: 3.79px;
+  position: absolute;
+  outline: 1.60px #16613F solid;
+  outline-offset: -0.80px;
+`;
+
+const StyledTipospan = styled.span`
+  color: #16613F;
+  font-size: 8px;
+  font-family: Roboto Mono;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledNome02span = styled.span`
+  color: #17211D;
+  font-size: 12px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledNome02 = styled.p`
+  align-self: stretch;
+`;
+
+const StyledMetadadosspan = styled.span`
+  color: #8A9690;
+  font-size: 10px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledMetadados = styled.p`
+  align-self: stretch;
+`;
+
+const StyledVector28 = styled.div`
+  width: 10.83px;
+  height: 7.58px;
+  left: 1.08px;
+  top: 2.71px;
+  position: absolute;
+  outline: 1.50px #64706B solid;
+  outline-offset: -0.75px;
+`;
+
+const StyledVector29 = styled.div`
+  width: 9.75px;
+  height: 9.75px;
+  left: 1.63px;
+  top: 1.63px;
+  position: absolute;
+  outline: 1.50px #64706B solid;
+  outline-offset: -0.75px;
+`;
+
+const StyledTipo01span = styled.span`
+  color: #16613F;
+  font-size: 8px;
+  font-family: Roboto Mono;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledNome03span = styled.span`
+  color: #17211D;
+  font-size: 12px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledNome03 = styled.p`
+  align-self: stretch;
+`;
+
+const StyledMetadados01span = styled.span`
+  color: #8A9690;
+  font-size: 10px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledMetadados01 = styled.p`
+  align-self: stretch;
+`;
+
+const StyledVector30 = styled.div`
+  width: 10.83px;
+  height: 7.58px;
+  left: 1.08px;
+  top: 2.71px;
+  position: absolute;
+  outline: 1.50px #64706B solid;
+  outline-offset: -0.75px;
+`;
+
+const StyledVector31 = styled.div`
+  width: 9.75px;
+  height: 9.75px;
+  left: 1.63px;
+  top: 1.63px;
+  position: absolute;
+  outline: 1.50px #64706B solid;
+  outline-offset: -0.75px;
+`;
+
+const StyledTipo02span = styled.span`
+  color: #16613F;
+  font-size: 8px;
+  font-family: Roboto Mono;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledNome04span = styled.span`
+  color: #17211D;
+  font-size: 12px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledNome04 = styled.p`
+  align-self: stretch;
+`;
+
+const StyledMetadados02span = styled.span`
+  color: #8A9690;
+  font-size: 10px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledMetadados02 = styled.p`
+  align-self: stretch;
+`;
+
+const StyledVector32 = styled.div`
+  width: 10.83px;
+  height: 7.58px;
+  left: 1.08px;
+  top: 2.71px;
+  position: absolute;
+  outline: 1.50px #64706B solid;
+  outline-offset: -0.75px;
+`;
+
+const StyledVector33 = styled.div`
+  width: 9.75px;
+  height: 9.75px;
+  left: 1.63px;
+  top: 1.63px;
+  position: absolute;
+  outline: 1.50px #64706B solid;
+  outline-offset: -0.75px;
+`;
+
+const StyledVector34 = styled.div`
+  width: 10px;
+  height: 11.25px;
+  left: 2.50px;
+  top: 1.88px;
+  position: absolute;
+  outline: 1.60px #16613F solid;
+  outline-offset: -0.80px;
+`;
+
+const StyledMensagem01span = styled.span`
+  color: #16613F;
+  font-size: 11px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledMensagem01 = styled.p`
+  flex: 1 1 0;
+`;
+
+const StyledProgressospan = styled.span`
+  color: #16613F;
+  font-size: 12px;
+  font-family: Roboto Mono;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledTtulo12span = styled.span`
+  color: #17211D;
+  font-size: 16px;
+  font-family: Inter;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledDescrio06span = styled.span`
+  color: #64706B;
+  font-size: 11px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledValor12span = styled.span`
+  color: #C45146;
+  font-size: 10px;
+  font-family: Roboto Mono;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledVector35 = styled.div`
+  width: 11.67px;
+  height: 11.67px;
+  left: 1.17px;
+  top: 1.17px;
+  position: absolute;
+  outline: 1.80px #C45146 solid;
+  outline-offset: -0.90px;
+`;
+
+const StyledTtulo13span = styled.span`
+  color: #17211D;
+  font-size: 12px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledTtulo13 = styled.p`
+  align-self: stretch;
+`;
+
+const StyledDetalhe03span = styled.span`
+  color: #8A9690;
+  font-size: 10px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledDetalhe03 = styled.p`
+  align-self: stretch;
+`;
+
+const StyledVector36 = styled.div`
+  width: 3.50px;
+  height: 7px;
+  left: 5.25px;
+  top: 3.50px;
+  position: absolute;
+  outline: 1.50px #8A9690 solid;
+  outline-offset: -0.75px;
+`;
+
+const StyledVector37 = styled.div`
+  width: 11.67px;
+  height: 11.67px;
+  left: 1.17px;
+  top: 1.17px;
+  position: absolute;
+  outline: 1.80px #D99124 solid;
+  outline-offset: -0.90px;
+`;
+
+const StyledTtulo14span = styled.span`
+  color: #17211D;
+  font-size: 12px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledTtulo14 = styled.p`
+  align-self: stretch;
+`;
+
+const StyledDetalhe04span = styled.span`
+  color: #8A9690;
+  font-size: 10px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledDetalhe04 = styled.p`
+  align-self: stretch;
+`;
+
+const StyledVector38 = styled.div`
+  width: 3.50px;
+  height: 7px;
+  left: 5.25px;
+  top: 3.50px;
+  position: absolute;
+  outline: 1.50px #8A9690 solid;
+  outline-offset: -0.75px;
+`;
+
+const StyledVector39 = styled.div`
+  width: 11.67px;
+  height: 11.67px;
+  left: 1.17px;
+  top: 1.17px;
+  position: absolute;
+  outline: 1.80px #3A7D9A solid;
+  outline-offset: -0.90px;
+`;
+
+const StyledTtulo15span = styled.span`
+  color: #17211D;
+  font-size: 12px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledTtulo15 = styled.p`
+  align-self: stretch;
+`;
+
+const StyledDetalhe05span = styled.span`
+  color: #8A9690;
+  font-size: 10px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledDetalhe05 = styled.p`
+  align-self: stretch;
+`;
+
+const StyledVector40 = styled.div`
+  width: 3.50px;
+  height: 7px;
+  left: 5.25px;
+  top: 3.50px;
+  position: absolute;
+  outline: 1.50px #8A9690 solid;
+  outline-offset: -0.75px;
+`;
+
+const StyledRtulo30span = styled.span`
+  color: #64706B;
+  font-size: 11px;
+  font-family: Inter;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledEstado02span = styled.span`
+  color: #23845A;
+  font-size: 10px;
+  font-family: Inter;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledNome05span = styled.span`
+  color: #64706B;
+  font-size: 10px;
+  font-family: Roboto Mono;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledNome06span = styled.span`
+  color: #64706B;
+  font-size: 10px;
+  font-family: Roboto Mono;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledNome07span = styled.span`
+  color: #64706B;
+  font-size: 10px;
+  font-family: Roboto Mono;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledNome08span = styled.span`
+  color: #64706B;
+  font-size: 10px;
+  font-family: Roboto Mono;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledNome = styled.div`
+  flex: 1 1 0;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 1px;
+  display: inline-flex;
+`;
+
+const StyledIdentidade = styled.div`
+  width: 32px;
+  height: 32px;
+  background: #DDF2E7;
+  overflow: hidden;
+  border-radius: 6px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledContexto = styled.div`
+  flex: 1 1 0;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 2px;
+  display: inline-flex;
+`;
+
+const StyledContagem = styled.div`
+  padding-left: 7px;
+  padding-right: 7px;
+  padding-top: 3px;
+  padding-bottom: 3px;
+  background: #D99124;
+  overflow: hidden;
+  border-radius: 999px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledAvatar = styled.div`
+  width: 32px;
+  height: 32px;
+  background: #315043;
+  overflow: hidden;
+  border-radius: 999px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledUtilizador = styled.div`
+  flex: 1 1 0;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 1px;
+  display: inline-flex;
+`;
+
+const StyledIntroduo = styled.div`
+  width: 226px;
+  padding: 6px;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 5px;
+  display: inline-flex;
+`;
+
+const StyledValoredetalhe = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  justify-content: space-between;
+  align-items: baseline;
+  display: inline-flex;
+`;
+
+const StyledValoredetalhe01 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  justify-content: space-between;
+  align-items: baseline;
+  display: inline-flex;
+`;
+
+const StyledValoredetalhe02 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  justify-content: space-between;
+  align-items: baseline;
+  display: inline-flex;
+`;
+
+const StyledValor04 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: baseline;
+  gap: 5px;
+  display: inline-flex;
+`;
+
+const StyledEvoluo = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 7px;
+  display: inline-flex;
+`;
+
+const StyledValor05 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: baseline;
+  gap: 5px;
+  display: inline-flex;
+`;
+
+const StyledEvoluo01 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 7px;
+  display: inline-flex;
+`;
+
+const StyledValor06 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: baseline;
+  gap: 5px;
+  display: inline-flex;
+`;
+
+const StyledEvoluo02 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 7px;
+  display: inline-flex;
+`;
+
+const StyledValor07 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: baseline;
+  gap: 5px;
+  display: inline-flex;
+`;
+
+const StyledEvoluo03 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 7px;
+  display: inline-flex;
+`;
+
+const StyledTtulo03 = styled.div`
+  flex: 1 1 0;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 4px;
+  display: inline-flex;
+`;
+
+const StyledResumo = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: baseline;
+  gap: 20px;
+  display: inline-flex;
+`;
+
+const StyledTtulo05 = styled.div`
+  flex: 1 1 0;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 4px;
+  display: inline-flex;
+`;
+
+const StyledDetalhedoecoponto = styled.div`
+  width: 203px;
+  height: 67px;
+  padding: 10px;
+  left: 136px;
+  top: 73px;
+  position: absolute;
+  background: #10271E;
+  overflow: hidden;
+  border-radius: 6px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 4px;
+  display: inline-flex;
+`;
+
+const StyledAumentar = styled.div`
+  width: 30px;
+  height: 28px;
+  overflow: hidden;
+  justify-content: center;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledDiminuir = styled.div`
+  width: 30px;
+  height: 28px;
+  overflow: hidden;
+  border-top: 1px #DDE5E1 solid;
+  justify-content: center;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledTtulo07 = styled.div`
+  flex: 1 1 0;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 4px;
+  display: inline-flex;
+`;
+
+const StyledOrigem = styled.div`
+  width: 20px;
+  height: 20px;
+  left: 28px;
+  top: 74px;
+  position: absolute;
+  background: #10271E;
+  overflow: hidden;
+  border-radius: 999px;
+  outline: 2px white solid;
+  outline-offset: -2px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledDestino = styled.div`
+  width: 20px;
+  height: 20px;
+  left: 360px;
+  top: 52px;
+  position: absolute;
+  background: #23845A;
+  overflow: hidden;
+  border-radius: 999px;
+  outline: 2px white solid;
+  outline-offset: -2px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledSugesto = styled.div`
+  padding-left: 8px;
+  padding-right: 8px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  left: 236px;
+  top: 82px;
+  position: absolute;
+  background: white;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.09);
+  overflow: hidden;
+  border-radius: 6px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledIndicador02 = styled.div`
+  flex: 1 1 0;
+  padding: 9px;
+  background: #F7F9F8;
+  overflow: hidden;
+  border-radius: 6px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 3px;
+  display: inline-flex;
+`;
+
+const StyledIndicador03 = styled.div`
+  flex: 1 1 0;
+  padding: 9px;
+  background: #F7F9F8;
+  overflow: hidden;
+  border-radius: 6px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 3px;
+  display: inline-flex;
+`;
+
+const StyledIndicador04 = styled.div`
+  flex: 1 1 0;
+  padding: 9px;
+  background: #DDF2E7;
+  overflow: hidden;
+  border-radius: 6px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 3px;
+  display: inline-flex;
+`;
+
+const StyledTtulo09 = styled.div`
+  flex: 1 1 0;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 4px;
+  display: inline-flex;
+`;
+
+const StyledFicheiro = styled.div`
+  width: 34px;
+  height: 38px;
+  background: #DDF2E7;
+  overflow: hidden;
+  border-radius: 6px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledInformao = styled.div`
+  flex: 1 1 0;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 3px;
+  display: inline-flex;
+`;
+
+const StyledFicheiro01 = styled.div`
+  width: 34px;
+  height: 38px;
+  background: #DDF2E7;
+  overflow: hidden;
+  border-radius: 6px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledInformao01 = styled.div`
+  flex: 1 1 0;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 3px;
+  display: inline-flex;
+`;
+
+const StyledFicheiro02 = styled.div`
+  width: 34px;
+  height: 38px;
+  background: #DDF2E7;
+  overflow: hidden;
+  border-radius: 6px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledInformao02 = styled.div`
+  flex: 1 1 0;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 3px;
+  display: inline-flex;
+`;
+
+const StyledTtulo11 = styled.div`
+  flex: 1 1 0;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 4px;
+  display: inline-flex;
+`;
+
+const StyledContagem01 = styled.div`
+  padding-left: 8px;
+  padding-right: 8px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  background: #FBE5E2;
+  overflow: hidden;
+  border-radius: 999px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledMensagem02 = styled.div`
+  flex: 1 1 0;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 3px;
+  display: inline-flex;
+`;
+
+const StyledMensagem03 = styled.div`
+  flex: 1 1 0;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 3px;
+  display: inline-flex;
+`;
+
+const StyledMensagem04 = styled.div`
+  flex: 1 1 0;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 3px;
+  display: inline-flex;
+`;
+
+const StyledTtulo16 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledServio = styled.div`
+  flex: 1 1 0;
+  height: 30px;
+  background: #F7F9F8;
+  overflow: hidden;
+  border-radius: 6px;
+  outline: 1px #DDE5E1 solid;
+  outline-offset: -1px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledServio01 = styled.div`
+  flex: 1 1 0;
+  height: 30px;
+  background: #F7F9F8;
+  overflow: hidden;
+  border-radius: 6px;
+  outline: 1px #DDE5E1 solid;
+  outline-offset: -1px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledServio02 = styled.div`
+  flex: 1 1 0;
+  height: 30px;
+  background: #F7F9F8;
+  overflow: hidden;
+  border-radius: 6px;
+  outline: 1px #DDE5E1 solid;
+  outline-offset: -1px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledServio03 = styled.div`
+  flex: 1 1 0;
+  height: 30px;
+  background: #F7F9F8;
+  overflow: hidden;
+  border-radius: 6px;
+  outline: 1px #DDE5E1 solid;
+  outline-offset: -1px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledChevronsupdown = styled.div`
+  width: 14px;
+  height: 14px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledLayoutdashboard = styled.div`
+  width: 18px;
+  height: 18px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledTrash2 = styled.div`
+  width: 18px;
+  height: 18px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledMap = styled.div`
+  width: 18px;
+  height: 18px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledRoute = styled.div`
+  width: 18px;
+  height: 18px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledBell = styled.div`
+  width: 18px;
+  height: 18px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledLinechart = styled.div`
+  width: 18px;
+  height: 18px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledFilebarchart = styled.div`
+  width: 18px;
+  height: 18px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledUsers = styled.div`
+  width: 18px;
+  height: 18px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledPlug = styled.div`
+  width: 18px;
+  height: 18px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledSettings = styled.div`
+  width: 18px;
+  height: 18px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledEstado = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 8px;
+  display: inline-flex;
+`;
+
+const StyledEllipsis = styled.div`
+  width: 16px;
+  height: 16px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledEstadoemdireto = styled.div`
+  padding-left: 8px;
+  padding-right: 8px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  background: #DDF2E7;
+  overflow: hidden;
+  border-radius: 999px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 6px;
+  display: flex;
+`;
+
+const StyledCalendardays = styled.div`
+  width: 15px;
+  height: 15px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledChevrondown = styled.div`
+  width: 13px;
+  height: 13px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledDownload = styled.div`
+  width: 15px;
+  height: 15px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledGauge = styled.div`
+  width: 18px;
+  height: 18px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledThermometer = styled.div`
+  width: 18px;
+  height: 18px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledWifi = styled.div`
+  width: 18px;
+  height: 18px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledWeight = styled.div`
+  width: 17px;
+  height: 17px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledRecycle = styled.div`
+  width: 17px;
+  height: 17px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledCloud = styled.div`
+  width: 17px;
+  height: 17px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledRadiotower = styled.div`
+  width: 17px;
+  height: 17px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledSrie = styled.div`
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 6px;
+  display: flex;
+`;
+
+const StyledSrie01 = styled.div`
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 6px;
+  display: flex;
+`;
+
+const StyledSrie02 = styled.div`
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 6px;
+  display: flex;
+`;
+
+const StyledColuna = styled.div`
+  width: 24px;
+  height: 105px;
+  overflow: hidden;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 2px;
+  border-bottom-left-radius: 2px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledColuna01 = styled.div`
+  width: 24px;
+  height: 123px;
+  overflow: hidden;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 2px;
+  border-bottom-left-radius: 2px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledColuna02 = styled.div`
+  width: 24px;
+  height: 118px;
+  overflow: hidden;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 2px;
+  border-bottom-left-radius: 2px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledColuna03 = styled.div`
+  width: 24px;
+  height: 136px;
+  overflow: hidden;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 2px;
+  border-bottom-left-radius: 2px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledColuna04 = styled.div`
+  width: 24px;
+  height: 139px;
+  overflow: hidden;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 2px;
+  border-bottom-left-radius: 2px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledColuna05 = styled.div`
+  width: 24px;
+  height: 156px;
+  overflow: hidden;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 2px;
+  border-bottom-left-radius: 2px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledColuna06 = styled.div`
+  width: 24px;
+  height: 154px;
+  overflow: hidden;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 2px;
+  border-bottom-left-radius: 2px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledColuna07 = styled.div`
+  width: 24px;
+  height: 169px;
+  overflow: hidden;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 2px;
+  border-bottom-left-radius: 2px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledColuna08 = styled.div`
+  width: 24px;
+  height: 179px;
+  overflow: hidden;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 2px;
+  border-bottom-left-radius: 2px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledColuna09 = styled.div`
+  width: 24px;
+  height: 174px;
+  overflow: hidden;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 2px;
+  border-bottom-left-radius: 2px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledColuna10 = styled.div`
+  width: 24px;
+  height: 192px;
+  overflow: hidden;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 2px;
+  border-bottom-left-radius: 2px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledColuna11 = styled.div`
+  width: 24px;
+  height: 202px;
+  overflow: hidden;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 2px;
+  border-bottom-left-radius: 2px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledInfo = styled.div`
+  width: 13px;
+  height: 13px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledLayers3 = styled.div`
+  width: 14px;
+  height: 14px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledTrash201 = styled.div`
+  width: 12px;
+  height: 12px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledGradiente = styled.div`
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledArrowupright = styled.div`
+  width: 13px;
+  height: 13px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledTruck = styled.div`
+  width: 15px;
+  height: 15px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledArrowupright01 = styled.div`
+  width: 13px;
+  height: 13px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledEye = styled.div`
+  width: 13px;
+  height: 13px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledDownload01 = styled.div`
+  width: 13px;
+  height: 13px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledEye01 = styled.div`
+  width: 13px;
+  height: 13px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledDownload02 = styled.div`
+  width: 13px;
+  height: 13px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledEye02 = styled.div`
+  width: 13px;
+  height: 13px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledDownload03 = styled.div`
+  width: 13px;
+  height: 13px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledSprout = styled.div`
+  width: 15px;
+  height: 15px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledCirclealert = styled.div`
+  width: 14px;
+  height: 14px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledChevronright = styled.div`
+  width: 14px;
+  height: 14px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledThermometersun = styled.div`
+  width: 14px;
+  height: 14px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledChevronright01 = styled.div`
+  width: 14px;
+  height: 14px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledWifioff = styled.div`
+  width: 14px;
+  height: 14px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledChevronright02 = styled.div`
+  width: 14px;
+  height: 14px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledMarca = styled.div`
+  align-self: stretch;
+  height: 52px;
+  padding-left: 8px;
+  padding-right: 8px;
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  display: inline-flex;
+`;
+
+const StyledLeitura = styled.div`
+  flex: 1 1 0;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 3px;
+  display: inline-flex;
+`;
+
+const StyledLeitura01 = styled.div`
+  flex: 1 1 0;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 3px;
+  display: inline-flex;
+`;
+
+const StyledLeitura02 = styled.div`
+  flex: 1 1 0;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 3px;
+  display: inline-flex;
+`;
+
+const StyledControlos = styled.div`
+  left: 14px;
+  top: 226px;
+  position: absolute;
+  background: white;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.09);
+  overflow: hidden;
+  border-radius: 6px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 1px;
+  display: inline-flex;
+`;
+
+const StyledPrvisualizaodarota = styled.div`
+  align-self: stretch;
+  height: 118px;
+  position: relative;
+  background: #E8EEE9;
+  overflow: hidden;
+  border-radius: 10px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledIndicadoresdarota = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  display: inline-flex;
+`;
+
+const StyledCabealho08 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  justify-content: space-between;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledServios = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 7px;
+  display: inline-flex;
+`;
+
+const StyledMunicpio = styled.div`
+  align-self: stretch;
+  padding: 12px;
+  background: #0C2119;
+  overflow: hidden;
+  border-radius: 10px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledItemdenavegao = styled.div`
+  align-self: stretch;
+  height: 42px;
+  padding-left: 12px;
+  padding-right: 12px;
+  background: #19372B;
+  overflow: hidden;
+  border-radius: 10px;
+  outline: 1px #3D6655 solid;
+  outline-offset: -1px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  display: inline-flex;
+`;
+
+const StyledItemdenavegao01 = styled.div`
+  align-self: stretch;
+  height: 42px;
+  padding-left: 12px;
+  padding-right: 12px;
+  background: rgba(0, 0, 0, 0);
+  overflow: hidden;
+  border-radius: 10px;
+  outline: 1px rgba(0, 0, 0, 0) solid;
+  outline-offset: -1px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  display: inline-flex;
+`;
+
+const StyledItemdenavegao02 = styled.div`
+  align-self: stretch;
+  height: 42px;
+  padding-left: 12px;
+  padding-right: 12px;
+  background: rgba(0, 0, 0, 0);
+  overflow: hidden;
+  border-radius: 10px;
+  outline: 1px rgba(0, 0, 0, 0) solid;
+  outline-offset: -1px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  display: inline-flex;
+`;
+
+const StyledItemdenavegao03 = styled.div`
+  align-self: stretch;
+  height: 42px;
+  padding-left: 12px;
+  padding-right: 12px;
+  background: rgba(0, 0, 0, 0);
+  overflow: hidden;
+  border-radius: 10px;
+  outline: 1px rgba(0, 0, 0, 0) solid;
+  outline-offset: -1px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  display: inline-flex;
+`;
+
+const StyledItemdenavegao04 = styled.div`
+  align-self: stretch;
+  height: 42px;
+  padding-left: 12px;
+  padding-right: 12px;
+  background: rgba(0, 0, 0, 0);
+  overflow: hidden;
+  border-radius: 10px;
+  outline: 1px rgba(0, 0, 0, 0) solid;
+  outline-offset: -1px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  display: inline-flex;
+`;
+
+const StyledItemdenavegao05 = styled.div`
+  align-self: stretch;
+  height: 42px;
+  padding-left: 12px;
+  padding-right: 12px;
+  background: rgba(0, 0, 0, 0);
+  overflow: hidden;
+  border-radius: 10px;
+  outline: 1px rgba(0, 0, 0, 0) solid;
+  outline-offset: -1px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  display: inline-flex;
+`;
+
+const StyledItemdenavegao06 = styled.div`
+  align-self: stretch;
+  height: 42px;
+  padding-left: 12px;
+  padding-right: 12px;
+  background: rgba(0, 0, 0, 0);
+  overflow: hidden;
+  border-radius: 10px;
+  outline: 1px rgba(0, 0, 0, 0) solid;
+  outline-offset: -1px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  display: inline-flex;
+`;
+
+const StyledItemdenavegao07 = styled.div`
+  align-self: stretch;
+  height: 42px;
+  padding-left: 12px;
+  padding-right: 12px;
+  background: rgba(0, 0, 0, 0);
+  overflow: hidden;
+  border-radius: 10px;
+  outline: 1px rgba(0, 0, 0, 0) solid;
+  outline-offset: -1px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  display: inline-flex;
+`;
+
+const StyledItemdenavegao08 = styled.div`
+  align-self: stretch;
+  height: 42px;
+  padding-left: 12px;
+  padding-right: 12px;
+  background: rgba(0, 0, 0, 0);
+  overflow: hidden;
+  border-radius: 10px;
+  outline: 1px rgba(0, 0, 0, 0) solid;
+  outline-offset: -1px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  display: inline-flex;
+`;
+
+const StyledItemdenavegao09 = styled.div`
+  align-self: stretch;
+  height: 42px;
+  padding-left: 12px;
+  padding-right: 12px;
+  background: rgba(0, 0, 0, 0);
+  overflow: hidden;
+  border-radius: 10px;
+  outline: 1px rgba(0, 0, 0, 0) solid;
+  outline-offset: -1px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  display: inline-flex;
+`;
+
+const StyledEstadodaplataforma = styled.div`
+  align-self: stretch;
+  padding: 12px;
+  background: #0C2119;
+  overflow: hidden;
+  border-radius: 10px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 9px;
+  display: flex;
+`;
+
+const StyledConta = styled.div`
+  align-self: stretch;
+  padding-top: 14px;
+  padding-left: 6px;
+  padding-right: 6px;
+  overflow: hidden;
+  border-top: 1px #315043 solid;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledTtuloeestado = styled.div`
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledFiltrotemporal = styled.div`
+  height: 36px;
+  padding-left: 12px;
+  padding-right: 12px;
+  background: white;
+  overflow: hidden;
+  border-radius: 10px;
+  outline: 1px #CBD7D1 solid;
+  outline-offset: -1px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 8px;
+  display: flex;
+`;
+
+const StyledExportar = styled.div`
+  height: 36px;
+  padding-left: 12px;
+  padding-right: 12px;
+  background: #10271E;
+  overflow: hidden;
+  border-radius: 10px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 7px;
+  display: flex;
+`;
+
+const StyledCone = styled.div`
+  width: 36px;
+  height: 36px;
+  background: #FFF0D6;
+  overflow: hidden;
+  border-radius: 6px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledCone01 = styled.div`
+  width: 36px;
+  height: 36px;
+  background: #DDF2E7;
+  overflow: hidden;
+  border-radius: 6px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledCone02 = styled.div`
+  width: 36px;
+  height: 36px;
+  background: #E2F0F4;
+  overflow: hidden;
+  border-radius: 6px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledCabealho = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledCabealho01 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledCabealho02 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledCabealho03 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledLegenda = styled.div`
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 14px;
+  display: flex;
+`;
+
+const StyledSemana = styled.div`
+  flex: 1 1 0;
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 7px;
+  display: inline-flex;
+`;
+
+const StyledSemana01 = styled.div`
+  flex: 1 1 0;
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 7px;
+  display: inline-flex;
+`;
+
+const StyledSemana02 = styled.div`
+  flex: 1 1 0;
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 7px;
+  display: inline-flex;
+`;
+
+const StyledSemana03 = styled.div`
+  flex: 1 1 0;
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 7px;
+  display: inline-flex;
+`;
+
+const StyledSemana04 = styled.div`
+  flex: 1 1 0;
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 7px;
+  display: inline-flex;
+`;
+
+const StyledSemana05 = styled.div`
+  flex: 1 1 0;
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 7px;
+  display: inline-flex;
+`;
+
+const StyledSemana06 = styled.div`
+  flex: 1 1 0;
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 7px;
+  display: inline-flex;
+`;
+
+const StyledSemana07 = styled.div`
+  flex: 1 1 0;
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 7px;
+  display: inline-flex;
+`;
+
+const StyledSemana08 = styled.div`
+  flex: 1 1 0;
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 7px;
+  display: inline-flex;
+`;
+
+const StyledSemana09 = styled.div`
+  flex: 1 1 0;
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 7px;
+  display: inline-flex;
+`;
+
+const StyledSemana10 = styled.div`
+  flex: 1 1 0;
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 7px;
+  display: inline-flex;
+`;
+
+const StyledSemana11 = styled.div`
+  flex: 1 1 0;
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 7px;
+  display: inline-flex;
+`;
+
+const StyledNota = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 7px;
+  display: inline-flex;
+`;
+
+const StyledCamadas = styled.div`
+  height: 32px;
+  padding-left: 10px;
+  padding-right: 10px;
+  overflow: hidden;
+  border-radius: 6px;
+  outline: 1px #CBD7D1 solid;
+  outline-offset: -1px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 7px;
+  display: flex;
+`;
+
+const StyledEcopontoselecionado = styled.div`
+  width: 28px;
+  height: 28px;
+  left: 105px;
+  top: 80px;
+  position: absolute;
+  background: #C45146;
+  box-shadow: 0px 3px 7px rgba(0, 0, 0, 0.16);
+  overflow: hidden;
+  border-radius: 999px;
+  outline: 3px white solid;
+  outline-offset: -3px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledLegenda01 = styled.div`
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 8px;
+  display: flex;
+`;
+
+const StyledAo = styled.div`
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 5px;
+  display: flex;
+`;
+
+const StyledEquipa = styled.div`
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 7px;
+  display: flex;
+`;
+
+const StyledAo01 = styled.div`
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 5px;
+  display: flex;
+`;
+
+const StyledVisualizar = styled.div`
+  width: 28px;
+  height: 28px;
+  overflow: hidden;
+  border-radius: 6px;
+  outline: 1px #CBD7D1 solid;
+  outline-offset: -1px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledExportar01 = styled.div`
+  width: 28px;
+  height: 28px;
+  overflow: hidden;
+  border-radius: 6px;
+  outline: 1px #CBD7D1 solid;
+  outline-offset: -1px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledVisualizar01 = styled.div`
+  width: 28px;
+  height: 28px;
+  overflow: hidden;
+  border-radius: 6px;
+  outline: 1px #CBD7D1 solid;
+  outline-offset: -1px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledExportar02 = styled.div`
+  width: 28px;
+  height: 28px;
+  overflow: hidden;
+  border-radius: 6px;
+  outline: 1px #CBD7D1 solid;
+  outline-offset: -1px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledVisualizar02 = styled.div`
+  width: 28px;
+  height: 28px;
+  overflow: hidden;
+  border-radius: 6px;
+  outline: 1px #CBD7D1 solid;
+  outline-offset: -1px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledExportar03 = styled.div`
+  width: 28px;
+  height: 28px;
+  overflow: hidden;
+  border-radius: 6px;
+  outline: 1px #CBD7D1 solid;
+  outline-offset: -1px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledBalano = styled.div`
+  align-self: stretch;
+  padding: 10px;
+  background: #DDF2E7;
+  overflow: hidden;
+  border-radius: 6px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 9px;
+  display: inline-flex;
+`;
+
+const StyledCone03 = styled.div`
+  width: 30px;
+  height: 30px;
+  background: #FBE5E2;
+  overflow: hidden;
+  border-radius: 6px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledCone04 = styled.div`
+  width: 30px;
+  height: 30px;
+  background: #FFF0D6;
+  overflow: hidden;
+  border-radius: 6px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledCone05 = styled.div`
+  width: 30px;
+  height: 30px;
+  background: #E2F0F4;
+  overflow: hidden;
+  border-radius: 6px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledIntegraesmunicipais = styled.div`
+  align-self: stretch;
+  padding-top: 12px;
+  overflow: hidden;
+  border-top: 1px #DDE5E1 solid;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 9px;
+  display: flex;
+`;
+
+const StyledMenuprincipal = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 5px;
+  display: flex;
+`;
+
+const StyledMenudeanlise = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 5px;
+  display: flex;
+`;
+
+const StyledMenudeadministrao = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 5px;
+  display: flex;
+`;
+
+const StyledTtulo = styled.div`
+  flex: 1 1 0;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 3px;
+  display: inline-flex;
+`;
+
+const StyledAes = styled.div`
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+  display: flex;
+`;
+
+const StyledSinaloperacional = styled.div`
+  flex: 1 1 0;
+  height: 66px;
+  padding: 12px;
+  background: #F7F9F8;
+  overflow: hidden;
+  border-radius: 10px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  display: flex;
+`;
+
+const StyledSinaloperacional01 = styled.div`
+  flex: 1 1 0;
+  height: 66px;
+  padding: 12px;
+  background: #F7F9F8;
+  overflow: hidden;
+  border-radius: 10px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  display: flex;
+`;
+
+const StyledSinaloperacional02 = styled.div`
+  flex: 1 1 0;
+  height: 66px;
+  padding: 12px;
+  background: #F7F9F8;
+  overflow: hidden;
+  border-radius: 10px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  display: flex;
+`;
+
+const StyledIndicadordedesempenho = styled.div`
+  flex: 1 1 0;
+  height: 122px;
+  padding: 16px;
+  background: white;
+  box-shadow: 0px 2px 12px rgba(24, 60, 43, 0.05);
+  overflow: hidden;
+  border-radius: 14px;
+  outline: 1px #DDE5E1 solid;
+  outline-offset: -1px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledIndicadordedesempenho01 = styled.div`
+  flex: 1 1 0;
+  height: 122px;
+  padding: 16px;
+  background: white;
+  box-shadow: 0px 2px 12px rgba(24, 60, 43, 0.05);
+  overflow: hidden;
+  border-radius: 14px;
+  outline: 1px #DDE5E1 solid;
+  outline-offset: -1px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledIndicadordedesempenho02 = styled.div`
+  flex: 1 1 0;
+  height: 122px;
+  padding: 16px;
+  background: white;
+  box-shadow: 0px 2px 12px rgba(24, 60, 43, 0.05);
+  overflow: hidden;
+  border-radius: 14px;
+  outline: 1px #DDE5E1 solid;
+  outline-offset: -1px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledIndicadordedesempenho03 = styled.div`
+  flex: 1 1 0;
+  height: 122px;
+  padding: 16px;
+  background: white;
+  box-shadow: 0px 2px 12px rgba(24, 60, 43, 0.05);
+  overflow: hidden;
+  border-radius: 14px;
+  outline: 1px #DDE5E1 solid;
+  outline-offset: -1px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledCabealho04 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  justify-content: space-between;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledGrfico = styled.div`
+  align-self: stretch;
+  height: 270px;
+  padding-top: 12px;
+  overflow: hidden;
+  border-top: 1px #DDE5E1 solid;
+  border-bottom: 1px #DDE5E1 solid;
+  justify-content: flex-start;
+  align-items: flex-end;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledCabealho05 = styled.div`
+  align-self: stretch;
+  height: 68px;
+  padding-left: 18px;
+  padding-right: 18px;
+  overflow: hidden;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledCartografia = styled.div`
+  align-self: stretch;
+  height: 306px;
+  position: relative;
+  background: #E8EEE9;
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledEscalatrmica = styled.div`
+  align-self: stretch;
+  height: 64px;
+  padding-left: 18px;
+  padding-right: 18px;
+  overflow: hidden;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledCabealho06 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  justify-content: space-between;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledPrximasada = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledCabealho07 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  justify-content: space-between;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledAes01 = styled.div`
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 5px;
+  display: flex;
+`;
+
+const StyledAes02 = styled.div`
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 5px;
+  display: flex;
+`;
+
+const StyledAes03 = styled.div`
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 5px;
+  display: flex;
+`;
+
+const StyledAlertaautomtico = styled.div`
+  align-self: stretch;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledAlertaautomtico01 = styled.div`
+  align-self: stretch;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledAlertaautomtico02 = styled.div`
+  align-self: stretch;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledNavegaolateral = styled.div`
+  width: 248px;
+  align-self: stretch;
+  min-height: 1200px;
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  background: #059C6A;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 20px;
+  display: inline-flex;
+`;
+
+const StyledCabealhodapgina = styled.div`
+  align-self: stretch;
+  height: 44px;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledMonitorizaoemtemporeal = styled.div`
+  align-self: stretch;
+  padding: 10px;
+  background: white;
+  overflow: hidden;
+  border-radius: 14px;
+  outline: 1px #DDE5E1 solid;
+  outline-offset: -1px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledIndicadoresprincipais = styled.div`
+  align-self: stretch;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 12px;
+  display: inline-flex;
+`;
+
+const StyledHistricoderecolha = styled.div`
+  width: 748px;
+  height: 438px;
+  padding: 18px;
+  background: white;
+  box-shadow: 0px 2px 12px rgba(24, 60, 43, 0.05);
+  overflow: hidden;
+  border-radius: 14px;
+  outline: 1px #DDE5E1 solid;
+  outline-offset: -1px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 14px;
+  display: inline-flex;
+`;
+
+const StyledMapadecalor = styled.div`
+  flex: 1 1 0;
+  height: 438px;
+  background: white;
+  box-shadow: 0px 2px 12px rgba(24, 60, 43, 0.05);
+  overflow: hidden;
+  border-radius: 14px;
+  outline: 1px #DDE5E1 solid;
+  outline-offset: -1px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledOtimizaoderotas = styled.div`
+  width: 444px;
+  height: 352px;
+  padding: 18px;
+  background: white;
+  box-shadow: 0px 2px 12px rgba(24, 60, 43, 0.05);
+  overflow: hidden;
+  border-radius: 14px;
+  outline: 1px #DDE5E1 solid;
+  outline-offset: -1px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 14px;
+  display: inline-flex;
+`;
+
+const StyledRelatrio = styled.div`
+  align-self: stretch;
+  height: 64px;
+  overflow: hidden;
+  border-bottom: 1px #DDE5E1 solid;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledRelatrio01 = styled.div`
+  align-self: stretch;
+  height: 64px;
+  overflow: hidden;
+  border-bottom: 1px #DDE5E1 solid;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledRelatrio02 = styled.div`
+  align-self: stretch;
+  height: 64px;
+  overflow: hidden;
+  border-bottom: 1px #DDE5E1 solid;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledListadealertas = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledResumooperacional = styled.div`
+  align-self: stretch;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 18px;
+  display: flex;
+`;
+
+const StyledAnliseecartografia = styled.div`
+  align-self: stretch;
+  height: 438px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 16px;
+  display: inline-flex;
+`;
+
+const StyledRelatrios = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledAlertaseintegraes = styled.div`
+  flex: 1 1 0;
+  height: 352px;
+  padding: 18px;
+  background: white;
+  box-shadow: 0px 2px 12px rgba(24, 60, 43, 0.05);
+  overflow: hidden;
+  border-radius: 14px;
+  outline: 1px #DDE5E1 solid;
+  outline-offset: -1px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 12px;
+  display: inline-flex;
+`;
+
+const StyledRelatriosdeimpacto = styled.div`
+  width: 396px;
+  height: 352px;
+  padding: 18px;
+  background: white;
+  box-shadow: 0px 2px 12px rgba(24, 60, 43, 0.05);
+  overflow: hidden;
+  border-radius: 14px;
+  outline: 1px #DDE5E1 solid;
+  outline-offset: -1px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 14px;
+  display: inline-flex;
+`;
+
+const StyledOperaeseimpacto = styled.div`
+  align-self: stretch;
+  height: 352px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 16px;
+  display: inline-flex;
+`;
+
+const StyledReadetrabalho = styled.div`
+  flex: 1 1 0;
+  min-height: 1200px;
+  padding-top: 22px;
+  padding-bottom: 32px;
+  padding-left: 28px;
+  padding-right: 28px;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 24px;
+  display: inline-flex;
+`;
+
+const StyledPainelEcoBeta = styled.div`
+  width: 1600px;
+  min-height: 1200px;
+  background: #F3F6F4;
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+export const PainelEcoBeta = () => {
+  return (
+    <StyledPainelEcoBeta>
+      <StyledNavegaolateral>
+        <StyledHerologo4  src="https://placehold.co/73x72"/>
+        <StyledMarca>
+          <StyledNome>
+            <div><StyledProdutospan>eco beta</StyledProdutospan></div>
+            <div><StyledDescriospan>gestão inteligente</StyledDescriospan></div>
+          </StyledNome>
+        </StyledMarca>
+        <StyledMunicpio>
+          <StyledIdentidade>
+            <div><StyledIniciaisspan>SEDE</StyledIniciaisspan></div>
+          </StyledIdentidade>
+          <StyledContexto>
+            <div><StyledEntidadespan>SEDE</StyledEntidadespan></div>
+            <div><StyledMbitospan>Ambiente · Produção</StyledMbitospan></div>
+          </StyledContexto>
+          <StyledChevronsupdown>
+            <StyledVector />
+          </StyledChevronsupdown>
+        </StyledMunicpio>
+        <StyledMenuprincipal>
+          <StyledSeco><StyledSecospan>Operação</StyledSecospan></StyledSeco>
+          <StyledItemdenavegao>
+            <StyledLayoutdashboard>
+              <StyledVector01 />
+            </StyledLayoutdashboard>
+            <StyledRtulo><StyledRtulospan>Visão geral</StyledRtulospan></StyledRtulo>
+          </StyledItemdenavegao>
+          <StyledItemdenavegao01>
+            <StyledTrash2>
+              <StyledVector02 />
+            </StyledTrash2>
+            <StyledRtulo01><StyledRtulo01span>Ecopontos</StyledRtulo01span></StyledRtulo01>
+          </StyledItemdenavegao01>
+          <StyledItemdenavegao02>
+            <StyledMap>
+              <StyledVector03 />
+            </StyledMap>
+            <StyledRtulo02><StyledRtulo02span>Mapa e calor</StyledRtulo02span></StyledRtulo02>
+          </StyledItemdenavegao02>
+          <StyledItemdenavegao03>
+            <StyledRoute>
+              <StyledVector04 />
+            </StyledRoute>
+            <StyledRtulo03><StyledRtulo03span>Rotas de recolha</StyledRtulo03span></StyledRtulo03>
+          </StyledItemdenavegao03>
+          <StyledItemdenavegao04>
+            <StyledBell>
+              <StyledVector05 />
+            </StyledBell>
+            <StyledRtulo04><StyledRtulo04span>Alertas</StyledRtulo04span></StyledRtulo04>
+            <StyledContagem>
+              <div><StyledValorspan>8</StyledValorspan></div>
+            </StyledContagem>
+          </StyledItemdenavegao04>
+        </StyledMenuprincipal>
+        <StyledMenudeanlise>
+          <StyledSeco01><StyledSeco01span>Análise</StyledSeco01span></StyledSeco01>
+          <StyledItemdenavegao05>
+            <StyledLinechart>
+              <StyledVector06 />
+            </StyledLinechart>
+            <StyledRtulo05><StyledRtulo05span>Dados históricos</StyledRtulo05span></StyledRtulo05>
+          </StyledItemdenavegao05>
+          <StyledItemdenavegao06>
+            <StyledFilebarchart>
+              <StyledVector07 />
+            </StyledFilebarchart>
+            <StyledRtulo06><StyledRtulo06span>Relatórios de impacto</StyledRtulo06span></StyledRtulo06>
+          </StyledItemdenavegao06>
+        </StyledMenudeanlise>
+        <StyledMenudeadministrao>
+          <StyledSeco02><StyledSeco02span>Administração</StyledSeco02span></StyledSeco02>
+          <StyledItemdenavegao07>
+            <StyledUsers>
+              <StyledVector08 />
+            </StyledUsers>
+            <StyledRtulo07><StyledRtulo07span>Utilizadores e permissões</StyledRtulo07span></StyledRtulo07>
+          </StyledItemdenavegao07>
+          <StyledItemdenavegao08>
+            <StyledPlug>
+              <StyledVector09 />
+            </StyledPlug>
+            <StyledRtulo08><StyledRtulo08span>Integrações municipais</StyledRtulo08span></StyledRtulo08>
+          </StyledItemdenavegao08>
+          <StyledItemdenavegao09>
+            <StyledSettings>
+              <StyledVector10 />
+            </StyledSettings>
+            <StyledRtulo09><StyledRtulo09span>Definições</StyledRtulo09span></StyledRtulo09>
+          </StyledItemdenavegao09>
+        </StyledMenudeadministrao>
+        <StyledEstadodaplataforma>
+          <StyledEstado>
+            <StyledIndicador />
+            <StyledMensagem><StyledMensagemspan>Sistemas operacionais</StyledMensagemspan></StyledMensagem>
+          </StyledEstado>
+          <StyledDisponibilidade />
+          <div><StyledSincronizaospan>Última sincronização 10:42:18</StyledSincronizaospan></div>
+        </StyledEstadodaplataforma>
+        <StyledConta>
+          <StyledAvatar>
+            <div><StyledIniciais01span>JDN</StyledIniciais01span></div>
+          </StyledAvatar>
+          <StyledUtilizador>
+            <StyledNome01><StyledNome01span>Juliana D. Ndonge</StyledNome01span></StyledNome01>
+            <div><StyledFunospan>Gestora operacional</StyledFunospan></div>
+          </StyledUtilizador>
+          <StyledEllipsis>
+            <StyledVector11 />
+          </StyledEllipsis>
+        </StyledConta>
+      </StyledNavegaolateral>
+      <StyledReadetrabalho>
+        <StyledResumooperacional>
+          <StyledCabealhodapgina>
+            <StyledTtulo>
+              <StyledTtuloeestado>
+                <div><StyledTtulo01span>Visão geral</StyledTtulo01span></div>
+                <StyledEstadoemdireto>
+                  <StyledIndicador01 />
+                  <div><StyledRtulo10span>em direto</StyledRtulo10span></div>
+                </StyledEstadoemdireto>
+              </StyledTtuloeestado>
+              <div><StyledPerodospan>Rede municipal de Rangel · quinta-feira, 1 de outubro de 2026</StyledPerodospan></div>
+            </StyledTtulo>
+            <StyledAes>
+              <StyledFiltrotemporal>
+                <StyledCalendardays>
+                  <StyledVector12 />
+                </StyledCalendardays>
+                <div><StyledSeleospan>Últimos 30 dias</StyledSeleospan></div>
+                <StyledChevrondown>
+                  <StyledVector13 />
+                </StyledChevrondown>
+              </StyledFiltrotemporal>
+              <StyledExportar>
+                <StyledDownload>
+                  <StyledVector14 />
+                </StyledDownload>
+                <div><StyledRtulo11span>Exportar dados</StyledRtulo11span></div>
+              </StyledExportar>
+            </StyledAes>
+          </StyledCabealhodapgina>
+          <StyledMonitorizaoemtemporeal>
+            <StyledIntroduo>
+              <div><StyledTtulo02span>Monitorização em tempo real</StyledTtulo02span></div>
+              <StyledDescrio01><StyledDescrio01span>642 sensores a comunicar na rede de ecopontos.</StyledDescrio01span></StyledDescrio01>
+            </StyledIntroduo>
+            <StyledSinaloperacional>
+              <StyledCone>
+                <StyledGauge>
+                  <StyledVector15 />
+                </StyledGauge>
+              </StyledCone>
+              <StyledLeitura>
+                <div><StyledRtulo12span>Preenchimento médio</StyledRtulo12span></div>
+                <StyledValoredetalhe>
+                  <div><StyledValor01span>68%</StyledValor01span></div>
+                  <div><StyledDetalhespan>+4,2% hoje</StyledDetalhespan></div>
+                </StyledValoredetalhe>
+              </StyledLeitura>
+            </StyledSinaloperacional>
+            <StyledSinaloperacional01>
+              <StyledCone01>
+                <StyledThermometer>
+                  <StyledVector16 />
+                </StyledThermometer>
+              </StyledCone01>
+              <StyledLeitura01>
+                <div><StyledRtulo13span>Temperatura média</StyledRtulo13span></div>
+                <StyledValoredetalhe01>
+                  <div><StyledValor02span>21,4 °C</StyledValor02span></div>
+                  <div><StyledDetalhe01span>normal</StyledDetalhe01span></div>
+                </StyledValoredetalhe01>
+              </StyledLeitura01>
+            </StyledSinaloperacional01>
+            <StyledSinaloperacional02>
+              <StyledCone02>
+                <StyledWifi>
+                  <StyledVector17 />
+                </StyledWifi>
+              </StyledCone02>
+              <StyledLeitura02>
+                <div><StyledRtulo14span>Conectividade</StyledRtulo14span></div>
+                <StyledValoredetalhe02>
+                  <div><StyledValor03span>97,8%</StyledValor03span></div>
+                  <div><StyledDetalhe02span>628 online</StyledDetalhe02span></div>
+                </StyledValoredetalhe02>
+              </StyledLeitura02>
+            </StyledSinaloperacional02>
+          </StyledMonitorizaoemtemporeal>
+          <StyledIndicadoresprincipais>
+            <StyledIndicadordedesempenho>
+              <StyledCabealho>
+                <div><StyledRtulo15span>Resíduos recolhidos</StyledRtulo15span></div>
+                <StyledWeight>
+                  <StyledVector18 />
+                </StyledWeight>
+              </StyledCabealho>
+              <StyledValor04>
+                <div><StyledNmerospan>184 620</StyledNmerospan></div>
+                <div><StyledUnidadespan>kg</StyledUnidadespan></div>
+              </StyledValor04>
+              <StyledEvoluo>
+                <div><StyledVariaospan>↑ 12,4%</StyledVariaospan></div>
+                <div><StyledPerodo01span>face ao período anterior</StyledPerodo01span></div>
+              </StyledEvoluo>
+            </StyledIndicadordedesempenho>
+            <StyledIndicadordedesempenho01>
+              <StyledCabealho01>
+                <div><StyledRtulo16span>Taxa de reciclagem</StyledRtulo16span></div>
+                <StyledRecycle>
+                  <StyledVector19 />
+                </StyledRecycle>
+              </StyledCabealho01>
+              <StyledValor05>
+                <div><StyledNmero01span>73,8</StyledNmero01span></div>
+                <div><StyledUnidade01span>%</StyledUnidade01span></div>
+              </StyledValor05>
+              <StyledEvoluo01>
+                <div><StyledVariao01span>↑ 3,1 p.p.</StyledVariao01span></div>
+                <div><StyledPerodo02span>meta anual: 76%</StyledPerodo02span></div>
+              </StyledEvoluo01>
+            </StyledIndicadordedesempenho01>
+            <StyledIndicadordedesempenho02>
+              <StyledCabealho02>
+                <div><StyledRtulo17span>CO₂ evitado</StyledRtulo17span></div>
+                <StyledCloud>
+                  <StyledVector20 />
+                </StyledCloud>
+              </StyledCabealho02>
+              <StyledValor06>
+                <div><StyledNmero02span>42,7</StyledNmero02span></div>
+                <div><StyledUnidade02span>t</StyledUnidade02span></div>
+              </StyledValor06>
+              <StyledEvoluo02>
+                <div><StyledVariao02span>↑ 8,6%</StyledVariao02span></div>
+                <div><StyledPerodo03span>equiv. a 2 136 árvores</StyledPerodo03span></div>
+              </StyledEvoluo02>
+            </StyledIndicadordedesempenho02>
+            <StyledIndicadordedesempenho03>
+              <StyledCabealho03>
+                <div><StyledRtulo18span>Ecopontos ativos</StyledRtulo18span></div>
+                <StyledRadiotower>
+                  <StyledVector21 />
+                </StyledRadiotower>
+              </StyledCabealho03>
+              <StyledValor07>
+                <div><StyledNmero03span>642</StyledNmero03span></div>
+              </StyledValor07>
+              <StyledEvoluo03>
+                <div><StyledVariao03span>↑ 6</StyledVariao03span></div>
+                <div><StyledPerodo04span>de 657 instalados</StyledPerodo04span></div>
+              </StyledEvoluo03>
+            </StyledIndicadordedesempenho03>
+          </StyledIndicadoresprincipais>
+        </StyledResumooperacional>
+        <StyledAnliseecartografia>
+          <StyledHistricoderecolha>
+            <StyledCabealho04>
+              <StyledTtulo03>
+                <div><StyledTtulo04span>Recolha e dados históricos</StyledTtulo04span></div>
+                <div><StyledDescrio02span>Volume semanal por fluxo · toneladas</StyledDescrio02span></div>
+              </StyledTtulo03>
+              <StyledLegenda>
+                <StyledSrie>
+                  <StyledAmostra />
+                  <div><StyledRtulo19span>Papel e cartão</StyledRtulo19span></div>
+                </StyledSrie>
+                <StyledSrie01>
+                  <StyledAmostra01 />
+                  <div><StyledRtulo20span>Vidro</StyledRtulo20span></div>
+                </StyledSrie01>
+                <StyledSrie02>
+                  <StyledAmostra02 />
+                  <div><StyledRtulo21span>Embalagens</StyledRtulo21span></div>
+                </StyledSrie02>
+              </StyledLegenda>
+            </StyledCabealho04>
+            <StyledResumo>
+              <div><StyledValor08span>16,8 t</StyledValor08span></div>
+              <div><StyledVariao04span>+9,7% esta semana</StyledVariao04span></div>
+              <div><StyledMdiaspan>média móvel: 15,2 t</StyledMdiaspan></div>
+            </StyledResumo>
+            <StyledGrfico>
+              <StyledSemana>
+                <StyledColuna>
+                  <StyledPapelecarto />
+                  <StyledVidro />
+                  <StyledEmbalagens />
+                </StyledColuna>
+                <StyledData><StyledDataspan>14 Jul</StyledDataspan></StyledData>
+              </StyledSemana>
+              <StyledSemana01>
+                <StyledColuna01>
+                  <StyledPapelecarto01 />
+                  <StyledVidro01 />
+                  <StyledEmbalagens01 />
+                </StyledColuna01>
+                <StyledData01><StyledData01span>21 Jul</StyledData01span></StyledData01>
+              </StyledSemana01>
+              <StyledSemana02>
+                <StyledColuna02>
+                  <StyledPapelecarto02 />
+                  <StyledVidro02 />
+                  <StyledEmbalagens02 />
+                </StyledColuna02>
+                <StyledData02><StyledData02span>28 Jul</StyledData02span></StyledData02>
+              </StyledSemana02>
+              <StyledSemana03>
+                <StyledColuna03>
+                  <StyledPapelecarto03 />
+                  <StyledVidro03 />
+                  <StyledEmbalagens03 />
+                </StyledColuna03>
+                <StyledData03><StyledData03span>04 Ago</StyledData03span></StyledData03>
+              </StyledSemana03>
+              <StyledSemana04>
+                <StyledColuna04>
+                  <StyledPapelecarto04 />
+                  <StyledVidro04 />
+                  <StyledEmbalagens04 />
+                </StyledColuna04>
+                <StyledData04><StyledData04span>11 Ago</StyledData04span></StyledData04>
+              </StyledSemana04>
+              <StyledSemana05>
+                <StyledColuna05>
+                  <StyledPapelecarto05 />
+                  <StyledVidro05 />
+                  <StyledEmbalagens05 />
+                </StyledColuna05>
+                <StyledData05><StyledData05span>18 Ago</StyledData05span></StyledData05>
+              </StyledSemana05>
+              <StyledSemana06>
+                <StyledColuna06>
+                  <StyledPapelecarto06 />
+                  <StyledVidro06 />
+                  <StyledEmbalagens06 />
+                </StyledColuna06>
+                <StyledData06><StyledData06span>25 Ago</StyledData06span></StyledData06>
+              </StyledSemana06>
+              <StyledSemana07>
+                <StyledColuna07>
+                  <StyledPapelecarto07 />
+                  <StyledVidro07 />
+                  <StyledEmbalagens07 />
+                </StyledColuna07>
+                <StyledData07><StyledData07span>01 Set</StyledData07span></StyledData07>
+              </StyledSemana07>
+              <StyledSemana08>
+                <StyledColuna08>
+                  <StyledPapelecarto08 />
+                  <StyledVidro08 />
+                  <StyledEmbalagens08 />
+                </StyledColuna08>
+                <StyledData08><StyledData08span>08 Set</StyledData08span></StyledData08>
+              </StyledSemana08>
+              <StyledSemana09>
+                <StyledColuna09>
+                  <StyledPapelecarto09 />
+                  <StyledVidro09 />
+                  <StyledEmbalagens09 />
+                </StyledColuna09>
+                <StyledData09><StyledData09span>15 Set</StyledData09span></StyledData09>
+              </StyledSemana09>
+              <StyledSemana10>
+                <StyledColuna10>
+                  <StyledPapelecarto10 />
+                  <StyledVidro10 />
+                  <StyledEmbalagens10 />
+                </StyledColuna10>
+                <StyledData10><StyledData10span>22 Set</StyledData10span></StyledData10>
+              </StyledSemana10>
+              <StyledSemana11>
+                <StyledColuna11>
+                  <StyledPapelecarto11 />
+                  <StyledVidro11 />
+                  <StyledEmbalagens11 />
+                </StyledColuna11>
+                <StyledData11><StyledData11span>29 Set</StyledData11span></StyledData11>
+              </StyledSemana11>
+            </StyledGrfico>
+            <StyledNota>
+              <StyledInfo>
+                <StyledVector22 />
+              </StyledInfo>
+              <div><StyledTextospan>Dados consolidados de pesagem e telemetria · atualização há 6 min</StyledTextospan></div>
+            </StyledNota>
+          </StyledHistricoderecolha>
+          <StyledMapadecalor>
+            <StyledCabealho05>
+              <StyledTtulo05>
+                <div><StyledTtulo06span>Mapa de calor geográfico</StyledTtulo06span></div>
+                <div><StyledDescrio03span>Padrões de descarte · últimas 24 horas</StyledDescrio03span></div>
+              </StyledTtulo05>
+              <StyledCamadas>
+                <StyledLayers3>
+                  <StyledVector23 />
+                </StyledLayers3>
+                <div><StyledRtulo22span>Preenchimento</StyledRtulo22span></div>
+              </StyledCamadas>
+            </StyledCabealho05>
+            <StyledCartografia>
+              <StyledMapabase  src="https://placehold.co/532x306"/>
+              <StyledPontodecalor />
+              <StyledPontodecalor01 />
+              <StyledPontodecalor02 />
+              <StyledPontodecalor03 />
+              <StyledPontodecalor04 />
+              <StyledEcopontoselecionado>
+                <StyledTrash201>
+                  <StyledVector24 />
+                </StyledTrash201>
+              </StyledEcopontoselecionado>
+              <StyledDetalhedoecoponto>
+                <div><StyledIdentificadorspan>FPC-ECO-H10-PRO-VILA-ALICE-0001</StyledIdentificadorspan></div>
+                <div><StyledLocalspan>Av. Largo Soweto</StyledLocalspan></div>
+                <div><StyledEstado01span>92% cheio · recolha urgente</StyledEstado01span></div>
+              </StyledDetalhedoecoponto>
+              <StyledControlos>
+                <StyledAumentar>
+                  <div><StyledSmbolospan>+</StyledSmbolospan></div>
+                </StyledAumentar>
+                <StyledDiminuir>
+                  <div><StyledSmbolo01span>−</StyledSmbolo01span></div>
+                </StyledDiminuir>
+              </StyledControlos>
+            </StyledCartografia>
+            <StyledEscalatrmica>
+              <StyledLegenda01>
+                <div><StyledMnimospan>Baixa utilização</StyledMnimospan></div>
+                <StyledGradiente>
+                  <StyledEscala />
+                  <StyledEscala01 />
+                  <StyledEscala02 />
+                </StyledGradiente>
+                <div><StyledMximospan>Alta utilização</StyledMximospan></div>
+              </StyledLegenda01>
+              <div><StyledEcopontosspan>657 pontos</StyledEcopontosspan></div>
+            </StyledEscalatrmica>
+          </StyledMapadecalor>
+        </StyledAnliseecartografia>
+        <StyledOperaeseimpacto>
+          <StyledOtimizaoderotas>
+            <StyledCabealho06>
+              <StyledTtulo07>
+                <div><StyledTtulo08span>Otimização de rotas</StyledTtulo08span></div>
+                <div><StyledDescrio04span>Plano dinâmico para a próxima saída</StyledDescrio04span></div>
+              </StyledTtulo07>
+              <StyledAo>
+                <div><StyledRtulo23span>Abrir planeador</StyledRtulo23span></div>
+                <StyledArrowupright>
+                  <StyledVector25 />
+                </StyledArrowupright>
+              </StyledAo>
+            </StyledCabealho06>
+            <StyledPrvisualizaodarota>
+              <StyledMapa  src="https://placehold.co/408x118"/>
+              <StyledPercurso />
+              <StyledOrigem>
+                <div><StyledRtulo24span>A</StyledRtulo24span></div>
+              </StyledOrigem>
+              <StyledDestino>
+                <div><StyledRtulo25span>12</StyledRtulo25span></div>
+              </StyledDestino>
+              <StyledSugesto>
+                <div><StyledTexto01span>−18 min previstos</StyledTexto01span></div>
+              </StyledSugesto>
+            </StyledPrvisualizaodarota>
+            <StyledIndicadoresdarota>
+              <StyledIndicador02>
+                <div><StyledRtulo26span>Rota recomendada</StyledRtulo26span></div>
+                <div><StyledValor09span>ALM-R07</StyledValor09span></div>
+              </StyledIndicador02>
+              <StyledIndicador03>
+                <div><StyledRtulo27span>Paragens</StyledRtulo27span></div>
+                <div><StyledValor10span>12 · 46 km</StyledValor10span></div>
+              </StyledIndicador03>
+              <StyledIndicador04>
+                <div><StyledRtulo28span>Poupança</StyledRtulo28span></div>
+                <div><StyledValor11span>7,4 L</StyledValor11span></div>
+              </StyledIndicador04>
+            </StyledIndicadoresdarota>
+            <StyledPrximasada>
+              <StyledEquipa>
+                <StyledTruck>
+                  <StyledVector26 />
+                </StyledTruck>
+                <div><StyledTexto02span>Viatura 04 · Equipa Sul</StyledTexto02span></div>
+              </StyledEquipa>
+              <div><StyledHoraspan>11:15</StyledHoraspan></div>
+            </StyledPrximasada>
+          </StyledOtimizaoderotas>
+          <StyledRelatriosdeimpacto>
+            <StyledCabealho07>
+              <StyledTtulo09>
+                <div><StyledTtulo10span>Relatórios de impacto</StyledTtulo10span></div>
+                <div><StyledDescrio05span>Documentação ambiental consolidada</StyledDescrio05span></div>
+              </StyledTtulo09>
+              <StyledAo01>
+                <div><StyledRtulo29span>Ver todos</StyledRtulo29span></div>
+                <StyledArrowupright01>
+                  <StyledVector27 />
+                </StyledArrowupright01>
+              </StyledAo01>
+            </StyledCabealho07>
+            <StyledRelatrios>
+              <StyledRelatrio>
+                <StyledFicheiro>
+                  <div><StyledTipospan>PDF</StyledTipospan></div>
+                </StyledFicheiro>
+                <StyledInformao>
+                  <StyledNome02><StyledNome02span>Impacto ambiental mensal</StyledNome02span></StyledNome02>
+                  <StyledMetadados><StyledMetadadosspan>Setembro 2026 · 24 páginas</StyledMetadadosspan></StyledMetadados>
+                </StyledInformao>
+                <StyledAes01>
+                  <StyledVisualizar>
+                    <StyledEye>
+                      <StyledVector28 />
+                    </StyledEye>
+                  </StyledVisualizar>
+                  <StyledExportar01>
+                    <StyledDownload01>
+                      <StyledVector29 />
+                    </StyledDownload01>
+                  </StyledExportar01>
+                </StyledAes01>
+              </StyledRelatrio>
+              <StyledRelatrio01>
+                <StyledFicheiro01>
+                  <div><StyledTipo01span>XLSX</StyledTipo01span></div>
+                </StyledFicheiro01>
+                <StyledInformao01>
+                  <StyledNome03><StyledNome03span>Desempenho por freguesia</StyledNome03span></StyledNome03>
+                  <StyledMetadados01><StyledMetadados01span>3.º trimestre · folha de cálculo</StyledMetadados01span></StyledMetadados01>
+                </StyledInformao01>
+                <StyledAes02>
+                  <StyledVisualizar01>
+                    <StyledEye01>
+                      <StyledVector30 />
+                    </StyledEye01>
+                  </StyledVisualizar01>
+                  <StyledExportar02>
+                    <StyledDownload02>
+                      <StyledVector31 />
+                    </StyledDownload02>
+                  </StyledExportar02>
+                </StyledAes02>
+              </StyledRelatrio01>
+              <StyledRelatrio02>
+                <StyledFicheiro02>
+                  <div><StyledTipo02span>PDF</StyledTipo02span></div>
+                </StyledFicheiro02>
+                <StyledInformao02>
+                  <StyledNome04><StyledNome04span>Metas de circularidade</StyledNome04span></StyledNome04>
+                  <StyledMetadados02><StyledMetadados02span>Progresso anual · atualizado hoje</StyledMetadados02span></StyledMetadados02>
+                </StyledInformao02>
+                <StyledAes03>
+                  <StyledVisualizar02>
+                    <StyledEye02>
+                      <StyledVector32 />
+                    </StyledEye02>
+                  </StyledVisualizar02>
+                  <StyledExportar03>
+                    <StyledDownload03>
+                      <StyledVector33 />
+                    </StyledDownload03>
+                  </StyledExportar03>
+                </StyledAes03>
+              </StyledRelatrio02>
+            </StyledRelatrios>
+            <StyledBalano>
+              <StyledSprout>
+                <StyledVector34 />
+              </StyledSprout>
+              <StyledMensagem01><StyledMensagem01span>Meta anual atingida</StyledMensagem01span></StyledMensagem01>
+              <div><StyledProgressospan>81%</StyledProgressospan></div>
+            </StyledBalano>
+          </StyledRelatriosdeimpacto>
+          <StyledAlertaseintegraes>
+            <StyledCabealho08>
+              <StyledTtulo11>
+                <div><StyledTtulo12span>Alertas automáticos</StyledTtulo12span></div>
+                <div><StyledDescrio06span>8 ativos · 2 de prioridade alta</StyledDescrio06span></div>
+              </StyledTtulo11>
+              <StyledContagem01>
+                <div><StyledValor12span>8</StyledValor12span></div>
+              </StyledContagem01>
+            </StyledCabealho08>
+            <StyledListadealertas>
+              <StyledAlertaautomtico>
+                <StyledCone03>
+                  <StyledCirclealert>
+                    <StyledVector35 />
+                  </StyledCirclealert>
+                </StyledCone03>
+                <StyledMensagem02>
+                  <StyledTtulo13><StyledTtulo13span>Recolha urgente em 3 ecopontos</StyledTtulo13span></StyledTtulo13>
+                  <StyledDetalhe03><StyledDetalhe03span>Pragal · acima de 90% · há 4 min</StyledDetalhe03span></StyledDetalhe03>
+                </StyledMensagem02>
+                <StyledChevronright>
+                  <StyledVector36 />
+                </StyledChevronright>
+              </StyledAlertaautomtico>
+              <StyledAlertaautomtico01>
+                <StyledCone04>
+                  <StyledThermometersun>
+                    <StyledVector37 />
+                  </StyledThermometersun>
+                </StyledCone04>
+                <StyledMensagem03>
+                  <StyledTtulo14><StyledTtulo14span>Temperatura elevada no ECO-0512</StyledTtulo14span></StyledTtulo14>
+                  <StyledDetalhe04><StyledDetalhe04span>Costa da Caparica · 48,6 °C · há 12 min</StyledDetalhe04span></StyledDetalhe04>
+                </StyledMensagem03>
+                <StyledChevronright01>
+                  <StyledVector38 />
+                </StyledChevronright01>
+              </StyledAlertaautomtico01>
+              <StyledAlertaautomtico02>
+                <StyledCone05>
+                  <StyledWifioff>
+                    <StyledVector39 />
+                  </StyledWifioff>
+                </StyledCone05>
+                <StyledMensagem04>
+                  <StyledTtulo15><StyledTtulo15span>Falha de conectividade detetada</StyledTtulo15span></StyledTtulo15>
+                  <StyledDetalhe05><StyledDetalhe05span>Trafaria · 2 sensores offline · há 28 min</StyledDetalhe05span></StyledDetalhe05>
+                </StyledMensagem04>
+                <StyledChevronright02>
+                  <StyledVector40 />
+                </StyledChevronright02>
+              </StyledAlertaautomtico02>
+            </StyledListadealertas>
+            <StyledIntegraesmunicipais>
+              <StyledTtulo16>
+                <div><StyledRtulo30span>Integrações municipais</StyledRtulo30span></div>
+                <div><StyledEstado02span>5 sincronizadas</StyledEstado02span></div>
+              </StyledTtulo16>
+              <StyledServios>
+                <StyledServio>
+                  <div><StyledNome05span>SIGA</StyledNome05span></div>
+                </StyledServio>
+                <StyledServio01>
+                  <div><StyledNome06span>ERP</StyledNome06span></div>
+                </StyledServio01>
+                <StyledServio02>
+                  <div><StyledNome07span>GIS</StyledNome07span></div>
+                </StyledServio02>
+                <StyledServio03>
+                  <div><StyledNome08span>+2</StyledNome08span></div>
+                </StyledServio03>
+              </StyledServios>
+            </StyledIntegraesmunicipais>
+          </StyledAlertaseintegraes>
+        </StyledOperaeseimpacto>
+      </StyledReadetrabalho>
+    </StyledPainelEcoBeta>
+  );
+};

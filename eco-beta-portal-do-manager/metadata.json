@@ -1,0 +1,6 @@
+{
+  "name": "Eco beta — Portal do Manager",
+  "description": "Portal de gestão operacional, telemetria de ecopontos e programa Stare Beach Luanda 2026 da ECO BETA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_MICROSOFT_COPILOT"]
+}

@@ -1,0 +1,1187 @@
+import React from "react";
+import styled from "styled-components";
+
+const StyledTimespan = styled.span`
+  color: #181C2E;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledVector = styled.div`
+  width: 16.32px;
+  height: 6.73px;
+  left: 0px;
+  top: 2.41px;
+  position: absolute;
+  background: #181C2E;
+`;
+
+const StyledVector01 = styled.div`
+  width: 12.86px;
+  height: 6.78px;
+  left: 0.75px;
+  top: 1.83px;
+  position: absolute;
+  background: #181C2E;
+`;
+
+const StyledVector02 = styled.div`
+  width: 24.40px;
+  height: 7.15px;
+  left: 0px;
+  top: 2.20px;
+  position: absolute;
+  background: #181C2E;
+`;
+
+const StyledVector03 = styled.div`
+  width: 12px;
+  height: 7px;
+  left: 3px;
+  top: 2.50px;
+  position: absolute;
+  outline: 2px #181C2E solid;
+  outline-offset: -1px;
+`;
+
+const StyledAdmingeralspan = styled.span`
+  color: #0097B2;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  text-transform: uppercase;
+  word-wrap: break-word;
+`;
+
+const StyledUtilizadoresspan = styled.span`
+  color: #181C2E;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledVector04 = styled.div`
+  width: 13.50px;
+  height: 15px;
+  left: 2.25px;
+  top: 1.50px;
+  position: absolute;
+  outline: 2px white solid;
+  outline-offset: -1px;
+`;
+
+const StyledVector05 = styled.div`
+  width: 12px;
+  height: 12px;
+  left: 2px;
+  top: 2px;
+  position: absolute;
+  outline: 2px #676767 solid;
+  outline-offset: -1px;
+`;
+
+const StyledPesquisarutilizadorspan = styled.span`
+  color: #676767;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledPesquisarutilizador = styled.p`
+  flex: 1 1 0;
+`;
+
+const StyledVector06 = styled.div`
+  width: 15px;
+  height: 14.25px;
+  left: 1.50px;
+  top: 2.25px;
+  position: absolute;
+  outline: 2px #0097B2 solid;
+  outline-offset: -1px;
+`;
+
+const StyledNspan = styled.span`
+  color: #0097B2;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledNguizechiwololospan = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledNguizeemailcomspan = styled.span`
+  color: #676767;
+  font-size: 11px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledNguizeemailcom = styled.p`
+  width: 150px;
+`;
+
+const Styled45000ptsspan = styled.span`
+  color: #0097B2;
+  font-size: 11px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledAtivospan = styled.span`
+  color: #00BF63;
+  font-size: 9px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledVector07 = styled.div`
+  width: 3.50px;
+  height: 7px;
+  left: 5.25px;
+  top: 3.50px;
+  position: absolute;
+  outline: 2px #A0A5BA solid;
+  outline-offset: -1px;
+`;
+
+const StyledAspan = styled.span`
+  color: #0097B2;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledAnasilvaspan = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledAnasilvaoutlookcomspan = styled.span`
+  color: #676767;
+  font-size: 11px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledAnasilvaoutlookcom = styled.p`
+  width: 150px;
+`;
+
+const Styled12400ptsspan = styled.span`
+  color: #0097B2;
+  font-size: 11px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledAtivo01span = styled.span`
+  color: #00BF63;
+  font-size: 9px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledVector08 = styled.div`
+  width: 3.50px;
+  height: 7px;
+  left: 5.25px;
+  top: 3.50px;
+  position: absolute;
+  outline: 2px #A0A5BA solid;
+  outline-offset: -1px;
+`;
+
+const StyledMspan = styled.span`
+  color: #0097B2;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledMarcoscostaspan = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledMarcoscgmailcomspan = styled.span`
+  color: #676767;
+  font-size: 11px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledMarcoscgmailcom = styled.p`
+  width: 150px;
+`;
+
+const Styled8500ptsspan = styled.span`
+  color: #0097B2;
+  font-size: 11px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledAtivo02span = styled.span`
+  color: #00BF63;
+  font-size: 9px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledVector09 = styled.div`
+  width: 3.50px;
+  height: 7px;
+  left: 5.25px;
+  top: 3.50px;
+  position: absolute;
+  outline: 2px #A0A5BA solid;
+  outline-offset: -1px;
+`;
+
+const StyledA01span = styled.span`
+  color: #0097B2;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledAlbertomateusspan = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledAlbertomateusnetaospan = styled.span`
+  color: #676767;
+  font-size: 11px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledAlbertomateusnetao = styled.p`
+  width: 150px;
+`;
+
+const Styled0ptsspan = styled.span`
+  color: #0097B2;
+  font-size: 11px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledSuspensospan = styled.span`
+  color: #FF3326;
+  font-size: 9px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledVector10 = styled.div`
+  width: 3.50px;
+  height: 7px;
+  left: 5.25px;
+  top: 3.50px;
+  position: absolute;
+  outline: 2px #A0A5BA solid;
+  outline-offset: -1px;
+`;
+
+const StyledBspan = styled.span`
+  color: #0097B2;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledBeatrizgomesspan = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledBeatrizggmailcomspan = styled.span`
+  color: #676767;
+  font-size: 11px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledBeatrizggmailcom = styled.p`
+  width: 150px;
+`;
+
+const Styled3200ptsspan = styled.span`
+  color: #0097B2;
+  font-size: 11px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledAtivo03span = styled.span`
+  color: #00BF63;
+  font-size: 9px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledVector11 = styled.div`
+  width: 3.50px;
+  height: 7px;
+  left: 5.25px;
+  top: 3.50px;
+  position: absolute;
+  outline: 2px #A0A5BA solid;
+  outline-offset: -1px;
+`;
+
+const StyledVector12 = styled.div`
+  width: 15px;
+  height: 15.83px;
+  left: 2.50px;
+  top: 1.67px;
+  position: absolute;
+  outline: 2px #A0A5BA solid;
+  outline-offset: -1px;
+`;
+
+const StyledInciospan = styled.span`
+  color: #A0A5BA;
+  font-size: 9px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledVector13 = styled.div`
+  width: 16.67px;
+  height: 15px;
+  left: 1.67px;
+  top: 2.50px;
+  position: absolute;
+  outline: 2px #0097B2 solid;
+  outline-offset: -1px;
+`;
+
+const StyledUtilizadores01span = styled.span`
+  color: #0097B2;
+  font-size: 9px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledVector14 = styled.div`
+  width: 13.33px;
+  height: 16.67px;
+  left: 3.33px;
+  top: 1.67px;
+  position: absolute;
+  outline: 2px #A0A5BA solid;
+  outline-offset: -1px;
+`;
+
+const StyledAgentesspan = styled.span`
+  color: #A0A5BA;
+  font-size: 9px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledVector15 = styled.div`
+  width: 15px;
+  height: 15px;
+  left: 2.50px;
+  top: 2.50px;
+  position: absolute;
+  outline: 2px #A0A5BA solid;
+  outline-offset: -1px;
+`;
+
+const StyledRelatriosspan = styled.span`
+  color: #A0A5BA;
+  font-size: 9px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledVector16 = styled.div`
+  width: 14.93px;
+  height: 16.64px;
+  left: 2.54px;
+  top: 1.68px;
+  position: absolute;
+  outline: 2px #A0A5BA solid;
+  outline-offset: -1px;
+`;
+
+const StyledDefiniesspan = styled.span`
+  color: #A0A5BA;
+  font-size: 9px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledTextWrapper = styled.div`
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 2px;
+  display: inline-flex;
+`;
+
+const StyledAvatar = styled.div`
+  width: 36px;
+  height: 32px;
+  background: #ECF0F4;
+  border-radius: 18px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledUserInfo = styled.div`
+  flex: 1 1 0;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 2px;
+  display: inline-flex;
+`;
+
+const StyledStatus = styled.div`
+  padding-left: 8px;
+  padding-right: 8px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  background: rgba(0, 191, 99, 0.08);
+  border-radius: 6px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledAvatar01 = styled.div`
+  width: 36px;
+  height: 32px;
+  background: #ECF0F4;
+  border-radius: 18px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledUserInfo01 = styled.div`
+  flex: 1 1 0;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 2px;
+  display: inline-flex;
+`;
+
+const StyledStatus01 = styled.div`
+  padding-left: 8px;
+  padding-right: 8px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  background: rgba(0, 191, 99, 0.08);
+  border-radius: 6px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledAvatar02 = styled.div`
+  width: 36px;
+  height: 32px;
+  background: #ECF0F4;
+  border-radius: 18px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledUserInfo02 = styled.div`
+  flex: 1 1 0;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 2px;
+  display: inline-flex;
+`;
+
+const StyledStatus02 = styled.div`
+  padding-left: 8px;
+  padding-right: 8px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  background: rgba(0, 191, 99, 0.08);
+  border-radius: 6px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledAvatar03 = styled.div`
+  width: 36px;
+  height: 32px;
+  background: #ECF0F4;
+  border-radius: 18px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledUserInfo03 = styled.div`
+  flex: 1 1 0;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 2px;
+  display: inline-flex;
+`;
+
+const StyledStatus03 = styled.div`
+  padding-left: 8px;
+  padding-right: 8px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  background: rgba(255, 51, 38, 0.08);
+  border-radius: 6px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledAvatar04 = styled.div`
+  width: 36px;
+  height: 32px;
+  background: #ECF0F4;
+  border-radius: 18px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledUserInfo04 = styled.div`
+  flex: 1 1 0;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 2px;
+  display: inline-flex;
+`;
+
+const StyledStatus04 = styled.div`
+  padding-left: 8px;
+  padding-right: 8px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  background: rgba(0, 191, 99, 0.08);
+  border-radius: 6px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledIossignal = styled.div`
+  width: 17px;
+  height: 11px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledIoswifisignal = styled.div`
+  width: 15px;
+  height: 11px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledIosbatteryfull = styled.div`
+  width: 25px;
+  height: 11px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledMenu = styled.div`
+  width: 18px;
+  height: 12px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledBell = styled.div`
+  width: 18px;
+  height: 18px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledSearch = styled.div`
+  width: 16px;
+  height: 16px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledFilter = styled.div`
+  width: 18px;
+  height: 18px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledChevronright = styled.div`
+  width: 14px;
+  height: 14px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledChevronright01 = styled.div`
+  width: 14px;
+  height: 14px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledChevronright02 = styled.div`
+  width: 14px;
+  height: 14px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledChevronright03 = styled.div`
+  width: 14px;
+  height: 14px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledChevronright04 = styled.div`
+  width: 14px;
+  height: 14px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledHome = styled.div`
+  width: 20px;
+  height: 20px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledUsers = styled.div`
+  width: 20px;
+  height: 20px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledShield = styled.div`
+  width: 20px;
+  height: 20px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledChartline = styled.div`
+  width: 20px;
+  height: 20px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledSettings = styled.div`
+  width: 20px;
+  height: 20px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledIcons = styled.div`
+  justify-content: flex-start;
+  align-items: center;
+  gap: 6px;
+  display: flex;
+`;
+
+const StyledMenuCircle = styled.div`
+  width: 40px;
+  height: 40px;
+  background: #ECF0F4;
+  border-radius: 20px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledNotificationBell = styled.div`
+  width: 40px;
+  height: 40px;
+  background: #181C2E;
+  border-radius: 20px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledSearchBar = styled.div`
+  align-self: stretch;
+  padding: 12px;
+  background: white;
+  border-radius: 12px;
+  outline: 1px #ECF0F4 solid;
+  outline-offset: -1px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledRightGroup = styled.div`
+  justify-content: flex-start;
+  align-items: center;
+  gap: 8px;
+  display: flex;
+`;
+
+const StyledRightGroup01 = styled.div`
+  justify-content: flex-start;
+  align-items: center;
+  gap: 8px;
+  display: flex;
+`;
+
+const StyledRightGroup02 = styled.div`
+  justify-content: flex-start;
+  align-items: center;
+  gap: 8px;
+  display: flex;
+`;
+
+const StyledRightGroup03 = styled.div`
+  justify-content: flex-start;
+  align-items: center;
+  gap: 8px;
+  display: flex;
+`;
+
+const StyledRightGroup04 = styled.div`
+  justify-content: flex-start;
+  align-items: center;
+  gap: 8px;
+  display: flex;
+`;
+
+const StyledTabdashboard = styled.div`
+  width: 64px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  display: inline-flex;
+`;
+
+const StyledTabusers = styled.div`
+  width: 64px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  display: inline-flex;
+`;
+
+const StyledTabagents = styled.div`
+  width: 64px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  display: inline-flex;
+`;
+
+const StyledTabreports = styled.div`
+  width: 64px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  display: inline-flex;
+`;
+
+const StyledTabsettings = styled.div`
+  width: 64px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  display: inline-flex;
+`;
+
+const StyledStatusbar = styled.div`
+  align-self: stretch;
+  height: 44px;
+  padding-left: 20px;
+  padding-right: 20px;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledLeftInfo = styled.div`
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  display: flex;
+`;
+
+const StyledUserRow = styled.div`
+  align-self: stretch;
+  padding: 12px;
+  background: white;
+  border-radius: 12px;
+  outline: 1px #ECF0F4 solid;
+  outline-offset: -1px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledUserRow01 = styled.div`
+  align-self: stretch;
+  padding: 12px;
+  background: white;
+  border-radius: 12px;
+  outline: 1px #ECF0F4 solid;
+  outline-offset: -1px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledUserRow02 = styled.div`
+  align-self: stretch;
+  padding: 12px;
+  background: white;
+  border-radius: 12px;
+  outline: 1px #ECF0F4 solid;
+  outline-offset: -1px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledUserRow03 = styled.div`
+  align-self: stretch;
+  padding: 12px;
+  background: white;
+  border-radius: 12px;
+  outline: 1px #ECF0F4 solid;
+  outline-offset: -1px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledUserRow04 = styled.div`
+  align-self: stretch;
+  padding: 12px;
+  background: white;
+  border-radius: 12px;
+  outline: 1px #ECF0F4 solid;
+  outline-offset: -1px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledBottomNav = styled.div`
+  align-self: stretch;
+  height: 64px;
+  padding-left: 12px;
+  padding-right: 12px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  background: white;
+  border-top: 1px #ECF0F4 solid;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledAgentHeader = styled.div`
+  align-self: stretch;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  background: white;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledUserList = styled.div`
+  align-self: stretch;
+  flex: 1 1 0;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: flex;
+`;
+
+const StyledBody = styled.div`
+  align-self: stretch;
+  flex: 1 1 0;
+  padding: 16px;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 16px;
+  display: flex;
+`;
+
+const StyledGestaodeutilizadores = styled.div`
+  width: 375px;
+  height: 812px;
+  background: #F6F8FB;
+  overflow: hidden;
+  border-radius: 20px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+export const GestaoDeUtilizadores = () => {
+  return (
+    <StyledGestaodeutilizadores>
+      <StyledStatusbar>
+        <div><StyledTimespan>12:30</StyledTimespan></div>
+        <StyledIcons>
+          <StyledIossignal>
+            <StyledVector />
+          </StyledIossignal>
+          <StyledIoswifisignal>
+            <StyledVector01 />
+          </StyledIoswifisignal>
+          <StyledIosbatteryfull>
+            <StyledVector02 />
+          </StyledIosbatteryfull>
+        </StyledIcons>
+      </StyledStatusbar>
+      <StyledAgentHeader>
+        <StyledLeftInfo>
+          <StyledMenuCircle>
+            <StyledMenu>
+              <StyledVector03 />
+            </StyledMenu>
+          </StyledMenuCircle>
+          <StyledTextWrapper>
+            <div><StyledAdmingeralspan>ADMIN GERAL</StyledAdmingeralspan></div>
+            <div><StyledUtilizadoresspan>Utilizadores</StyledUtilizadoresspan></div>
+          </StyledTextWrapper>
+        </StyledLeftInfo>
+        <StyledNotificationBell>
+          <StyledBell>
+            <StyledVector04 />
+          </StyledBell>
+        </StyledNotificationBell>
+      </StyledAgentHeader>
+      <StyledBody>
+        <StyledSearchBar>
+          <StyledSearch>
+            <StyledVector05 />
+          </StyledSearch>
+          <StyledPesquisarutilizador><StyledPesquisarutilizadorspan>Pesquisar utilizador...</StyledPesquisarutilizadorspan></StyledPesquisarutilizador>
+          <StyledFilter>
+            <StyledVector06 />
+          </StyledFilter>
+        </StyledSearchBar>
+        <StyledUserList>
+          <StyledUserRow>
+            <StyledAvatar>
+              <div><StyledNspan>N</StyledNspan></div>
+            </StyledAvatar>
+            <StyledUserInfo>
+              <div><StyledNguizechiwololospan>NGUIZE CHIWOLOLO</StyledNguizechiwololospan></div>
+              <StyledNguizeemailcom><StyledNguizeemailcomspan>nguize@email.com</StyledNguizeemailcomspan></StyledNguizeemailcom>
+              <div><Styled45000ptsspan>45.000 PTS</Styled45000ptsspan></div>
+            </StyledUserInfo>
+            <StyledRightGroup>
+              <StyledStatus>
+                <div><StyledAtivospan>Ativo</StyledAtivospan></div>
+              </StyledStatus>
+              <StyledChevronright>
+                <StyledVector07 />
+              </StyledChevronright>
+            </StyledRightGroup>
+          </StyledUserRow>
+          <StyledUserRow01>
+            <StyledAvatar01>
+              <div><StyledAspan>A</StyledAspan></div>
+            </StyledAvatar01>
+            <StyledUserInfo01>
+              <div><StyledAnasilvaspan>ANA SILVA</StyledAnasilvaspan></div>
+              <StyledAnasilvaoutlookcom><StyledAnasilvaoutlookcomspan>ana.silva@outlook.com</StyledAnasilvaoutlookcomspan></StyledAnasilvaoutlookcom>
+              <div><Styled12400ptsspan>12.400 PTS</Styled12400ptsspan></div>
+            </StyledUserInfo01>
+            <StyledRightGroup01>
+              <StyledStatus01>
+                <div><StyledAtivo01span>Ativo</StyledAtivo01span></div>
+              </StyledStatus01>
+              <StyledChevronright01>
+                <StyledVector08 />
+              </StyledChevronright01>
+            </StyledRightGroup01>
+          </StyledUserRow01>
+          <StyledUserRow02>
+            <StyledAvatar02>
+              <div><StyledMspan>M</StyledMspan></div>
+            </StyledAvatar02>
+            <StyledUserInfo02>
+              <div><StyledMarcoscostaspan>MARCOS COSTA</StyledMarcoscostaspan></div>
+              <StyledMarcoscgmailcom><StyledMarcoscgmailcomspan>marcos.c@gmail.com</StyledMarcoscgmailcomspan></StyledMarcoscgmailcom>
+              <div><Styled8500ptsspan>8.500 PTS</Styled8500ptsspan></div>
+            </StyledUserInfo02>
+            <StyledRightGroup02>
+              <StyledStatus02>
+                <div><StyledAtivo02span>Ativo</StyledAtivo02span></div>
+              </StyledStatus02>
+              <StyledChevronright02>
+                <StyledVector09 />
+              </StyledChevronright02>
+            </StyledRightGroup02>
+          </StyledUserRow02>
+          <StyledUserRow03>
+            <StyledAvatar03>
+              <div><StyledA01span>A</StyledA01span></div>
+            </StyledAvatar03>
+            <StyledUserInfo03>
+              <div><StyledAlbertomateusspan>ALBERTO MATEUS</StyledAlbertomateusspan></div>
+              <StyledAlbertomateusnetao><StyledAlbertomateusnetaospan>alberto.mateus@net.ao</StyledAlbertomateusnetaospan></StyledAlbertomateusnetao>
+              <div><Styled0ptsspan>0 PTS</Styled0ptsspan></div>
+            </StyledUserInfo03>
+            <StyledRightGroup03>
+              <StyledStatus03>
+                <div><StyledSuspensospan>Suspenso</StyledSuspensospan></div>
+              </StyledStatus03>
+              <StyledChevronright03>
+                <StyledVector10 />
+              </StyledChevronright03>
+            </StyledRightGroup03>
+          </StyledUserRow03>
+          <StyledUserRow04>
+            <StyledAvatar04>
+              <div><StyledBspan>B</StyledBspan></div>
+            </StyledAvatar04>
+            <StyledUserInfo04>
+              <div><StyledBeatrizgomesspan>BEATRIZ GOMES</StyledBeatrizgomesspan></div>
+              <StyledBeatrizggmailcom><StyledBeatrizggmailcomspan>beatriz.g@gmail.com</StyledBeatrizggmailcomspan></StyledBeatrizggmailcom>
+              <div><Styled3200ptsspan>3.200 PTS</Styled3200ptsspan></div>
+            </StyledUserInfo04>
+            <StyledRightGroup04>
+              <StyledStatus04>
+                <div><StyledAtivo03span>Ativo</StyledAtivo03span></div>
+              </StyledStatus04>
+              <StyledChevronright04>
+                <StyledVector11 />
+              </StyledChevronright04>
+            </StyledRightGroup04>
+          </StyledUserRow04>
+        </StyledUserList>
+      </StyledBody>
+      <StyledBottomNav>
+        <StyledTabdashboard>
+          <StyledHome>
+            <StyledVector12 />
+          </StyledHome>
+          <div><StyledInciospan>Início</StyledInciospan></div>
+        </StyledTabdashboard>
+        <StyledTabusers>
+          <StyledUsers>
+            <StyledVector13 />
+          </StyledUsers>
+          <div><StyledUtilizadores01span>Utilizadores</StyledUtilizadores01span></div>
+        </StyledTabusers>
+        <StyledTabagents>
+          <StyledShield>
+            <StyledVector14 />
+          </StyledShield>
+          <div><StyledAgentesspan>Agentes</StyledAgentesspan></div>
+        </StyledTabagents>
+        <StyledTabreports>
+          <StyledChartline>
+            <StyledVector15 />
+          </StyledChartline>
+          <div><StyledRelatriosspan>Relatórios</StyledRelatriosspan></div>
+        </StyledTabreports>
+        <StyledTabsettings>
+          <StyledSettings>
+            <StyledVector16 />
+          </StyledSettings>
+          <div><StyledDefiniesspan>Definições</StyledDefiniesspan></div>
+        </StyledTabsettings>
+      </StyledBottomNav>
+    </StyledGestaodeutilizadores>
+  );
+};

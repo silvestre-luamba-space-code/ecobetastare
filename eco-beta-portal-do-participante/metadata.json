@@ -1,0 +1,6 @@
+{
+  "name": "ECO BETA",
+  "description": "Portal do participante ECO BETA e Stare School Luanda 2026: registe depósitos de reciclagem com código QR, acompanhe pontos, carteira digital, ranking e candidatura a agente de validação.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_MICROSOFT_COPILOT"]
+}

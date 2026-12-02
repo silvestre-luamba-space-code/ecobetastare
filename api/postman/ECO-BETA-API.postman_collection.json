@@ -1,0 +1,281 @@
+{
+  "info": {
+    "_postman_id": "d6032bd8-22ed-4e16-843d-8be10ae84185",
+    "name": "ECO BETA API - Local Smoke Tests",
+    "description": "Health, discovery, validation, and disposable CRUD smoke tests for the local API.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/health"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('API and Supabase are connected', function () {",
+              "  pm.response.to.have.status(200);",
+              "  const body = pm.response.json();",
+              "  pm.expect(body.status).to.eql('ok');",
+              "  pm.expect(body.database).to.eql('connected');",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API discovery",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/v1"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Lists API apps, resources, and methods', function () {",
+              "  pm.response.to.have.status(200);",
+              "  const body = pm.response.json();",
+              "  pm.expect(body.version).to.eql('v1');",
+              "  pm.expect(body.apps).to.include(pm.environment.get('app'));",
+              "  pm.expect(body.resources).to.include(pm.environment.get('resource'));",
+              "  pm.expect(body.endpoints).to.have.property('create');",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Reject unknown app",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/v1/not-an-app/deposits"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Unknown app returns 404', function () {",
+              "  pm.response.to.have.status(404);",
+              "  pm.expect(pm.response.json().error).to.be.a('string');",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Reject invalid pagination",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/v1/{{app}}/{{resource}}?page=1&limit=101"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Page limit above 100 returns 400', function () {",
+              "  pm.response.to.have.status(400);",
+              "  pm.expect(pm.response.json().error).to.be.a('string');",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Create disposable deposit",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"participantName\": \"Postman smoke test\",\n  \"participantType\": \"QA\",\n  \"material\": \"Plástico\",\n  \"description\": \"Disposable record created by the Postman collection\",\n  \"estimatedWeightGrams\": 1200,\n  \"location\": \"Postman\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": "{{baseUrl}}/api/v1/{{app}}/{{resource}}"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Record is created and its id is saved', function () {",
+              "  pm.response.to.have.status(201);",
+              "  const body = pm.response.json();",
+              "  pm.expect(body.item.id).to.be.a('string').and.not.empty;",
+              "  pm.expect(body.item.app).to.eql(pm.environment.get('app'));",
+              "  pm.expect(body.item.participantName).to.eql('Postman smoke test');",
+              "  pm.collectionVariables.set('recordId', body.item.id);",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "List records",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/v1/{{app}}/{{resource}}?page=1&limit=10"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Returns paginated records including the smoke test', function () {",
+              "  pm.response.to.have.status(200);",
+              "  const body = pm.response.json();",
+              "  pm.expect(body.items).to.be.an('array');",
+              "  pm.expect(body.total).to.be.a('number');",
+              "  pm.expect(body.page).to.eql(1);",
+              "  pm.expect(body.limit).to.eql(10);",
+              "  pm.expect(body.items.some(function (item) { return item.id === pm.collectionVariables.get('recordId'); })).to.eql(true);",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Get created record",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/v1/{{app}}/{{resource}}/{{recordId}}"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Reads the created record', function () {",
+              "  pm.response.to.have.status(200);",
+              "  pm.expect(pm.response.json().item.id).to.eql(pm.collectionVariables.get('recordId'));",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Update created record",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"description\": \"Updated by the Postman smoke test\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": "{{baseUrl}}/api/v1/{{app}}/{{resource}}/{{recordId}}"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Updates the record', function () {",
+              "  pm.response.to.have.status(200);",
+              "  const item = pm.response.json().item;",
+              "  pm.expect(item.id).to.eql(pm.collectionVariables.get('recordId'));",
+              "  pm.expect(item.description).to.eql('Updated by the Postman smoke test');",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Delete created record",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": "{{baseUrl}}/api/v1/{{app}}/{{resource}}/{{recordId}}"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Deletes the record', function () {",
+              "  pm.response.to.have.status(204);",
+            "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Confirm deleted record is not found",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/v1/{{app}}/{{resource}}/{{recordId}}"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Deleted record returns 404', function () {",
+              "  pm.response.to.have.status(404);",
+              "  pm.expect(pm.response.json().error).to.eql('Record not found.');",
+              "  pm.collectionVariables.unset('recordId');",
+              "});"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "recordId",
+      "value": ""
+    }
+  ]
+}

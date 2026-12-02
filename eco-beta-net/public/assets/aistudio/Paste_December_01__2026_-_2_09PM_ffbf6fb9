@@ -1,0 +1,4302 @@
+import React from "react";
+import styled from "styled-components";
+
+const StyledPagamentosmanuaisspan = styled.span`
+  color: #181C2E;
+  font-size: 17px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 24px;
+  word-wrap: break-word;
+`;
+
+const StyledPagamentosmanuais = styled.p`
+  align-self: stretch;
+`;
+
+const StyledAdmingeralmarketspan = styled.span`
+  color: #0097B2;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 17px;
+  word-wrap: break-word;
+`;
+
+const StyledADMINGERALMARKET = styled.p`
+  align-self: stretch;
+`;
+
+const StyledValidaodepagamentosspan = styled.span`
+  color: #181C2E;
+  font-size: 23px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 32px;
+  word-wrap: break-word;
+`;
+
+const StyledValidaodepagamentos = styled.p`
+  align-self: stretch;
+`;
+
+const Styled3pagamentosporvalidarspan = styled.span`
+  color: #0097B2;
+  font-size: 18px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 25px;
+  word-wrap: break-word;
+`;
+
+const Styled3pagamentosporvalidar = styled.p`
+  align-self: stretch;
+`;
+
+const Styled4350000kzemanlisespan = styled.span`
+  color: #687086;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const Styled4350000Kzemanlise = styled.p`
+  align-self: stretch;
+`;
+
+const StyledPesquisarpedidoouclientespan = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledPesquisarpedidooucliente = styled.p`
+  align-self: stretch;
+`;
+
+const StyledPendentes3span = styled.span`
+  color: #0097B2;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 17px;
+  word-wrap: break-word;
+`;
+
+const StyledPendentes3 = styled.p`
+  flex: 1 1 0;
+`;
+
+const StyledAprovadosspan = styled.span`
+  color: #687086;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 17px;
+  word-wrap: break-word;
+`;
+
+const StyledAprovados = styled.p`
+  flex: 1 1 0;
+`;
+
+const StyledRecusadosspan = styled.span`
+  color: #687086;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 17px;
+  word-wrap: break-word;
+`;
+
+const StyledRecusados = styled.p`
+  flex: 1 1 0;
+`;
+
+const StyledMkt024801span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledMKT0248 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  display: inline-flex;
+`;
+
+const Styled2075000kzspan = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const Styled2075000Kz = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledAnasilvaspan = styled.span`
+  color: #181C2E;
+  font-size: 16px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 22px;
+  word-wrap: break-word;
+`;
+
+const StyledAnaSilva = styled.p`
+  align-self: stretch;
+`;
+
+const StyledH5minpdf12mbspan = styled.span`
+  color: #687086;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 17px;
+  word-wrap: break-word;
+`;
+
+const StyledH5minPDF12MB = styled.p`
+  align-self: stretch;
+`;
+
+const StyledAaguardarvalidaospan = styled.span`
+  color: #8A6100;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 17px;
+  word-wrap: break-word;
+`;
+
+const StyledAaguardarvalidao = styled.p`
+  align-self: stretch;
+`;
+
+const StyledValidarcomprovativospan = styled.span`
+  color: #0097B2;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledValidarcomprovativo = styled.p`
+  align-self: stretch;
+`;
+
+const StyledMkt024701span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledMKT024701 = styled.p`
+  flex: 1 1 0;
+`;
+
+const Styled950000kzspan = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const Styled950000Kz = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledPedrocostaspan = styled.span`
+  color: #181C2E;
+  font-size: 16px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 22px;
+  word-wrap: break-word;
+`;
+
+const StyledPedroCosta = styled.p`
+  align-self: stretch;
+`;
+
+const StyledH18minjpg840kbspan = styled.span`
+  color: #687086;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 17px;
+  word-wrap: break-word;
+`;
+
+const StyledH18minJPG840KB = styled.p`
+  align-self: stretch;
+`;
+
+const StyledAaguardarvalidao01span = styled.span`
+  color: #8A6100;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 17px;
+  word-wrap: break-word;
+`;
+
+const StyledAaguardarvalidao01 = styled.p`
+  align-self: stretch;
+`;
+
+const StyledValidarcomprovativo01span = styled.span`
+  color: #0097B2;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledValidarcomprovativo01 = styled.p`
+  align-self: stretch;
+`;
+
+const StyledMkt024601span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledMKT024601 = styled.p`
+  flex: 1 1 0;
+`;
+
+const Styled1325000kzspan = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const Styled1325000Kz = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledMariasantosspan = styled.span`
+  color: #181C2E;
+  font-size: 16px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 22px;
+  word-wrap: break-word;
+`;
+
+const StyledMariaSantos = styled.p`
+  align-self: stretch;
+`;
+
+const StyledH42minpdf960kbspan = styled.span`
+  color: #687086;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 17px;
+  word-wrap: break-word;
+`;
+
+const StyledH42minPDF960KB = styled.p`
+  align-self: stretch;
+`;
+
+const StyledAaguardarvalidao02span = styled.span`
+  color: #8A6100;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 17px;
+  word-wrap: break-word;
+`;
+
+const StyledAaguardarvalidao02 = styled.p`
+  align-self: stretch;
+`;
+
+const StyledValidarcomprovativo02span = styled.span`
+  color: #0097B2;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledValidarcomprovativo02 = styled.p`
+  align-self: stretch;
+`;
+
+const StyledDadosevaloresdedemonstraospan = styled.span`
+  color: #687086;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 17px;
+  word-wrap: break-word;
+`;
+
+const StyledDadosevaloresdedemonstrao = styled.p`
+  align-self: stretch;
+`;
+
+const StyledInciopagamentosdefinies01span = styled.span`
+  color: #0097B2;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledIncioPagamentosDefinies01 = styled.p`
+  align-self: stretch;
+  text-align: center;
+`;
+
+const StyledValidarpagamentospan = styled.span`
+  color: #181C2E;
+  font-size: 17px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 24px;
+  word-wrap: break-word;
+`;
+
+const StyledValidarpagamento = styled.p`
+  align-self: stretch;
+`;
+
+const StyledAdmingeralmarket01span = styled.span`
+  color: #0097B2;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 17px;
+  word-wrap: break-word;
+`;
+
+const StyledADMINGERALMARKET01 = styled.p`
+  align-self: stretch;
+`;
+
+const StyledMkt024803span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledMKT024803 = styled.p`
+  flex: 1 1 0;
+`;
+
+const StyledEmanlisespan = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledEmanlise = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledAnasilva01span = styled.span`
+  color: #181C2E;
+  font-size: 18px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 25px;
+  word-wrap: break-word;
+`;
+
+const StyledAnaSilva01 = styled.p`
+  align-self: stretch;
+`;
+
+const StyledPedido01span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledPedido01 = styled.p`
+  flex: 1 1 0;
+`;
+
+const Styled2hambrguerspan = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const Styled2Hambrguer = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledValoresperado01span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledValoresperado01 = styled.p`
+  flex: 1 1 0;
+`;
+
+const Styled2075000kz01span = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const Styled2075000Kz01 = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledReferncia01span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledReferncia01 = styled.p`
+  flex: 1 1 0;
+`;
+
+const StyledMkt0248span = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledMKT0248 = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledComprovativoexemplospan = styled.span`
+  color: #0097B2;
+  font-size: 11px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 15px;
+  word-wrap: break-word;
+`;
+
+const StyledCOMPROVATIVOEXEMPLO = styled.p`
+  align-self: stretch;
+`;
+
+const StyledTransfernciabancriaspan = styled.span`
+  color: #181C2E;
+  font-size: 17px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 24px;
+  word-wrap: break-word;
+`;
+
+const StyledTransfernciabancria = styled.p`
+  align-self: stretch;
+`;
+
+const StyledMontante01span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledMontante01 = styled.p`
+  flex: 1 1 0;
+`;
+
+const Styled2075000kz02span = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const Styled2075000Kz02 = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledBeneficirio01span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledBeneficirio01 = styled.p`
+  flex: 1 1 0;
+`;
+
+const StyledMarketdemospan = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledMarketDemo = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledData01span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledData01 = styled.p`
+  flex: 1 1 0;
+`;
+
+const Styled160620261224span = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const Styled160620261224 = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledOperao01span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledOperao01 = styled.p`
+  flex: 1 1 0;
+`;
+
+const StyledTrf000248span = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledTRF000248 = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledComprovativo0248pdf12mbspan = styled.span`
+  color: #687086;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 17px;
+  word-wrap: break-word;
+`;
+
+const StyledComprovativo0248pdf12MB = styled.p`
+  align-self: stretch;
+`;
+
+const StyledAbrirdocumentocompletospan = styled.span`
+  color: #0097B2;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledAbrirdocumentocompleto = styled.p`
+  align-self: stretch;
+`;
+
+const StyledCrditoconfirmadonoextratospan = styled.span`
+  color: #08783F;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledCrditoconfirmadonoextrato = styled.p`
+  align-self: stretch;
+`;
+
+const StyledValorcontadedestinoerefernciaconferidspan = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledValorcontadedestinoerefernciaconferid = styled.p`
+  align-self: stretch;
+`;
+
+const StyledAprovarconfirmaopagamentoelibertaopedispan = styled.span`
+  color: #687086;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 17px;
+  word-wrap: break-word;
+`;
+
+const StyledAprovarconfirmaopagamentoelibertaopedi = styled.p`
+  align-self: stretch;
+`;
+
+const StyledAprovarpagamento01span = styled.span`
+  color: white;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledAprovarpagamento01 = styled.p`
+  align-self: stretch;
+  text-align: center;
+`;
+
+const StyledRecusarcomprovativo01span = styled.span`
+  color: #B63D36;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledRecusarcomprovativo01 = styled.p`
+  align-self: stretch;
+  text-align: center;
+`;
+
+const StyledRecusarcomprovativospan = styled.span`
+  color: #181C2E;
+  font-size: 17px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 24px;
+  word-wrap: break-word;
+`;
+
+const StyledRecusarcomprovativo = styled.p`
+  align-self: stretch;
+`;
+
+const StyledAdmingeralmarket02span = styled.span`
+  color: #0097B2;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 17px;
+  word-wrap: break-word;
+`;
+
+const StyledADMINGERALMARKET02 = styled.p`
+  align-self: stretch;
+`;
+
+const StyledIndiqueomotivospan = styled.span`
+  color: #181C2E;
+  font-size: 24px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 34px;
+  word-wrap: break-word;
+`;
+
+const StyledIndiqueomotivo = styled.p`
+  align-self: stretch;
+`;
+
+const StyledPedidomkt0248anasilva2075000kztspan = styled.span`
+  color: #687086;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledPedidoMKT0248AnaSilva2075000KzT = styled.p`
+  align-self: stretch;
+`;
+
+const StyledMotivodarecusaspan = styled.span`
+  color: #181C2E;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledMotivodarecusa = styled.p`
+  align-self: stretch;
+`;
+
+const StyledComprovativoilegvelspan = styled.span`
+  color: #B63D36;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledComprovativoilegvel = styled.p`
+  align-self: stretch;
+`;
+
+const StyledValornocorrespondespan = styled.span`
+  color: #181C2E;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledValornocorresponde = styled.p`
+  align-self: stretch;
+`;
+
+const StyledDestinatrioincorretospan = styled.span`
+  color: #181C2E;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledDestinatrioincorreto = styled.p`
+  align-self: stretch;
+`;
+
+const StyledCrditonoidentificadospan = styled.span`
+  color: #181C2E;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledCrditonoidentificado = styled.p`
+  align-self: stretch;
+`;
+
+const StyledComprovativoduplicadooutrospan = styled.span`
+  color: #181C2E;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledComprovativoduplicadooutro = styled.p`
+  align-self: stretch;
+`;
+
+const StyledMensagemparaocompradorspan = styled.span`
+  color: #181C2E;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledMensagemparaocomprador = styled.p`
+  align-self: stretch;
+`;
+
+const StyledOdocumentoestilegvelenvieumcomprovatspan = styled.span`
+  color: #181C2E;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledOdocumentoestilegvelEnvieumcomprovat = styled.p`
+  align-self: stretch;
+`;
+
+const StyledEstamensagemservisvelnopedidospan = styled.span`
+  color: #687086;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 17px;
+  word-wrap: break-word;
+`;
+
+const StyledEstamensagemservisvelnopedido = styled.p`
+  align-self: stretch;
+`;
+
+const StyledOpedidonoserconfirmadospan = styled.span`
+  color: #8A6100;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledOpedidonoserconfirmado = styled.p`
+  align-self: stretch;
+`;
+
+const StyledOcompradorsernotificadoepoderenviaruspan = styled.span`
+  color: #8A6100;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledOcompradorsernotificadoepoderenviaru = styled.p`
+  align-self: stretch;
+`;
+
+const StyledConfirmarrecusa01span = styled.span`
+  color: white;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledConfirmarrecusa01 = styled.p`
+  align-self: stretch;
+  text-align: center;
+`;
+
+const StyledCancelar01span = styled.span`
+  color: #181C2E;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledCancelar01 = styled.p`
+  align-self: stretch;
+  text-align: center;
+`;
+
+const StyledGestodeprodutosspan = styled.span`
+  color: #181C2E;
+  font-size: 17px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 24px;
+  word-wrap: break-word;
+`;
+
+const StyledGestodeprodutos = styled.p`
+  align-self: stretch;
+`;
+
+const StyledAdmingeralmarket03span = styled.span`
+  color: #007F97;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 17px;
+  word-wrap: break-word;
+`;
+
+const StyledADMINGERALMARKET03 = styled.p`
+  align-self: stretch;
+`;
+
+const StyledProdutoseproduospan = styled.span`
+  color: #181C2E;
+  font-size: 24px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 34px;
+  word-wrap: break-word;
+`;
+
+const StyledProdutoseproduo = styled.p`
+  align-self: stretch;
+`;
+
+const StyledPlaneamentodirio01span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledPLANEAMENTODIRIO = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const Styled1produtospan = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const Styled1produto = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const Styled15unidadesdiaspan = styled.span`
+  color: #007F97;
+  font-size: 27px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 38px;
+  word-wrap: break-word;
+`;
+
+const Styled15unidadesdia = styled.p`
+  align-self: stretch;
+`;
+
+const StyledPrevisodeproduonostockconfirmadospan = styled.span`
+  color: #687086;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 17px;
+  word-wrap: break-word;
+`;
+
+const StyledPrevisodeproduonostockconfirmado = styled.p`
+  align-self: stretch;
+`;
+
+const StyledPesquisarprodutopornomespan = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledPesquisarprodutopornome = styled.p`
+  align-self: stretch;
+`;
+
+const StyledCatlogoativo01span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledCatlogoativo01 = styled.p`
+  flex: 1 1 0;
+`;
+
+const StyledAdicionarprodutospan = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledAdicionarproduto = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledHambrguer = styled.div`
+  width: 96px;
+  height: 80px;
+`;
+
+const StyledHambrguer02span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledHambrguer02 = styled.p`
+  flex: 1 1 0;
+`;
+
+const StyledAtivospan = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledAtivo = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledPreonormal01span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledPreonormal01 = styled.p`
+  flex: 1 1 0;
+`;
+
+const Styled2000kzspan = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const Styled2000Kz = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledCom200pontos01span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledCom200pontos01 = styled.p`
+  flex: 1 1 0;
+`;
+
+const Styled1800kzspan = styled.span`
+  color: #08783F;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const Styled1800Kz = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledCustounitrio01span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledCustounitrio01 = styled.p`
+  flex: 1 1 0;
+`;
+
+const Styled1550kzspan = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const Styled1550Kz = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledProduoprevista01span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledProduoprevista01 = styled.p`
+  flex: 1 1 0;
+`;
+
+const Styled15undiaspan = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const Styled15undia = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledGerirprodutoeproduospan = styled.span`
+  color: #007F97;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledGerirprodutoeproduo = styled.p`
+  align-self: stretch;
+`;
+
+const StyledConfigurardescontoporpontosspan = styled.span`
+  color: #007F97;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledConfigurardescontoporpontos = styled.p`
+  align-self: stretch;
+`;
+
+const StyledProjeo15unidadesvendidasspan = styled.span`
+  color: #181C2E;
+  font-size: 16px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 22px;
+  word-wrap: break-word;
+`;
+
+const StyledProjeo15unidadesvendidas = styled.p`
+  align-self: stretch;
+`;
+
+const StyledCustodeproduo01span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledCustodeproduo01 = styled.p`
+  flex: 1 1 0;
+`;
+
+const Styled23250kzspan = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const Styled23250Kz = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledReceitasemdesconto01span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledReceitasemdesconto01 = styled.p`
+  flex: 1 1 0;
+`;
+
+const Styled30000kzspan = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const Styled30000Kz = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledMargembrutatotal01span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledMargembrutatotal01 = styled.p`
+  flex: 1 1 0;
+`;
+
+const Styled6750kzspan = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const Styled6750Kz = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledSetodasforemvendidascompontosreceitade27span = styled.span`
+  color: #687086;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 17px;
+  word-wrap: break-word;
+`;
+
+const StyledSetodasforemvendidascompontosreceitade27 = styled.p`
+  align-self: stretch;
+`;
+
+const StyledEstimativasantesdeoutrasdespesasvendaseprospan = styled.span`
+  color: #687086;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 17px;
+  word-wrap: break-word;
+`;
+
+const StyledEstimativasantesdeoutrasdespesasVendasepro = styled.p`
+  align-self: stretch;
+`;
+
+const StyledProdutospagamentosdefinies01span = styled.span`
+  color: #181C2E;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledProdutosPagamentosDefinies01 = styled.p`
+  align-self: stretch;
+  text-align: center;
+`;
+
+const StyledGerirprodutospan = styled.span`
+  color: #181C2E;
+  font-size: 17px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 24px;
+  word-wrap: break-word;
+`;
+
+const StyledGerirproduto = styled.p`
+  align-self: stretch;
+`;
+
+const StyledHambrguerproduoepreosspan = styled.span`
+  color: #007F97;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 17px;
+  word-wrap: break-word;
+`;
+
+const StyledHAMBRGUERPRODUOEPREOS = styled.p`
+  align-self: stretch;
+`;
+
+const StyledProduoepreosspan = styled.span`
+  color: #181C2E;
+  font-size: 24px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 34px;
+  word-wrap: break-word;
+`;
+
+const StyledProduoepreos = styled.p`
+  align-self: stretch;
+`;
+
+const StyledNomedoprodutospan = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledNomedoproduto = styled.p`
+  align-self: stretch;
+`;
+
+const StyledHambrguer03span = styled.span`
+  color: #181C2E;
+  font-size: 16px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 22px;
+  word-wrap: break-word;
+`;
+
+const StyledHambrguer03 = styled.p`
+  align-self: stretch;
+`;
+
+const StyledEstadodocatlogo01span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledEstadodocatlogo01 = styled.p`
+  flex: 1 1 0;
+`;
+
+const StyledAtivospan = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledAtivo = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledPlaneamentodiriospan = styled.span`
+  color: #181C2E;
+  font-size: 16px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 22px;
+  word-wrap: break-word;
+`;
+
+const StyledPlaneamentodirio = styled.p`
+  align-self: stretch;
+`;
+
+const StyledProduoprevista02span = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledProduoprevista02 = styled.p`
+  align-self: stretch;
+`;
+
+const Styled15unidadesdiaspan = styled.span`
+  color: #181C2E;
+  font-size: 16px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 22px;
+  word-wrap: break-word;
+`;
+
+const Styled15unidadesdia = styled.p`
+  align-self: stretch;
+`;
+
+const StyledProduzidashoje01span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledProduzidashoje01 = styled.p`
+  flex: 1 1 0;
+`;
+
+const StyledPorregistarspan = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledPorregistar = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledRegistarproduorealspan = styled.span`
+  color: #007F97;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledRegistarproduoreal = styled.p`
+  align-self: stretch;
+`;
+
+const StyledAprevisonoadicionaunidadesaostockregistespan = styled.span`
+  color: #687086;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 17px;
+  word-wrap: break-word;
+`;
+
+const StyledAprevisonoadicionaunidadesaostockRegiste = styled.p`
+  align-self: stretch;
+`;
+
+const StyledPreosporunidadespan = styled.span`
+  color: #181C2E;
+  font-size: 16px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 22px;
+  word-wrap: break-word;
+`;
+
+const StyledPreosporunidade = styled.p`
+  align-self: stretch;
+`;
+
+const StyledCustodeproduo02span = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledCustodeproduo02 = styled.p`
+  align-self: stretch;
+`;
+
+const Styled1550kzspan = styled.span`
+  color: #181C2E;
+  font-size: 16px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 22px;
+  word-wrap: break-word;
+`;
+
+const Styled1550Kz = styled.p`
+  align-self: stretch;
+`;
+
+const StyledPreodevendanormalspan = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledPreodevendanormal = styled.p`
+  align-self: stretch;
+`;
+
+const Styled2000kzspan = styled.span`
+  color: #181C2E;
+  font-size: 16px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 22px;
+  word-wrap: break-word;
+`;
+
+const Styled2000Kz01 = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledPreocom200pontos01span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledPreocom200pontos01 = styled.p`
+  flex: 1 1 0;
+`;
+
+const Styled1800kz01span = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const Styled1800Kz01 = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledEditarregradepontosspan = styled.span`
+  color: #007F97;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledEditarregradepontos = styled.p`
+  align-self: stretch;
+`;
+
+const StyledMargembrutaporunidadespan = styled.span`
+  color: #08783F;
+  font-size: 15px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 21px;
+  word-wrap: break-word;
+`;
+
+const StyledMargembrutaporunidade = styled.p`
+  align-self: stretch;
+`;
+
+const StyledSempontos01span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledSempontos01 = styled.p`
+  flex: 1 1 0;
+`;
+
+const Styled450kz225span = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const Styled450Kz225 = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledCompontos01span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledCompontos01 = styled.p`
+  flex: 1 1 0;
+`;
+
+const Styled250kz139span = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const Styled250Kz139 = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledPreodevendamenoscustodeproduoantesdeospan = styled.span`
+  color: #687086;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 17px;
+  word-wrap: break-word;
+`;
+
+const StyledPreodevendamenoscustodeproduoantesdeo = styled.p`
+  align-self: stretch;
+`;
+
+const StyledGuardaralteraes01span = styled.span`
+  color: white;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledGuardaralteraes01 = styled.p`
+  align-self: stretch;
+  text-align: center;
+`;
+
+const StyledDescontoporpontosspan = styled.span`
+  color: #181C2E;
+  font-size: 17px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 24px;
+  word-wrap: break-word;
+`;
+
+const StyledDescontoporpontos = styled.p`
+  align-self: stretch;
+`;
+
+const StyledHambrguerregradedescontospan = styled.span`
+  color: #007F97;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 17px;
+  word-wrap: break-word;
+`;
+
+const StyledHAMBRGUERREGRADEDESCONTO = styled.p`
+  align-self: stretch;
+`;
+
+const StyledRecompensarcompontosspan = styled.span`
+  color: #181C2E;
+  font-size: 24px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 34px;
+  word-wrap: break-word;
+`;
+
+const StyledRecompensarcompontos = styled.p`
+  align-self: stretch;
+`;
+
+const StyledDescontoporpontos01span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledDescontoporpontos01 = styled.p`
+  flex: 1 1 0;
+`;
+
+const StyledAtivospan = styled.span`
+  color: #08783F;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledAtivo = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const Styled200pontos200kzdedescontoporhambrguerspan = styled.span`
+  color: #08783F;
+  font-size: 15px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 21px;
+  word-wrap: break-word;
+`;
+
+const Styled200pontos200Kzdedescontoporhambrguer = styled.p`
+  align-self: stretch;
+`;
+
+const StyledDefinioporunidadespan = styled.span`
+  color: #181C2E;
+  font-size: 16px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 22px;
+  word-wrap: break-word;
+`;
+
+const StyledDefinioporunidade = styled.p`
+  align-self: stretch;
+`;
+
+const StyledPontosnecessriosspan = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledPontosnecessrios = styled.p`
+  align-self: stretch;
+`;
+
+const Styled200pontosspan = styled.span`
+  color: #181C2E;
+  font-size: 16px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 22px;
+  word-wrap: break-word;
+`;
+
+const Styled200pontos = styled.p`
+  align-self: stretch;
+`;
+
+const StyledDescontonopreospan = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledDescontonopreo = styled.p`
+  align-self: stretch;
+`;
+
+const Styled200kzspan = styled.span`
+  color: #181C2E;
+  font-size: 16px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 22px;
+  word-wrap: break-word;
+`;
+
+const Styled200Kz = styled.p`
+  align-self: stretch;
+`;
+
+const StyledPreonormal03span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledPreonormal03 = styled.p`
+  flex: 1 1 0;
+`;
+
+const Styled2000kz01span = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledPreofinalcompontos01span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledPreofinalcompontos01 = styled.p`
+  flex: 1 1 0;
+`;
+
+const Styled1800kz02span = styled.span`
+  color: #08783F;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const Styled1800Kz02 = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledDescontoequivalente01span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledDescontoequivalente01 = styled.p`
+  flex: 1 1 0;
+`;
+
+const Styled10span = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const Styled10 = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledCondiesdeutilizao01span = styled.span`
+  color: #181C2E;
+  font-size: 16px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 22px;
+  word-wrap: break-word;
+`;
+
+const StyledCondiesdeutilizao01 = styled.p`
+  align-self: stretch;
+`;
+
+const Styled1descontoporunidadecompradaapenassobrespan = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const Styled1descontoporunidadecompradaApenassobre = styled.p`
+  align-self: stretch;
+`;
+
+const StyledPara2hambrgueres400pontosdo400kzdedescspan = styled.span`
+  color: #007F97;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledPara2hambrgueres400pontosdo400Kzdedesc = styled.p`
+  align-self: stretch;
+`;
+
+const StyledPontosepagamentomanual01span = styled.span`
+  color: #181C2E;
+  font-size: 15px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 21px;
+  word-wrap: break-word;
+`;
+
+const StyledPontosepagamentomanual01 = styled.p`
+  align-self: stretch;
+`;
+
+const StyledOspontosficamreservadosduranteaanlisedopaspan = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledOspontosficamreservadosduranteaanlisedopa = styled.p`
+  align-self: stretch;
+`;
+
+const StyledOclientevspan = styled.span`
+  color: #007F97;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 17px;
+  word-wrap: break-word;
+`;
+
+const StyledOclientev = styled.p`
+  align-self: stretch;
+`;
+
+const Styled1800kz200pontosspan = styled.span`
+  color: #181C2E;
+  font-size: 21px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 29px;
+  word-wrap: break-word;
+`;
+
+const Styled1800Kz200pontos = styled.p`
+  align-self: stretch;
+`;
+
+const StyledOu2000kzsemutilizarpontosspan = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledOu2000Kzsemutilizarpontos = styled.p`
+  align-self: stretch;
+`;
+
+const StyledGuardarregradedesconto01span = styled.span`
+  color: white;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledGuardarregradedesconto01 = styled.p`
+  align-self: stretch;
+  text-align: center;
+`;
+
+const StyledRevercompraspan = styled.span`
+  color: #181C2E;
+  font-size: 17px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 24px;
+  word-wrap: break-word;
+`;
+
+const StyledRevercompra = styled.p`
+  align-self: stretch;
+`;
+
+const Styled01reviso02pagamentospan = styled.span`
+  color: #007F97;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 17px;
+  word-wrap: break-word;
+`;
+
+const Styled01REVISO02PAGAMENTO = styled.p`
+  align-self: stretch;
+`;
+
+const StyledPoupecomosseuspontosspan = styled.span`
+  color: #181C2E;
+  font-size: 24px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 34px;
+  word-wrap: break-word;
+`;
+
+const StyledPoupecomosseuspontos = styled.p`
+  align-self: stretch;
+`;
+
+const StyledHambrguer04 = styled.div`
+  width: 96px;
+  height: 80px;
+`;
+
+const StyledHambrguer05span = styled.span`
+  color: #181C2E;
+  font-size: 17px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 24px;
+  word-wrap: break-word;
+`;
+
+const StyledHambrguer05 = styled.p`
+  align-self: stretch;
+`;
+
+const StyledQuantidade01span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledQuantidade01 = styled.p`
+  flex: 1 1 0;
+`;
+
+const Styled2span = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const Styled2 = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledPreonormalun01span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledPreonormalun01 = styled.p`
+  flex: 1 1 0;
+`;
+
+const Styled2000kz02span = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const Styled2000Kz02 = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledCompontosun01span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledCompontosun01 = styled.p`
+  flex: 1 1 0;
+`;
+
+const Styled1800kz200ptsspan = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const Styled1800Kz200pts = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledUsarpontos01span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledUsarpontos01 = styled.p`
+  flex: 1 1 0;
+`;
+
+const StyledAplicadospan = styled.span`
+  color: #08783F;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledAplicado = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledPoupa400kznestacompraspan = styled.span`
+  color: #08783F;
+  font-size: 18px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 25px;
+  word-wrap: break-word;
+`;
+
+const StyledPoupa400Kznestacompra = styled.p`
+  align-self: stretch;
+`;
+
+const StyledPontosutilizados01span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledPontosutilizados01 = styled.p`
+  flex: 1 1 0;
+`;
+
+const Styled400pontosspan = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const Styled400pontos = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledSaldodeexemplo01span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledSaldodeexemplo01 = styled.p`
+  flex: 1 1 0;
+`;
+
+const Styled600pontosspan = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const Styled600pontos = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledDisponvelapsreserva01span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledDisponvelapsreserva01 = styled.p`
+  flex: 1 1 0;
+`;
+
+const Styled200pontosspan = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const Styled200pontos = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledRemoverdescontoporpontosspan = styled.span`
+  color: #007F97;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledRemoverdescontoporpontos = styled.p`
+  align-self: stretch;
+`;
+
+const Styled22000kz01span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const Styled22000Kz01 = styled.p`
+  flex: 1 1 0;
+`;
+
+const Styled4000kzspan = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const Styled4000Kz = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledDesconto400pontos01span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledDesconto400pontos01 = styled.p`
+  flex: 1 1 0;
+`;
+
+const Styled400kzspan = styled.span`
+  color: #08783F;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const Styled400Kz = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledEntrega01span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledEntrega01 = styled.p`
+  flex: 1 1 0;
+`;
+
+const Styled750kzspan = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const Styled750Kz = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledTotalatransferir01span = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledTotalatransferir01 = styled.p`
+  flex: 1 1 0;
+`;
+
+const Styled4350kzspan = styled.span`
+  color: #181C2E;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const Styled4350Kz = styled.p`
+  flex: 1 1 0;
+  text-align: right;
+`;
+
+const StyledPaga4350kzportransfernciaeutiliza400pontspan = styled.span`
+  color: #687086;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 17px;
+  word-wrap: break-word;
+`;
+
+const StyledPaga4350Kzportransfernciaeutiliza400pont = styled.p`
+  align-self: stretch;
+`;
+
+const StyledTransfernciabancriaspan = styled.span`
+  color: #181C2E;
+  font-size: 15px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 21px;
+  word-wrap: break-word;
+`;
+
+const StyledTransfernciabancria = styled.p`
+  align-self: stretch;
+`;
+
+const StyledEnvieocomprovativonopassoseguinteospontosspan = styled.span`
+  color: #687086;
+  font-size: 13px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 18px;
+  word-wrap: break-word;
+`;
+
+const StyledEnvieocomprovativonopassoseguinteOspontos = styled.p`
+  align-self: stretch;
+`;
+
+const StyledContinuar4350kz01span = styled.span`
+  color: white;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledContinuar4350Kz01 = styled.p`
+  align-self: stretch;
+  text-align: center;
+`;
+
+const StyledNecessriosaldosuficienteparaaplicarospontspan = styled.span`
+  color: #687086;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  line-height: 17px;
+  word-wrap: break-word;
+`;
+
+const StyledNecessriosaldosuficienteparaaplicarospont = styled.p`
+  align-self: stretch;
+`;
+
+const StyledCabealho = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 16px;
+  display: flex;
+`;
+
+const StyledResumodependncias = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: white;
+  overflow: hidden;
+  border-radius: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  display: flex;
+`;
+
+const StyledPesquisa = styled.div`
+  align-self: stretch;
+  padding: 14px;
+  background: white;
+  overflow: hidden;
+  border-radius: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledFiltros = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 6px;
+  display: inline-flex;
+`;
+
+const StyledMKT0247 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  display: inline-flex;
+`;
+
+const StyledMKT0246 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  display: inline-flex;
+`;
+
+const StyledIncioPagamentosDefinies = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: #E7F5F8;
+  overflow: hidden;
+  border-radius: 12px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledCabealho01 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 16px;
+  display: flex;
+`;
+
+const StyledMKT024802 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  display: inline-flex;
+`;
+
+const StyledPedido = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  display: inline-flex;
+`;
+
+const StyledValoresperado = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  display: inline-flex;
+`;
+
+const StyledReferncia = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  display: inline-flex;
+`;
+
+const StyledMontante = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  display: inline-flex;
+`;
+
+const StyledBeneficirio = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  display: inline-flex;
+`;
+
+const StyledData = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  display: inline-flex;
+`;
+
+const StyledOperao = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  display: inline-flex;
+`;
+
+const StyledConfernciabancria = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: #E8F9EF;
+  overflow: hidden;
+  border-radius: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  display: flex;
+`;
+
+const StyledAprovarpagamento = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: #00BF63;
+  overflow: hidden;
+  border-radius: 12px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledRecusarcomprovativo = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: #FFF0EE;
+  overflow: hidden;
+  border-radius: 12px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledCabealho02 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 16px;
+  display: flex;
+`;
+
+const StyledMotivoobrigatrio = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: white;
+  overflow: hidden;
+  border-radius: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 12px;
+  display: flex;
+`;
+
+const StyledCampodemensagem = styled.div`
+  align-self: stretch;
+  padding: 12px;
+  background: #F0F5FA;
+  overflow: hidden;
+  border-radius: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledEfeitodarecusa = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: #FFF6DE;
+  overflow: hidden;
+  border-radius: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  display: flex;
+`;
+
+const StyledConfirmarrecusa = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: #B63D36;
+  overflow: hidden;
+  border-radius: 12px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledCancelar = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: #F0F5FA;
+  overflow: hidden;
+  border-radius: 12px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledCabealho03 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 16px;
+  display: flex;
+`;
+
+const StyledPesquisadeprodutos = styled.div`
+  align-self: stretch;
+  padding: 14px;
+  background: white;
+  overflow: hidden;
+  border-radius: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledCatlogoativo = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledHambrguer01 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledPreonormal = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledCom200pontos = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledCustounitrio = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledProduoprevista = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledCustodeproduo = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledReceitasemdesconto = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledMargembrutatotal = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledProdutosPagamentosDefinies = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: #F0F5FA;
+  overflow: hidden;
+  border-radius: 12px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledCabealho04 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 16px;
+  display: flex;
+`;
+
+const StyledCampoNomedoproduto = styled.div`
+  align-self: stretch;
+  padding: 12px;
+  background: #F0F5FA;
+  overflow: hidden;
+  border-radius: 10px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledEstadodocatlogo = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledCampoProduoprevista = styled.div`
+  align-self: stretch;
+  padding: 12px;
+  background: #F0F5FA;
+  overflow: hidden;
+  border-radius: 10px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledProduzidashoje = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledCampoCustodeproduo = styled.div`
+  align-self: stretch;
+  padding: 12px;
+  background: #F0F5FA;
+  overflow: hidden;
+  border-radius: 10px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledCampoPreodevendanormal = styled.div`
+  align-self: stretch;
+  padding: 12px;
+  background: #F0F5FA;
+  overflow: hidden;
+  border-radius: 10px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledPreocom200pontos = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledSempontos = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledCompontos = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledGuardaralteraes = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: #00BF63;
+  overflow: hidden;
+  border-radius: 12px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledCabealho05 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 16px;
+  display: flex;
+`;
+
+const StyledDescontoporpontos = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledCampoPontosnecessrios = styled.div`
+  align-self: stretch;
+  padding: 12px;
+  background: #F0F5FA;
+  overflow: hidden;
+  border-radius: 10px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledCampoDescontonopreo = styled.div`
+  align-self: stretch;
+  padding: 12px;
+  background: #F0F5FA;
+  overflow: hidden;
+  border-radius: 10px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledPreonormal02 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledPreofinalcompontos = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledDescontoequivalente = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledCondiesdeutilizao = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: white;
+  overflow: hidden;
+  border-radius: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  display: flex;
+`;
+
+const StyledPontosepagamentomanual = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: #F0F5FA;
+  overflow: hidden;
+  border-radius: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  display: flex;
+`;
+
+const StyledPrvisualizaoparaocliente = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: white;
+  overflow: hidden;
+  border-radius: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  display: flex;
+`;
+
+const StyledGuardarregradedesconto = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: #00BF63;
+  overflow: hidden;
+  border-radius: 12px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledCabealho06 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 16px;
+  display: flex;
+`;
+
+const StyledQuantidade = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledPreonormalun = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledCompontosun = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledUsarpontos = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledPontosutilizados = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledSaldodeexemplo = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledDisponvelapsreserva = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const Styled22000Kz = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledDesconto400pontos = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledEntrega = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledTotalatransferir = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: inline-flex;
+`;
+
+const StyledPagamentomanual = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: #F0F5FA;
+  overflow: hidden;
+  border-radius: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  display: flex;
+`;
+
+const StyledContinuar4350Kz = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: #00BF63;
+  overflow: hidden;
+  border-radius: 12px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledPedidoMKT0248 = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: white;
+  overflow: hidden;
+  border-radius: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  display: flex;
+`;
+
+const StyledPedidoMKT0247 = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: white;
+  overflow: hidden;
+  border-radius: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  display: flex;
+`;
+
+const StyledPedidoMKT0246 = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: white;
+  overflow: hidden;
+  border-radius: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  display: flex;
+`;
+
+const StyledAes = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 16px;
+  display: flex;
+`;
+
+const StyledPedidoavalidar = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: white;
+  overflow: hidden;
+  border-radius: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  display: flex;
+`;
+
+const StyledComprovativodeexemplo = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: white;
+  overflow: hidden;
+  border-radius: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  display: flex;
+`;
+
+const StyledAes01 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 16px;
+  display: flex;
+`;
+
+const StyledMensagemparaocomprador = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: white;
+  overflow: hidden;
+  border-radius: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  display: flex;
+`;
+
+const StyledAes02 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 16px;
+  display: flex;
+`;
+
+const StyledProduodiriaprevista = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: white;
+  overflow: hidden;
+  border-radius: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 6px;
+  display: flex;
+`;
+
+const StyledProdutoHambrguer = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: white;
+  overflow: hidden;
+  border-radius: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: flex;
+`;
+
+const StyledProjeodiria = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: white;
+  overflow: hidden;
+  border-radius: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: flex;
+`;
+
+const StyledAes03 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 16px;
+  display: flex;
+`;
+
+const StyledDadosdoproduto = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: white;
+  overflow: hidden;
+  border-radius: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: flex;
+`;
+
+const StyledPlaneamentodaproduo = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: white;
+  overflow: hidden;
+  border-radius: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: flex;
+`;
+
+const StyledPreosecusto = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: white;
+  overflow: hidden;
+  border-radius: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: flex;
+`;
+
+const StyledMargemporunidade = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: #E8F9EF;
+  overflow: hidden;
+  border-radius: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  display: flex;
+`;
+
+const StyledAes04 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 16px;
+  display: flex;
+`;
+
+const StyledEstadodaregra = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: #E8F9EF;
+  overflow: hidden;
+  border-radius: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  display: flex;
+`;
+
+const StyledConfiguraodaregra = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: white;
+  overflow: hidden;
+  border-radius: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: flex;
+`;
+
+const StyledAes05 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 16px;
+  display: flex;
+`;
+
+const StyledHambrguernopedido = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: #F0F5FA;
+  overflow: hidden;
+  border-radius: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: flex;
+`;
+
+const StyledPontosaplicados = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: #E8F9EF;
+  overflow: hidden;
+  border-radius: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: flex;
+`;
+
+const StyledResumodevalores = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  border-radius: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 12px;
+  display: flex;
+`;
+
+const StyledAes06 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 16px;
+  display: flex;
+`;
+
+const StyledCorpo = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 16px;
+  display: flex;
+`;
+
+const StyledCorpo01 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 16px;
+  display: flex;
+`;
+
+const StyledCorpo02 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 16px;
+  display: flex;
+`;
+
+const StyledCorpo03 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 16px;
+  display: flex;
+`;
+
+const StyledCorpo04 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 16px;
+  display: flex;
+`;
+
+const StyledCorpo05 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 16px;
+  display: flex;
+`;
+
+const StyledCorpo06 = styled.div`
+  align-self: stretch;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 16px;
+  display: flex;
+`;
+
+const StyledAdminPagamentosmanuais = styled.div`
+  width: 375px;
+  min-height: 903px;
+  padding-top: 40px;
+  padding-bottom: 24px;
+  padding-left: 24px;
+  padding-right: 24px;
+  background: #F7F9FC;
+  overflow: hidden;
+  border-radius: 30px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 24px;
+  display: inline-flex;
+`;
+
+const StyledAdminValidarcomprovativo = styled.div`
+  width: 375px;
+  min-height: 903px;
+  padding-top: 40px;
+  padding-bottom: 24px;
+  padding-left: 24px;
+  padding-right: 24px;
+  background: #F7F9FC;
+  overflow: hidden;
+  border-radius: 30px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 24px;
+  display: inline-flex;
+`;
+
+const StyledAdminRecusarcomprovativo = styled.div`
+  width: 375px;
+  min-height: 903px;
+  padding-top: 40px;
+  padding-bottom: 24px;
+  padding-left: 24px;
+  padding-right: 24px;
+  background: #F7F9FC;
+  overflow: hidden;
+  border-radius: 30px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 24px;
+  display: inline-flex;
+`;
+
+const StyledAdminGestodeprodutos = styled.div`
+  width: 375px;
+  min-height: 903px;
+  padding-top: 40px;
+  padding-bottom: 24px;
+  padding-left: 24px;
+  padding-right: 24px;
+  background: #F7F9FC;
+  overflow: hidden;
+  border-radius: 30px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 24px;
+  display: inline-flex;
+`;
+
+const StyledAdminProduoepreos = styled.div`
+  width: 375px;
+  min-height: 903px;
+  padding-top: 40px;
+  padding-bottom: 24px;
+  padding-left: 24px;
+  padding-right: 24px;
+  background: #F7F9FC;
+  overflow: hidden;
+  border-radius: 30px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 24px;
+  display: inline-flex;
+`;
+
+const StyledAdminDescontoporpontos = styled.div`
+  width: 375px;
+  min-height: 903px;
+  padding-top: 40px;
+  padding-bottom: 24px;
+  padding-left: 24px;
+  padding-right: 24px;
+  background: #F7F9FC;
+  overflow: hidden;
+  border-radius: 30px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 24px;
+  display: inline-flex;
+`;
+
+const StyledMarketCompracompontos = styled.div`
+  width: 375px;
+  min-height: 903px;
+  padding-top: 40px;
+  padding-bottom: 24px;
+  padding-left: 24px;
+  padding-right: 24px;
+  background: white;
+  overflow: hidden;
+  border-radius: 30px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 24px;
+  display: inline-flex;
+`;
+
+export const AdminPagamentosManuais = () => {
+  return (
+    <StyledAdminPagamentosmanuais>
+      <StyledCabealho>
+        <StyledPagamentosmanuais><StyledPagamentosmanuaisspan>‹   Pagamentos manuais</StyledPagamentosmanuaisspan></StyledPagamentosmanuais>
+        <StyledADMINGERALMARKET><StyledAdmingeralmarketspan>ADMIN GERAL  ·  MARKET</StyledAdmingeralmarketspan></StyledADMINGERALMARKET>
+      </StyledCabealho>
+      <StyledCorpo>
+        <StyledValidaodepagamentos><StyledValidaodepagamentosspan>Validação de pagamentos</StyledValidaodepagamentosspan></StyledValidaodepagamentos>
+        <StyledResumodependncias>
+          <Styled3pagamentosporvalidar><Styled3pagamentosporvalidarspan>3 pagamentos por validar</Styled3pagamentosporvalidarspan></Styled3pagamentosporvalidar>
+          <Styled4350000Kzemanlise><Styled4350000kzemanlisespan>43.500,00 Kz em análise</Styled4350000kzemanlisespan></Styled4350000Kzemanlise>
+        </StyledResumodependncias>
+        <StyledPesquisa>
+          <StyledPesquisarpedidooucliente><StyledPesquisarpedidoouclientespan>Pesquisar pedido ou cliente</StyledPesquisarpedidoouclientespan></StyledPesquisarpedidooucliente>
+        </StyledPesquisa>
+        <StyledFiltros>
+          <StyledPendentes3><StyledPendentes3span>Pendentes (3)</StyledPendentes3span></StyledPendentes3>
+          <StyledAprovados><StyledAprovadosspan>Aprovados</StyledAprovadosspan></StyledAprovados>
+          <StyledRecusados><StyledRecusadosspan>Recusados</StyledRecusadosspan></StyledRecusados>
+        </StyledFiltros>
+        <StyledPedidoMKT0248>
+          <StyledMKT0248>
+            <StyledMKT024801><StyledMkt024801span>#MKT-0248</StyledMkt024801span></StyledMKT024801>
+            <Styled2075000Kz><Styled2075000kzspan>20.750,00 Kz</Styled2075000kzspan></Styled2075000Kz>
+          </StyledMKT0248>
+          <StyledAnaSilva><StyledAnasilvaspan>Ana Silva</StyledAnasilvaspan></StyledAnaSilva>
+          <StyledH5minPDF12MB><StyledH5minpdf12mbspan>Há 5 min · PDF, 1,2 MB</StyledH5minpdf12mbspan></StyledH5minPDF12MB>
+          <StyledAaguardarvalidao><StyledAaguardarvalidaospan>◷  A aguardar validação</StyledAaguardarvalidaospan></StyledAaguardarvalidao>
+          <StyledValidarcomprovativo><StyledValidarcomprovativospan>Validar comprovativo  ›</StyledValidarcomprovativospan></StyledValidarcomprovativo>
+        </StyledPedidoMKT0248>
+        <StyledPedidoMKT0247>
+          <StyledMKT0247>
+            <StyledMKT024701><StyledMkt024701span>#MKT-0247</StyledMkt024701span></StyledMKT024701>
+            <Styled950000Kz><Styled950000kzspan>9.500,00 Kz</Styled950000kzspan></Styled950000Kz>
+          </StyledMKT0247>
+          <StyledPedroCosta><StyledPedrocostaspan>Pedro Costa</StyledPedrocostaspan></StyledPedroCosta>
+          <StyledH18minJPG840KB><StyledH18minjpg840kbspan>Há 18 min · JPG, 840 KB</StyledH18minjpg840kbspan></StyledH18minJPG840KB>
+          <StyledAaguardarvalidao01><StyledAaguardarvalidao01span>◷  A aguardar validação</StyledAaguardarvalidao01span></StyledAaguardarvalidao01>
+          <StyledValidarcomprovativo01><StyledValidarcomprovativo01span>Validar comprovativo  ›</StyledValidarcomprovativo01span></StyledValidarcomprovativo01>
+        </StyledPedidoMKT0247>
+        <StyledPedidoMKT0246>
+          <StyledMKT0246>
+            <StyledMKT024601><StyledMkt024601span>#MKT-0246</StyledMkt024601span></StyledMKT024601>
+            <Styled1325000Kz><Styled1325000kzspan>13.250,00 Kz</Styled1325000kzspan></Styled1325000Kz>
+          </StyledMKT0246>
+          <StyledMariaSantos><StyledMariasantosspan>Maria Santos</StyledMariasantosspan></StyledMariaSantos>
+          <StyledH42minPDF960KB><StyledH42minpdf960kbspan>Há 42 min · PDF, 960 KB</StyledH42minpdf960kbspan></StyledH42minPDF960KB>
+          <StyledAaguardarvalidao02><StyledAaguardarvalidao02span>◷  A aguardar validação</StyledAaguardarvalidao02span></StyledAaguardarvalidao02>
+          <StyledValidarcomprovativo02><StyledValidarcomprovativo02span>Validar comprovativo  ›</StyledValidarcomprovativo02span></StyledValidarcomprovativo02>
+        </StyledPedidoMKT0246>
+      </StyledCorpo>
+      <StyledAes>
+        <StyledDadosevaloresdedemonstrao><StyledDadosevaloresdedemonstraospan>Dados e valores de demonstração</StyledDadosevaloresdedemonstraospan></StyledDadosevaloresdedemonstrao>
+        <StyledIncioPagamentosDefinies>
+          <StyledIncioPagamentosDefinies01><StyledInciopagamentosdefinies01span>Início   ·   Pagamentos   ·   Definições</StyledInciopagamentosdefinies01span></StyledIncioPagamentosDefinies01>
+        </StyledIncioPagamentosDefinies>
+      </StyledAes>
+    </StyledAdminPagamentosmanuais>
+    <StyledAdminValidarcomprovativo>
+      <StyledCabealho01>
+        <StyledValidarpagamento><StyledValidarpagamentospan>‹   Validar pagamento</StyledValidarpagamentospan></StyledValidarpagamento>
+        <StyledADMINGERALMARKET01><StyledAdmingeralmarket01span>ADMIN GERAL  ·  MARKET</StyledAdmingeralmarket01span></StyledADMINGERALMARKET01>
+      </StyledCabealho01>
+      <StyledCorpo01>
+        <StyledPedidoavalidar>
+          <StyledMKT024802>
+            <StyledMKT024803><StyledMkt024803span>#MKT-0248</StyledMkt024803span></StyledMKT024803>
+            <StyledEmanlise><StyledEmanlisespan>Em análise</StyledEmanlisespan></StyledEmanlise>
+          </StyledMKT024802>
+          <StyledAnaSilva01><StyledAnasilva01span>Ana Silva</StyledAnasilva01span></StyledAnaSilva01>
+          <StyledPedido>
+            <StyledPedido01><StyledPedido01span>Pedido</StyledPedido01span></StyledPedido01>
+            <Styled2Hambrguer><Styled2hambrguerspan>2 × Hambúrguer</Styled2hambrguerspan></Styled2Hambrguer>
+          </StyledPedido>
+          <StyledValoresperado>
+            <StyledValoresperado01><StyledValoresperado01span>Valor esperado</StyledValoresperado01span></StyledValoresperado01>
+            <Styled2075000Kz01><Styled2075000kz01span>20.750,00 Kz</Styled2075000kz01span></Styled2075000Kz01>
+          </StyledValoresperado>
+          <StyledReferncia>
+            <StyledReferncia01><StyledReferncia01span>Referência</StyledReferncia01span></StyledReferncia01>
+            <StyledMKT0248><StyledMkt0248span>MKT-0248</StyledMkt0248span></StyledMKT0248>
+          </StyledReferncia>
+        </StyledPedidoavalidar>
+        <StyledComprovativodeexemplo>
+          <StyledCOMPROVATIVOEXEMPLO><StyledComprovativoexemplospan>COMPROVATIVO · EXEMPLO</StyledComprovativoexemplospan></StyledCOMPROVATIVOEXEMPLO>
+          <StyledTransfernciabancria><StyledTransfernciabancriaspan>Transferência bancária</StyledTransfernciabancriaspan></StyledTransfernciabancria>
+          <StyledMontante>
+            <StyledMontante01><StyledMontante01span>Montante</StyledMontante01span></StyledMontante01>
+            <Styled2075000Kz02><Styled2075000kz02span>20.750,00 Kz</Styled2075000kz02span></Styled2075000Kz02>
+          </StyledMontante>
+          <StyledBeneficirio>
+            <StyledBeneficirio01><StyledBeneficirio01span>Beneficiário</StyledBeneficirio01span></StyledBeneficirio01>
+            <StyledMarketDemo><StyledMarketdemospan>Market · Demo</StyledMarketdemospan></StyledMarketDemo>
+          </StyledBeneficirio>
+          <StyledData>
+            <StyledData01><StyledData01span>Data</StyledData01span></StyledData01>
+            <Styled160620261224><Styled160620261224span>16/06/2026 · 12:24</Styled160620261224span></Styled160620261224>
+          </StyledData>
+          <StyledOperao>
+            <StyledOperao01><StyledOperao01span>Operação</StyledOperao01span></StyledOperao01>
+            <StyledTRF000248><StyledTrf000248span>TRF-000248</StyledTrf000248span></StyledTRF000248>
+          </StyledOperao>
+          <StyledComprovativo0248pdf12MB><StyledComprovativo0248pdf12mbspan>comprovativo_0248.pdf · 1,2 MB</StyledComprovativo0248pdf12mbspan></StyledComprovativo0248pdf12MB>
+          <StyledAbrirdocumentocompleto><StyledAbrirdocumentocompletospan>Abrir documento completo  ↗</StyledAbrirdocumentocompletospan></StyledAbrirdocumentocompleto>
+        </StyledComprovativodeexemplo>
+        <StyledConfernciabancria>
+          <StyledCrditoconfirmadonoextrato><StyledCrditoconfirmadonoextratospan>✓  Crédito confirmado no extrato</StyledCrditoconfirmadonoextratospan></StyledCrditoconfirmadonoextrato>
+          <StyledValorcontadedestinoerefernciaconferid><StyledValorcontadedestinoerefernciaconferidspan>Valor, conta de destino e referência conferidos. Operação não utilizada noutro pedido.</StyledValorcontadedestinoerefernciaconferidspan></StyledValorcontadedestinoerefernciaconferid>
+        </StyledConfernciabancria>
+        <StyledAprovarconfirmaopagamentoelibertaopedi><StyledAprovarconfirmaopagamentoelibertaopedispan>Aprovar confirma o pagamento e liberta o pedido. O comprovativo, por si só, não prova o crédito.</StyledAprovarconfirmaopagamentoelibertaopedispan></StyledAprovarconfirmaopagamentoelibertaopedi>
+      </StyledCorpo01>
+      <StyledAes01>
+        <StyledAprovarpagamento>
+          <StyledAprovarpagamento01><StyledAprovarpagamento01span>Aprovar pagamento</StyledAprovarpagamento01span></StyledAprovarpagamento01>
+        </StyledAprovarpagamento>
+        <StyledRecusarcomprovativo>
+          <StyledRecusarcomprovativo01><StyledRecusarcomprovativo01span>Recusar comprovativo</StyledRecusarcomprovativo01span></StyledRecusarcomprovativo01>
+        </StyledRecusarcomprovativo>
+      </StyledAes01>
+    </StyledAdminValidarcomprovativo>
+    <StyledAdminRecusarcomprovativo>
+      <StyledCabealho02>
+        <StyledRecusarcomprovativo><StyledRecusarcomprovativospan>‹   Recusar comprovativo</StyledRecusarcomprovativospan></StyledRecusarcomprovativo>
+        <StyledADMINGERALMARKET02><StyledAdmingeralmarket02span>ADMIN GERAL  ·  MARKET</StyledAdmingeralmarket02span></StyledADMINGERALMARKET02>
+      </StyledCabealho02>
+      <StyledCorpo02>
+        <StyledIndiqueomotivo><StyledIndiqueomotivospan>Indique o motivo</StyledIndiqueomotivospan></StyledIndiqueomotivo>
+        <StyledPedidoMKT0248AnaSilva2075000KzT><StyledPedidomkt0248anasilva2075000kztspan>Pedido #MKT-0248 · Ana Silva<br/>20.750,00 Kz · Transferência bancária</StyledPedidomkt0248anasilva2075000kztspan></StyledPedidoMKT0248AnaSilva2075000KzT>
+        <StyledMotivoobrigatrio>
+          <StyledMotivodarecusa><StyledMotivodarecusaspan>Motivo da recusa *</StyledMotivodarecusaspan></StyledMotivodarecusa>
+          <StyledComprovativoilegvel><StyledComprovativoilegvelspan>◉  Comprovativo ilegível</StyledComprovativoilegvelspan></StyledComprovativoilegvel>
+          <StyledValornocorresponde><StyledValornocorrespondespan>○  Valor não corresponde</StyledValornocorrespondespan></StyledValornocorresponde>
+          <StyledDestinatrioincorreto><StyledDestinatrioincorretospan>○  Destinatário incorreto</StyledDestinatrioincorretospan></StyledDestinatrioincorreto>
+          <StyledCrditonoidentificado><StyledCrditonoidentificadospan>○  Crédito não identificado</StyledCrditonoidentificadospan></StyledCrditonoidentificado>
+          <StyledComprovativoduplicadooutro><StyledComprovativoduplicadooutrospan>○  Comprovativo duplicado / outro</StyledComprovativoduplicadooutrospan></StyledComprovativoduplicadooutro>
+        </StyledMotivoobrigatrio>
+        <StyledMensagemparaocomprador>
+          <StyledMensagemparaocomprador><StyledMensagemparaocompradorspan>Mensagem para o comprador *</StyledMensagemparaocompradorspan></StyledMensagemparaocomprador>
+          <StyledCampodemensagem>
+            <StyledOdocumentoestilegvelEnvieumcomprovat><StyledOdocumentoestilegvelenvieumcomprovatspan>O documento está ilegível. Envie um comprovativo onde sejam visíveis o valor, o destinatário e a data.</StyledOdocumentoestilegvelenvieumcomprovatspan></StyledOdocumentoestilegvelEnvieumcomprovat>
+          </StyledCampodemensagem>
+          <StyledEstamensagemservisvelnopedido><StyledEstamensagemservisvelnopedidospan>Esta mensagem será visível no pedido.</StyledEstamensagemservisvelnopedidospan></StyledEstamensagemservisvelnopedido>
+        </StyledMensagemparaocomprador>
+        <StyledEfeitodarecusa>
+          <StyledOpedidonoserconfirmado><StyledOpedidonoserconfirmadospan>O pedido não será confirmado.</StyledOpedidonoserconfirmadospan></StyledOpedidonoserconfirmado>
+          <StyledOcompradorsernotificadoepoderenviaru><StyledOcompradorsernotificadoepoderenviaruspan>O comprador será notificado e poderá enviar um novo comprovativo.</StyledOcompradorsernotificadoepoderenviaruspan></StyledOcompradorsernotificadoepoderenviaru>
+        </StyledEfeitodarecusa>
+      </StyledCorpo02>
+      <StyledAes02>
+        <StyledConfirmarrecusa>
+          <StyledConfirmarrecusa01><StyledConfirmarrecusa01span>Confirmar recusa</StyledConfirmarrecusa01span></StyledConfirmarrecusa01>
+        </StyledConfirmarrecusa>
+        <StyledCancelar>
+          <StyledCancelar01><StyledCancelar01span>Cancelar</StyledCancelar01span></StyledCancelar01>
+        </StyledCancelar>
+      </StyledAes02>
+    </StyledAdminRecusarcomprovativo>
+    <StyledAdminGestodeprodutos>
+      <StyledCabealho03>
+        <StyledGestodeprodutos><StyledGestodeprodutosspan>‹   Gestão de produtos</StyledGestodeprodutosspan></StyledGestodeprodutos>
+        <StyledADMINGERALMARKET03><StyledAdmingeralmarket03span>ADMIN GERAL  ·  MARKET</StyledAdmingeralmarket03span></StyledADMINGERALMARKET03>
+      </StyledCabealho03>
+      <StyledCorpo03>
+        <StyledProdutoseproduo><StyledProdutoseproduospan>Produtos e produção</StyledProdutoseproduospan></StyledProdutoseproduo>
+        <StyledProduodiriaprevista>
+          <StyledPLANEAMENTODIRIO>
+            <StyledPLANEAMENTODIRIO01><StyledPlaneamentodirio01span>PLANEAMENTO DIÁRIO</StyledPlaneamentodirio01span></StyledPLANEAMENTODIRIO01>
+            <Styled1produto><Styled1produtospan>1 produto</Styled1produtospan></Styled1produto>
+          </StyledPLANEAMENTODIRIO>
+          <Styled15unidadesdia><Styled15unidadesdiaspan>15 unidades / dia</Styled15unidadesdiaspan></Styled15unidadesdia>
+          <StyledPrevisodeproduonostockconfirmado><StyledPrevisodeproduonostockconfirmadospan>Previsão de produção · não é stock confirmado</StyledPrevisodeproduonostockconfirmadospan></StyledPrevisodeproduonostockconfirmado>
+        </StyledProduodiriaprevista>
+        <StyledPesquisadeprodutos>
+          <StyledPesquisarprodutopornome><StyledPesquisarprodutopornomespan>Pesquisar produto por nome</StyledPesquisarprodutopornomespan></StyledPesquisarprodutopornome>
+        </StyledPesquisadeprodutos>
+        <StyledCatlogoativo>
+          <StyledCatlogoativo01><StyledCatlogoativo01span>Catálogo ativo</StyledCatlogoativo01span></StyledCatlogoativo01>
+          <StyledAdicionarproduto><StyledAdicionarprodutospan>Adicionar produto  +</StyledAdicionarprodutospan></StyledAdicionarproduto>
+        </StyledCatlogoativo>
+        <StyledProdutoHambrguer>
+          <StyledHambrguer  src="https://placehold.co/96x80"/>
+          <StyledHambrguer01>
+            <StyledHambrguer02><StyledHambrguer02span>Hambúrguer</StyledHambrguer02span></StyledHambrguer02>
+            <StyledAtivo><StyledAtivospan>Ativo</StyledAtivospan></StyledAtivo>
+          </StyledHambrguer01>
+          <StyledPreonormal>
+            <StyledPreonormal01><StyledPreonormal01span>Preço normal</StyledPreonormal01span></StyledPreonormal01>
+            <Styled2000Kz><Styled2000kzspan>2.000 Kz</Styled2000kzspan></Styled2000Kz>
+          </StyledPreonormal>
+          <StyledCom200pontos>
+            <StyledCom200pontos01><StyledCom200pontos01span>Com 200 pontos</StyledCom200pontos01span></StyledCom200pontos01>
+            <Styled1800Kz><Styled1800kzspan>1.800 Kz</Styled1800kzspan></Styled1800Kz>
+          </StyledCom200pontos>
+          <StyledCustounitrio>
+            <StyledCustounitrio01><StyledCustounitrio01span>Custo unitário</StyledCustounitrio01span></StyledCustounitrio01>
+            <Styled1550Kz><Styled1550kzspan>1.550 Kz</Styled1550kzspan></Styled1550Kz>
+          </StyledCustounitrio>
+          <StyledProduoprevista>
+            <StyledProduoprevista01><StyledProduoprevista01span>Produção prevista</StyledProduoprevista01span></StyledProduoprevista01>
+            <Styled15undia><Styled15undiaspan>15 un. / dia</Styled15undiaspan></Styled15undia>
+          </StyledProduoprevista>
+          <StyledGerirprodutoeproduo><StyledGerirprodutoeproduospan>Gerir produto e produção  ›</StyledGerirprodutoeproduospan></StyledGerirprodutoeproduo>
+          <StyledConfigurardescontoporpontos><StyledConfigurardescontoporpontosspan>Configurar desconto por pontos  ›</StyledConfigurardescontoporpontosspan></StyledConfigurardescontoporpontos>
+        </StyledProdutoHambrguer>
+        <StyledProjeodiria>
+          <StyledProjeo15unidadesvendidas><StyledProjeo15unidadesvendidasspan>Projeção · 15 unidades vendidas</StyledProjeo15unidadesvendidasspan></StyledProjeo15unidadesvendidas>
+          <StyledCustodeproduo>
+            <StyledCustodeproduo01><StyledCustodeproduo01span>Custo de produção</StyledCustodeproduo01span></StyledCustodeproduo01>
+            <Styled23250Kz><Styled23250kzspan>23.250 Kz</Styled23250kzspan></Styled23250Kz>
+          </StyledCustodeproduo>
+          <StyledReceitasemdesconto>
+            <StyledReceitasemdesconto01><StyledReceitasemdesconto01span>Receita sem desconto</StyledReceitasemdesconto01span></StyledReceitasemdesconto01>
+            <Styled30000Kz><Styled30000kzspan>30.000 Kz</Styled30000kzspan></Styled30000Kz>
+          </StyledReceitasemdesconto>
+          <StyledMargembrutatotal>
+            <StyledMargembrutatotal01><StyledMargembrutatotal01span>Margem bruta total</StyledMargembrutatotal01span></StyledMargembrutatotal01>
+            <Styled6750Kz><Styled6750kzspan>6.750 Kz</Styled6750kzspan></Styled6750Kz>
+          </StyledMargembrutatotal>
+          <StyledSetodasforemvendidascompontosreceitade27><StyledSetodasforemvendidascompontosreceitade27span>Se todas forem vendidas com pontos: receita de 27.000 Kz e margem bruta de 3.750 Kz.</StyledSetodasforemvendidascompontosreceitade27span></StyledSetodasforemvendidascompontosreceitade27>
+          <StyledEstimativasantesdeoutrasdespesasVendasepro><StyledEstimativasantesdeoutrasdespesasvendaseprospan>Estimativas antes de outras despesas. Vendas e produção real ainda por registar.</StyledEstimativasantesdeoutrasdespesasvendaseprospan></StyledEstimativasantesdeoutrasdespesasVendasepro>
+        </StyledProjeodiria>
+      </StyledCorpo03>
+      <StyledAes03>
+        <StyledProdutosPagamentosDefinies>
+          <StyledProdutosPagamentosDefinies01><StyledProdutospagamentosdefinies01span>Produtos   ·   Pagamentos   ·   Definições</StyledProdutospagamentosdefinies01span></StyledProdutosPagamentosDefinies01>
+        </StyledProdutosPagamentosDefinies>
+      </StyledAes03>
+    </StyledAdminGestodeprodutos>
+    <StyledAdminProduoepreos>
+      <StyledCabealho04>
+        <StyledGerirproduto><StyledGerirprodutospan>‹   Gerir produto</StyledGerirprodutospan></StyledGerirproduto>
+        <StyledHAMBRGUERPRODUOEPREOS><StyledHambrguerproduoepreosspan>HAMBÚRGUER  ·  PRODUÇÃO E PREÇOS</StyledHambrguerproduoepreosspan></StyledHAMBRGUERPRODUOEPREOS>
+      </StyledCabealho04>
+      <StyledCorpo04>
+        <StyledProduoepreos><StyledProduoepreosspan>Produção e preços</StyledProduoepreosspan></StyledProduoepreos>
+        <StyledDadosdoproduto>
+          <StyledNomedoproduto><StyledNomedoprodutospan>Nome do produto</StyledNomedoprodutospan></StyledNomedoproduto>
+          <StyledCampoNomedoproduto>
+            <StyledHambrguer03><StyledHambrguer03span>Hambúrguer</StyledHambrguer03span></StyledHambrguer03>
+          </StyledCampoNomedoproduto>
+          <StyledEstadodocatlogo>
+            <StyledEstadodocatlogo01><StyledEstadodocatlogo01span>Estado do catálogo</StyledEstadodocatlogo01span></StyledEstadodocatlogo01>
+            <StyledAtivo><StyledAtivospan>Ativo  ›</StyledAtivospan></StyledAtivo>
+          </StyledEstadodocatlogo>
+        </StyledDadosdoproduto>
+        <StyledPlaneamentodaproduo>
+          <StyledPlaneamentodirio><StyledPlaneamentodiriospan>Planeamento diário</StyledPlaneamentodiriospan></StyledPlaneamentodirio>
+          <StyledProduoprevista02><StyledProduoprevista02span>Produção prevista</StyledProduoprevista02span></StyledProduoprevista02>
+          <StyledCampoProduoprevista>
+            <Styled15unidadesdia><Styled15unidadesdiaspan>15   unidades / dia</Styled15unidadesdiaspan></Styled15unidadesdia>
+          </StyledCampoProduoprevista>
+          <StyledProduzidashoje>
+            <StyledProduzidashoje01><StyledProduzidashoje01span>Produzidas hoje</StyledProduzidashoje01span></StyledProduzidashoje01>
+            <StyledPorregistar><StyledPorregistarspan>Por registar</StyledPorregistarspan></StyledPorregistar>
+          </StyledProduzidashoje>
+          <StyledRegistarproduoreal><StyledRegistarproduorealspan>Registar produção real  ›</StyledRegistarproduorealspan></StyledRegistarproduoreal>
+          <StyledAprevisonoadicionaunidadesaostockRegiste><StyledAprevisonoadicionaunidadesaostockregistespan>A previsão não adiciona unidades ao stock. Registe a produção real para atualizar a disponibilidade.</StyledAprevisonoadicionaunidadesaostockregistespan></StyledAprevisonoadicionaunidadesaostockRegiste>
+        </StyledPlaneamentodaproduo>
+        <StyledPreosecusto>
+          <StyledPreosporunidade><StyledPreosporunidadespan>Preços por unidade</StyledPreosporunidadespan></StyledPreosporunidade>
+          <StyledCustodeproduo02><StyledCustodeproduo02span>Custo de produção</StyledCustodeproduo02span></StyledCustodeproduo02>
+          <StyledCampoCustodeproduo>
+            <Styled1550Kz><Styled1550kzspan>1.550   Kz</Styled1550kzspan></Styled1550Kz>
+          </StyledCampoCustodeproduo>
+          <StyledPreodevendanormal><StyledPreodevendanormalspan>Preço de venda normal</StyledPreodevendanormalspan></StyledPreodevendanormal>
+          <StyledCampoPreodevendanormal>
+            <Styled2000Kz><Styled2000kzspan>2.000   Kz</Styled2000kzspan></Styled2000Kz>
+          </StyledCampoPreodevendanormal>
+          <StyledPreocom200pontos>
+            <StyledPreocom200pontos01><StyledPreocom200pontos01span>Preço com 200 pontos</StyledPreocom200pontos01span></StyledPreocom200pontos01>
+            <Styled1800Kz01><Styled1800kz01span>1.800 Kz</Styled1800kz01span></Styled1800Kz01>
+          </StyledPreocom200pontos>
+          <StyledEditarregradepontos><StyledEditarregradepontosspan>Editar regra de pontos  ›</StyledEditarregradepontosspan></StyledEditarregradepontos>
+        </StyledPreosecusto>
+        <StyledMargemporunidade>
+          <StyledMargembrutaporunidade><StyledMargembrutaporunidadespan>Margem bruta por unidade</StyledMargembrutaporunidadespan></StyledMargembrutaporunidade>
+          <StyledSempontos>
+            <StyledSempontos01><StyledSempontos01span>Sem pontos</StyledSempontos01span></StyledSempontos01>
+            <Styled450Kz225><Styled450kz225span>450 Kz · 22,5%</Styled450kz225span></Styled450Kz225>
+          </StyledSempontos>
+          <StyledCompontos>
+            <StyledCompontos01><StyledCompontos01span>Com pontos</StyledCompontos01span></StyledCompontos01>
+            <Styled250Kz139><Styled250kz139span>250 Kz · 13,9%</Styled250kz139span></Styled250Kz139>
+          </StyledCompontos>
+          <StyledPreodevendamenoscustodeproduoantesdeo><StyledPreodevendamenoscustodeproduoantesdeospan>Preço de venda menos custo de produção, antes de outras despesas.</StyledPreodevendamenoscustodeproduoantesdeospan></StyledPreodevendamenoscustodeproduoantesdeo>
+        </StyledMargemporunidade>
+      </StyledCorpo04>
+      <StyledAes04>
+        <StyledGuardaralteraes>
+          <StyledGuardaralteraes01><StyledGuardaralteraes01span>Guardar alterações</StyledGuardaralteraes01span></StyledGuardaralteraes01>
+        </StyledGuardaralteraes>
+      </StyledAes04>
+    </StyledAdminProduoepreos>
+    <StyledAdminDescontoporpontos>
+      <StyledCabealho05>
+        <StyledDescontoporpontos><StyledDescontoporpontosspan>‹   Desconto por pontos</StyledDescontoporpontosspan></StyledDescontoporpontos>
+        <StyledHAMBRGUERREGRADEDESCONTO><StyledHambrguerregradedescontospan>HAMBÚRGUER  ·  REGRA DE DESCONTO</StyledHambrguerregradedescontospan></StyledHAMBRGUERREGRADEDESCONTO>
+      </StyledCabealho05>
+      <StyledCorpo05>
+        <StyledRecompensarcompontos><StyledRecompensarcompontosspan>Recompensar com pontos</StyledRecompensarcompontosspan></StyledRecompensarcompontos>
+        <StyledEstadodaregra>
+          <StyledDescontoporpontos>
+            <StyledDescontoporpontos01><StyledDescontoporpontos01span>Desconto por pontos</StyledDescontoporpontos01span></StyledDescontoporpontos01>
+            <StyledAtivo><StyledAtivospan>✓  Ativo</StyledAtivospan></StyledAtivo>
+          </StyledDescontoporpontos>
+          <Styled200pontos200Kzdedescontoporhambrguer><Styled200pontos200kzdedescontoporhambrguerspan>200 pontos = 200 Kz de desconto por hambúrguer.</Styled200pontos200kzdedescontoporhambrguerspan></Styled200pontos200Kzdedescontoporhambrguer>
+        </StyledEstadodaregra>
+        <StyledConfiguraodaregra>
+          <StyledDefinioporunidade><StyledDefinioporunidadespan>Definição por unidade</StyledDefinioporunidadespan></StyledDefinioporunidade>
+          <StyledPontosnecessrios><StyledPontosnecessriosspan>Pontos necessários</StyledPontosnecessriosspan></StyledPontosnecessrios>
+          <StyledCampoPontosnecessrios>
+            <Styled200pontos><Styled200pontosspan>200   pontos</Styled200pontosspan></Styled200pontos>
+          </StyledCampoPontosnecessrios>
+          <StyledDescontonopreo><StyledDescontonopreospan>Desconto no preço</StyledDescontonopreospan></StyledDescontonopreo>
+          <StyledCampoDescontonopreo>
+            <Styled200Kz><Styled200kzspan>200   Kz</Styled200kzspan></Styled200Kz>
+          </StyledCampoDescontonopreo>
+          <StyledPreonormal02>
+            <StyledPreonormal03><StyledPreonormal03span>Preço normal</StyledPreonormal03span></StyledPreonormal03>
+            <Styled2000Kz01><Styled2000kz01span>2.000 Kz</Styled2000kz01span></Styled2000Kz01>
+          </StyledPreonormal02>
+          <StyledPreofinalcompontos>
+            <StyledPreofinalcompontos01><StyledPreofinalcompontos01span>Preço final com pontos</StyledPreofinalcompontos01span></StyledPreofinalcompontos01>
+            <Styled1800Kz02><Styled1800kz02span>1.800 Kz</Styled1800kz02span></Styled1800Kz02>
+          </StyledPreofinalcompontos>
+          <StyledDescontoequivalente>
+            <StyledDescontoequivalente01><StyledDescontoequivalente01span>Desconto equivalente</StyledDescontoequivalente01span></StyledDescontoequivalente01>
+            <Styled10><Styled10span>10%</Styled10span></Styled10>
+          </StyledDescontoequivalente>
+        </StyledConfiguraodaregra>
+        <StyledCondiesdeutilizao>
+          <StyledCondiesdeutilizao01><StyledCondiesdeutilizao01span>Condições de utilização</StyledCondiesdeutilizao01span></StyledCondiesdeutilizao01>
+          <Styled1descontoporunidadecompradaApenassobre><Styled1descontoporunidadecompradaapenassobrespan>✓  1 desconto por unidade comprada<br/>✓  Apenas sobre o hambúrguer<br/>✓  Não se aplica à taxa de entrega<br/>✓  Sem acumular outros descontos</Styled1descontoporunidadecompradaapenassobrespan></Styled1descontoporunidadecompradaApenassobre>
+          <StyledPara2hambrgueres400pontosdo400Kzdedesc><StyledPara2hambrgueres400pontosdo400kzdedescspan>Para 2 hambúrgueres: 400 pontos dão 400 Kz de desconto.</StyledPara2hambrgueres400pontosdo400kzdedescspan></StyledPara2hambrgueres400pontosdo400Kzdedesc>
+        </StyledCondiesdeutilizao>
+        <StyledPontosepagamentomanual>
+          <StyledPontosepagamentomanual01><StyledPontosepagamentomanual01span>Pontos e pagamento manual</StyledPontosepagamentomanual01span></StyledPontosepagamentomanual01>
+          <StyledOspontosficamreservadosduranteaanlisedopa><StyledOspontosficamreservadosduranteaanlisedopaspan>Os pontos ficam reservados durante a análise do pagamento e são debitados após aprovação do admin. Se o pedido for cancelado, a reserva é libertada.</StyledOspontosficamreservadosduranteaanlisedopaspan></StyledOspontosficamreservadosduranteaanlisedopa>
+        </StyledPontosepagamentomanual>
+        <StyledPrvisualizaoparaocliente>
+          <StyledOclientev><StyledOclientevspan>O cliente vê</StyledOclientevspan></StyledOclientev>
+          <Styled1800Kz200pontos><Styled1800kz200pontosspan>1.800 Kz + 200 pontos</Styled1800kz200pontosspan></Styled1800Kz200pontos>
+          <StyledOu2000Kzsemutilizarpontos><StyledOu2000kzsemutilizarpontosspan>Ou 2.000 Kz sem utilizar pontos.</StyledOu2000kzsemutilizarpontosspan></StyledOu2000Kzsemutilizarpontos>
+        </StyledPrvisualizaoparaocliente>
+      </StyledCorpo05>
+      <StyledAes05>
+        <StyledGuardarregradedesconto>
+          <StyledGuardarregradedesconto01><StyledGuardarregradedesconto01span>Guardar regra de desconto</StyledGuardarregradedesconto01span></StyledGuardarregradedesconto01>
+        </StyledGuardarregradedesconto>
+      </StyledAes05>
+    </StyledAdminDescontoporpontos>
+    <StyledMarketCompracompontos>
+      <StyledCabealho06>
+        <StyledRevercompra><StyledRevercompraspan>‹   Rever compra</StyledRevercompraspan></StyledRevercompra>
+        <Styled01REVISO02PAGAMENTO><Styled01reviso02pagamentospan>01  REVISÃO   /   02  PAGAMENTO</Styled01reviso02pagamentospan></Styled01REVISO02PAGAMENTO>
+      </StyledCabealho06>
+      <StyledCorpo06>
+        <StyledPoupecomosseuspontos><StyledPoupecomosseuspontosspan>Poupe com os seus pontos</StyledPoupecomosseuspontosspan></StyledPoupecomosseuspontos>
+        <StyledHambrguernopedido>
+          <StyledHambrguer04  src="https://placehold.co/96x80"/>
+          <StyledHambrguer05><StyledHambrguer05span>Hambúrguer</StyledHambrguer05span></StyledHambrguer05>
+          <StyledQuantidade>
+            <StyledQuantidade01><StyledQuantidade01span>Quantidade</StyledQuantidade01span></StyledQuantidade01>
+            <Styled2><Styled2span>−     2     +</Styled2span></Styled2>
+          </StyledQuantidade>
+          <StyledPreonormalun>
+            <StyledPreonormalun01><StyledPreonormalun01span>Preço normal / un.</StyledPreonormalun01span></StyledPreonormalun01>
+            <Styled2000Kz02><Styled2000kz02span>2.000 Kz</Styled2000kz02span></Styled2000Kz02>
+          </StyledPreonormalun>
+          <StyledCompontosun>
+            <StyledCompontosun01><StyledCompontosun01span>Com pontos / un.</StyledCompontosun01span></StyledCompontosun01>
+            <Styled1800Kz200pts><Styled1800kz200ptsspan>1.800 Kz + 200 pts</Styled1800kz200ptsspan></Styled1800Kz200pts>
+          </StyledCompontosun>
+        </StyledHambrguernopedido>
+        <StyledPontosaplicados>
+          <StyledUsarpontos>
+            <StyledUsarpontos01><StyledUsarpontos01span>Usar pontos</StyledUsarpontos01span></StyledUsarpontos01>
+            <StyledAplicado><StyledAplicadospan>✓  Aplicado</StyledAplicadospan></StyledAplicado>
+          </StyledUsarpontos>
+          <StyledPoupa400Kznestacompra><StyledPoupa400kznestacompraspan>Poupa 400 Kz nesta compra</StyledPoupa400kznestacompraspan></StyledPoupa400Kznestacompra>
+          <StyledPontosutilizados>
+            <StyledPontosutilizados01><StyledPontosutilizados01span>Pontos utilizados</StyledPontosutilizados01span></StyledPontosutilizados01>
+            <Styled400pontos><Styled400pontosspan>400 pontos</Styled400pontosspan></Styled400pontos>
+          </StyledPontosutilizados>
+          <StyledSaldodeexemplo>
+            <StyledSaldodeexemplo01><StyledSaldodeexemplo01span>Saldo de exemplo</StyledSaldodeexemplo01span></StyledSaldodeexemplo01>
+            <Styled600pontos><Styled600pontosspan>600 pontos</Styled600pontosspan></Styled600pontos>
+          </StyledSaldodeexemplo>
+          <StyledDisponvelapsreserva>
+            <StyledDisponvelapsreserva01><StyledDisponvelapsreserva01span>Disponível após reserva</StyledDisponvelapsreserva01span></StyledDisponvelapsreserva01>
+            <Styled200pontos><Styled200pontosspan>200 pontos</Styled200pontosspan></Styled200pontos>
+          </StyledDisponvelapsreserva>
+          <StyledRemoverdescontoporpontos><StyledRemoverdescontoporpontosspan>Remover desconto por pontos</StyledRemoverdescontoporpontosspan></StyledRemoverdescontoporpontos>
+        </StyledPontosaplicados>
+        <StyledResumodevalores>
+          <Styled22000Kz>
+            <Styled22000Kz01><Styled22000kz01span>2 × 2.000 Kz</Styled22000kz01span></Styled22000Kz01>
+            <Styled4000Kz><Styled4000kzspan>4.000 Kz</Styled4000kzspan></Styled4000Kz>
+          </Styled22000Kz>
+          <StyledDesconto400pontos>
+            <StyledDesconto400pontos01><StyledDesconto400pontos01span>Desconto · 400 pontos</StyledDesconto400pontos01span></StyledDesconto400pontos01>
+            <Styled400Kz><Styled400kzspan>−400 Kz</Styled400kzspan></Styled400Kz>
+          </StyledDesconto400pontos>
+          <StyledEntrega>
+            <StyledEntrega01><StyledEntrega01span>Entrega</StyledEntrega01span></StyledEntrega01>
+            <Styled750Kz><Styled750kzspan>750 Kz</Styled750kzspan></Styled750Kz>
+          </StyledEntrega>
+          <StyledTotalatransferir>
+            <StyledTotalatransferir01><StyledTotalatransferir01span>Total a transferir</StyledTotalatransferir01span></StyledTotalatransferir01>
+            <Styled4350Kz><Styled4350kzspan>4.350 Kz</Styled4350kzspan></Styled4350Kz>
+          </StyledTotalatransferir>
+          <StyledPaga4350Kzportransfernciaeutiliza400pont><StyledPaga4350kzportransfernciaeutiliza400pontspan>Paga 4.350 Kz por transferência e utiliza 400 pontos. O desconto não inclui a entrega.</StyledPaga4350kzportransfernciaeutiliza400pontspan></StyledPaga4350Kzportransfernciaeutiliza400pont>
+        </StyledResumodevalores>
+        <StyledPagamentomanual>
+          <StyledTransfernciabancria><StyledTransfernciabancriaspan>◉  Transferência bancária</StyledTransfernciabancriaspan></StyledTransfernciabancria>
+          <StyledEnvieocomprovativonopassoseguinteOspontos><StyledEnvieocomprovativonopassoseguinteospontosspan>Envie o comprovativo no passo seguinte. Os pontos serão reservados no envio e debitados apenas após validação pelo admin.</StyledEnvieocomprovativonopassoseguinteospontosspan></StyledEnvieocomprovativonopassoseguinteOspontos>
+        </StyledPagamentomanual>
+      </StyledCorpo06>
+      <StyledAes06>
+        <StyledContinuar4350Kz>
+          <StyledContinuar4350Kz01><StyledContinuar4350kz01span>Continuar · 4.350 Kz</StyledContinuar4350kz01span></StyledContinuar4350Kz01>
+        </StyledContinuar4350Kz>
+        <StyledNecessriosaldosuficienteparaaplicarospont><StyledNecessriosaldosuficienteparaaplicarospontspan>É necessário saldo suficiente para aplicar os pontos. Pode continuar sem pontos pelo preço normal.</StyledNecessriosaldosuficienteparaaplicarospontspan></StyledNecessriosaldosuficienteparaaplicarospont>
+      </StyledAes06>
+    </StyledMarketCompracompontos>
+  );
+};

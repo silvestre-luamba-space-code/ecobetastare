@@ -1,0 +1,4015 @@
+import React, { useState } from "react";
+import styled from "styled-components";
+
+const StyledTimespan = styled.span`
+  color: #181C2E;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledVector = styled.div`
+  width: 16.32px;
+  height: 6.73px;
+  left: 0px;
+  top: 2.41px;
+  position: absolute;
+  background: #181C2E;
+`;
+
+const StyledVector01 = styled.div`
+  width: 12.86px;
+  height: 6.78px;
+  left: 0.75px;
+  top: 1.83px;
+  position: absolute;
+  background: #181C2E;
+`;
+
+const StyledVector02 = styled.div`
+  width: 24.40px;
+  height: 7.15px;
+  left: 0px;
+  top: 2.20px;
+  position: absolute;
+  background: #181C2E;
+`;
+
+const StyledVector03 = styled.div`
+  width: 12px;
+  height: 7px;
+  left: 3px;
+  top: 2.50px;
+  position: absolute;
+  outline: 2px #181C2E solid;
+  outline-offset: -1px;
+`;
+
+const StyledAgentecarlosspan = styled.span`
+  color: #0097B2;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  text-transform: uppercase;
+  word-wrap: break-word;
+`;
+
+const StyledPaineldecontrolespan = styled.span`
+  color: #676767;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledVector04 = styled.div`
+  width: 13.50px;
+  height: 15px;
+  left: 2.25px;
+  top: 1.50px;
+  position: absolute;
+  outline: 2px white solid;
+  outline-offset: -1px;
+`;
+
+const StyledResumodeatividadesspan = styled.span`
+  color: #181C2E;
+  font-size: 16px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledResumodeAtividades = styled.p`
+  align-self: stretch;
+`;
+
+const Styled145span = styled.span`
+  color: #0097B2;
+  font-size: 20px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledValidaesspan = styled.span`
+  color: #676767;
+  font-size: 10px;
+  font-family: Sen;
+  font-weight: 700;
+  text-transform: uppercase;
+  word-wrap: break-word;
+`;
+
+const Styled3span = styled.span`
+  color: #B8870A;
+  font-size: 20px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledPendentesspan = styled.span`
+  color: #676767;
+  font-size: 10px;
+  font-family: Sen;
+  font-weight: 700;
+  text-transform: uppercase;
+  word-wrap: break-word;
+`;
+
+const Styled142span = styled.span`
+  color: #00BF63;
+  font-size: 20px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledAprovadasspan = styled.span`
+  color: #676767;
+  font-size: 10px;
+  font-family: Sen;
+  font-weight: 700;
+  text-transform: uppercase;
+  word-wrap: break-word;
+`;
+
+const StyledSolicitaesrecentesspan = styled.span`
+  color: #1E1D1D;
+  font-size: 16px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledVertodasspan = styled.span`
+  color: #0097B2;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledVector05 = styled.div`
+  width: 14.99px;
+  height: 15.83px;
+  left: 2.50px;
+  top: 2.50px;
+  position: absolute;
+  outline: 2px #0097B2 solid;
+  outline-offset: -1px;
+`;
+
+const StyledNguizechiwololospan = styled.span`
+  color: #1E1D1D;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledNGUIZECHIWOLOLO = styled.p`
+  align-self: stretch;
+`;
+
+const StyledPlsticogarrafas15l28600gspan = styled.span`
+  color: #676767;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledPlsticoGarrafas15L28600g = styled.p`
+  align-self: stretch;
+`;
+
+const StyledHoje1215span = styled.span`
+  color: #A0A5BA;
+  font-size: 10px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledPendentespan = styled.span`
+  color: #FFC22C;
+  font-size: 10px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledVector06 = styled.div`
+  width: 14.99px;
+  height: 15.83px;
+  left: 2.50px;
+  top: 2.50px;
+  position: absolute;
+  outline: 2px #0097B2 solid;
+  outline-offset: -1px;
+`;
+
+const StyledAnasilvaspan = styled.span`
+  color: #1E1D1D;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledANASILVA = styled.p`
+  align-self: stretch;
+`;
+
+const StyledVidrogarrafasepotes12400gspan = styled.span`
+  color: #676767;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledVidroGarrafasePotes12400g = styled.p`
+  align-self: stretch;
+`;
+
+const StyledHoje1030span = styled.span`
+  color: #A0A5BA;
+  font-size: 10px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledAprovadospan = styled.span`
+  color: #00BF63;
+  font-size: 10px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledVector07 = styled.div`
+  width: 14.99px;
+  height: 15.83px;
+  left: 2.50px;
+  top: 2.50px;
+  position: absolute;
+  outline: 2px #0097B2 solid;
+  outline-offset: -1px;
+`;
+
+const StyledMarcoscostaspan = styled.span`
+  color: #1E1D1D;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledMARCOSCOSTA = styled.p`
+  align-self: stretch;
+`;
+
+const StyledPapelocarto8500gspan = styled.span`
+  color: #676767;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledPapeloCarto8500g = styled.p`
+  align-self: stretch;
+`;
+
+const StyledOntem1645span = styled.span`
+  color: #A0A5BA;
+  font-size: 10px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledAprovado01span = styled.span`
+  color: #00BF63;
+  font-size: 10px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledVector08 = styled.div`
+  width: 14.99px;
+  height: 15.83px;
+  left: 2.50px;
+  top: 2.50px;
+  position: absolute;
+  outline: 2px #0097B2 solid;
+  outline-offset: -1px;
+`;
+
+const StyledAlbertomateusspan = styled.span`
+  color: #1E1D1D;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledALBERTOMATEUS = styled.p`
+  align-self: stretch;
+`;
+
+const StyledMetaislatas4200gspan = styled.span`
+  color: #676767;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledMetaisLatas4200g = styled.p`
+  align-self: stretch;
+`;
+
+const StyledOntem1120span = styled.span`
+  color: #A0A5BA;
+  font-size: 10px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledRejeitadospan = styled.span`
+  color: #FF3326;
+  font-size: 10px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledTime01span = styled.span`
+  color: #181C2E;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledVector09 = styled.div`
+  width: 16.32px;
+  height: 6.73px;
+  left: 0px;
+  top: 2.41px;
+  position: absolute;
+  background: #181C2E;
+`;
+
+const StyledVector10 = styled.div`
+  width: 12.86px;
+  height: 6.78px;
+  left: 0.75px;
+  top: 1.83px;
+  position: absolute;
+  background: #181C2E;
+`;
+
+const StyledVector11 = styled.div`
+  width: 24.40px;
+  height: 7.15px;
+  left: 0px;
+  top: 2.20px;
+  position: absolute;
+  background: #181C2E;
+`;
+
+const StyledVector12 = styled.div`
+  width: 12px;
+  height: 7px;
+  left: 3px;
+  top: 2.50px;
+  position: absolute;
+  outline: 2px #181C2E solid;
+  outline-offset: -1px;
+`;
+
+const StyledAgentecarlos01span = styled.span`
+  color: #0097B2;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  text-transform: uppercase;
+  word-wrap: break-word;
+`;
+
+const StyledDetalhesdopedidospan = styled.span`
+  color: #676767;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledVector13 = styled.div`
+  width: 13.50px;
+  height: 15px;
+  left: 2.25px;
+  top: 1.50px;
+  position: absolute;
+  outline: 2px white solid;
+  outline-offset: -1px;
+`;
+
+const StyledEllipse = styled.div`
+  width: 44px;
+  height: 44px;
+  background: #ECF0F4;
+  border-radius: 9999px;
+`;
+
+const StyledNguizechiwololo01span = styled.span`
+  color: #1E1D1D;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledNGUIZECHIWOLOLO01 = styled.p`
+  align-self: stretch;
+`;
+
+const StyledUtilizadorcomumspan = styled.span`
+  color: #676767;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledUtilizadorComum = styled.p`
+  align-self: stretch;
+`;
+
+const StyledEspecificaesdoresduospan = styled.span`
+  color: #1E1D1D;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledEspecificaesdoResduo = styled.p`
+  align-self: stretch;
+`;
+
+const StyledLine = styled.div`
+  align-self: stretch;
+  height: 0px;
+  border: 1px #EBEBEB solid;
+`;
+
+const StyledMaterialspan = styled.span`
+  color: #676767;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledPlsticogarrafas15lspan = styled.span`
+  color: #1E1D1D;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledPesoinformadospan = styled.span`
+  color: #676767;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const Styled28600gspan = styled.span`
+  color: #1E1D1D;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledDataenviospan = styled.span`
+  color: #676767;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const Styled130720261215span = styled.span`
+  color: #1E1D1D;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledCdigoqrspan = styled.span`
+  color: #676767;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledEcobeta214523span = styled.span`
+  color: #0097B2;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledVector14 = styled.div`
+  width: 24px;
+  height: 24px;
+  left: 4px;
+  top: 4px;
+  position: absolute;
+  outline: 2px #A0A5BA solid;
+  outline-offset: -1px;
+`;
+
+const StyledFotodecomprovaodoresduospan = styled.span`
+  color: #676767;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledRejeitarspan = styled.span`
+  color: #FF3326;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  text-transform: uppercase;
+  word-wrap: break-word;
+`;
+
+const StyledAprovarspan = styled.span`
+  color: white;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  text-transform: uppercase;
+  word-wrap: break-word;
+`;
+
+const StyledTime02span = styled.span`
+  color: #181C2E;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledVector15 = styled.div`
+  width: 16.32px;
+  height: 6.73px;
+  left: 0px;
+  top: 2.41px;
+  position: absolute;
+  background: #181C2E;
+`;
+
+const StyledVector16 = styled.div`
+  width: 12.86px;
+  height: 6.78px;
+  left: 0.75px;
+  top: 1.83px;
+  position: absolute;
+  background: #181C2E;
+`;
+
+const StyledVector17 = styled.div`
+  width: 24.40px;
+  height: 7.15px;
+  left: 0px;
+  top: 2.20px;
+  position: absolute;
+  background: #181C2E;
+`;
+
+const StyledVector18 = styled.div`
+  width: 12px;
+  height: 7px;
+  left: 3px;
+  top: 2.50px;
+  position: absolute;
+  outline: 2px #181C2E solid;
+  outline-offset: -1px;
+`;
+
+const StyledAgentecarlos02span = styled.span`
+  color: #0097B2;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  text-transform: uppercase;
+  word-wrap: break-word;
+`;
+
+const StyledScannerdeqrcodespan = styled.span`
+  color: #676767;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledVector19 = styled.div`
+  width: 13.50px;
+  height: 15px;
+  left: 2.25px;
+  top: 1.50px;
+  position: absolute;
+  outline: 2px white solid;
+  outline-offset: -1px;
+`;
+
+const StyledValidarcdigoqrspan = styled.span`
+  color: #1E1D1D;
+  font-size: 18px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledValidarCdigoQR = styled.p`
+  align-self: stretch;
+  text-align: center;
+`;
+
+const StyledIndicator = styled.div`
+  width: 40px;
+  height: 40px;
+  left: 16px;
+  top: 16px;
+  position: absolute;
+  border-top-left-radius: 12px;
+  border: 4px #0097B2 solid;
+`;
+
+const StyledIndicator01 = styled.div`
+  width: 40px;
+  height: 40px;
+  left: 184px;
+  top: 16px;
+  position: absolute;
+  border-top-right-radius: 12px;
+  border: 4px #0097B2 solid;
+`;
+
+const StyledIndicator02 = styled.div`
+  width: 40px;
+  height: 40px;
+  left: 16px;
+  top: 184px;
+  position: absolute;
+  border-bottom-left-radius: 12px;
+  border: 4px #0097B2 solid;
+`;
+
+const StyledIndicator03 = styled.div`
+  width: 40px;
+  height: 40px;
+  left: 184px;
+  top: 184px;
+  position: absolute;
+  border-bottom-right-radius: 12px;
+  border: 4px #0097B2 solid;
+`;
+
+const StyledVector20 = styled.div`
+  width: 60px;
+  height: 60.03px;
+  left: 10px;
+  top: 10px;
+  position: absolute;
+  outline: 2px white solid;
+  outline-offset: -1px;
+`;
+
+const StyledScanBeam = styled.div`
+  width: 200px;
+  height: 0px;
+  left: 20px;
+  top: 120px;
+  position: absolute;
+  border: 2px #00BF63 solid;
+`;
+
+const StyledDigiteocdigorecebidosepreferirspan = styled.span`
+  color: #676767;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledDigiteocdigorecebidosepreferir = styled.p`
+  align-self: stretch;
+`;
+
+const StyledEcobeta21452301span = styled.span`
+  color: #1E1D1D;
+  font-size: 16px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledECOBETA21452301 = styled.p`
+  flex: 1 1 0;
+`;
+
+const StyledVector21 = styled.div`
+  width: 13.33px;
+  height: 9.17px;
+  left: 3.33px;
+  top: 5px;
+  position: absolute;
+  outline: 2px #00BF63 solid;
+  outline-offset: -1px;
+`;
+
+const StyledInsiraouescaneieocdigoqrdoutilizadorparaautenticarspan = styled.span`
+  color: #A0A5BA;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledInsiraouescaneieocdigoQRdoutilizadorparaautenticar = styled.p`
+  align-self: stretch;
+  text-align: center;
+`;
+
+const StyledValidarspan = styled.span`
+  color: white;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  text-transform: uppercase;
+  word-wrap: break-word;
+`;
+
+const StyledTime03span = styled.span`
+  color: #181C2E;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledVector22 = styled.div`
+  width: 16.32px;
+  height: 6.73px;
+  left: 0px;
+  top: 2.41px;
+  position: absolute;
+  background: #181C2E;
+`;
+
+const StyledVector23 = styled.div`
+  width: 12.86px;
+  height: 6.78px;
+  left: 0.75px;
+  top: 1.83px;
+  position: absolute;
+  background: #181C2E;
+`;
+
+const StyledVector24 = styled.div`
+  width: 24.40px;
+  height: 7.15px;
+  left: 0px;
+  top: 2.20px;
+  position: absolute;
+  background: #181C2E;
+`;
+
+const StyledVector25 = styled.div`
+  width: 12px;
+  height: 7px;
+  left: 3px;
+  top: 2.50px;
+  position: absolute;
+  outline: 2px #181C2E solid;
+  outline-offset: -1px;
+`;
+
+const StyledAgentecarlos03span = styled.span`
+  color: #0097B2;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  text-transform: uppercase;
+  word-wrap: break-word;
+`;
+
+const StyledConfirmaroperaospan = styled.span`
+  color: #676767;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledVector26 = styled.div`
+  width: 13.50px;
+  height: 15px;
+  left: 2.25px;
+  top: 1.50px;
+  position: absolute;
+  outline: 2px white solid;
+  outline-offset: -1px;
+`;
+
+const StyledResumodevalidaospan = styled.span`
+  color: #1E1D1D;
+  font-size: 18px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledUtilizadorspan = styled.span`
+  color: #676767;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledNguizechiwololo02span = styled.span`
+  color: #1E1D1D;
+  font-size: 16px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledLine01 = styled.div`
+  align-self: stretch;
+  height: 0px;
+  border: 1px #EBEBEB solid;
+`;
+
+const StyledMaterialrecicladospan = styled.span`
+  color: #676767;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledPlsticogarrafas15l01span = styled.span`
+  color: #1E1D1D;
+  font-size: 16px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledLine02 = styled.div`
+  align-self: stretch;
+  height: 0px;
+  border: 1px #EBEBEB solid;
+`;
+
+const StyledPesototalspan = styled.span`
+  color: #676767;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const Styled28600g286kgspan = styled.span`
+  color: #1E1D1D;
+  font-size: 16px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledLine03 = styled.div`
+  align-self: stretch;
+  height: 0px;
+  border: 1px #EBEBEB solid;
+`;
+
+const StyledPontosaatribuirspan = styled.span`
+  color: #676767;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const Styled1000000ptsspan = styled.span`
+  color: #00BF63;
+  font-size: 22px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledConfirmarspan = styled.span`
+  color: white;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  text-transform: uppercase;
+  word-wrap: break-word;
+`;
+
+const StyledCancelarspan = styled.span`
+  color: #FF3326;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledCANCELAR = styled.p`
+  align-self: stretch;
+  text-align: center;
+  cursor: pointer;
+`;
+
+const StyledTime04span = styled.span`
+  color: #181C2E;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledVector27 = styled.div`
+  width: 16.32px;
+  height: 6.73px;
+  left: 0px;
+  top: 2.41px;
+  position: absolute;
+  background: #181C2E;
+`;
+
+const StyledVector28 = styled.div`
+  width: 12.86px;
+  height: 6.78px;
+  left: 0.75px;
+  top: 1.83px;
+  position: absolute;
+  background: #181C2E;
+`;
+
+const StyledVector29 = styled.div`
+  width: 24.40px;
+  height: 7.15px;
+  left: 0px;
+  top: 2.20px;
+  position: absolute;
+  background: #181C2E;
+`;
+
+const StyledVector30 = styled.div`
+  width: 12px;
+  height: 7px;
+  left: 3px;
+  top: 2.50px;
+  position: absolute;
+  outline: 2px #181C2E solid;
+  outline-offset: -1px;
+`;
+
+const StyledAgentecarlos04span = styled.span`
+  color: #0097B2;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  text-transform: uppercase;
+  word-wrap: break-word;
+`;
+
+const StyledCrditodebenefciospan = styled.span`
+  color: #676767;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledVector31 = styled.div`
+  width: 13.50px;
+  height: 15px;
+  left: 2.25px;
+  top: 1.50px;
+  position: absolute;
+  outline: 2px white solid;
+  outline-offset: -1px;
+`;
+
+const StyledVector32 = styled.div`
+  width: 16px;
+  height: 26.67px;
+  left: 8px;
+  top: 2.67px;
+  position: absolute;
+  outline: 2px #0097B2 solid;
+  outline-offset: -1px;
+`;
+
+const StyledProntoparaatribuiospan = styled.span`
+  color: white;
+  font-size: 16px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledProntoparaatribuio = styled.p`
+  opacity: 0.80;
+`;
+
+const Styled1000000pts01span = styled.span`
+  color: #00BF63;
+  font-size: 32px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledDestinatriospan = styled.span`
+  color: #1E1D1D;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledDestinatrio = styled.p`
+  align-self: stretch;
+`;
+
+const StyledLine04 = styled.div`
+  align-self: stretch;
+  height: 0px;
+  border: 1px #EBEBEB solid;
+`;
+
+const StyledNguizechiwololo03span = styled.span`
+  color: #0097B2;
+  font-size: 16px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledNGUIZECHIWOLOLO03 = styled.p`
+  align-self: stretch;
+`;
+
+const StyledContadedestinovinculadaviaqrcodevalidadocomsucessospan = styled.span`
+  color: #676767;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledContadedestinovinculadaviaQRCodevalidadocomsucesso = styled.p`
+  align-self: stretch;
+`;
+
+const StyledFinalizarvalidaospan = styled.span`
+  color: white;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  text-transform: uppercase;
+  word-wrap: break-word;
+`;
+
+const StyledEstaaocreditarinstantaneamenteospontosnacarteiradoutilizadorspan = styled.span`
+  color: #A0A5BA;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledEstaaocreditarinstantaneamenteospontosnacarteiradoutilizador = styled.p`
+  align-self: stretch;
+  text-align: center;
+`;
+
+const StyledTime05span = styled.span`
+  color: #181C2E;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledVector33 = styled.div`
+  width: 16.32px;
+  height: 6.73px;
+  left: 0px;
+  top: 2.41px;
+  position: absolute;
+  background: #181C2E;
+`;
+
+const StyledVector34 = styled.div`
+  width: 12.86px;
+  height: 6.78px;
+  left: 0.75px;
+  top: 1.83px;
+  position: absolute;
+  background: #181C2E;
+`;
+
+const StyledVector35 = styled.div`
+  width: 24.40px;
+  height: 7.15px;
+  left: 0px;
+  top: 2.20px;
+  position: absolute;
+  background: #181C2E;
+`;
+
+const StyledVector36 = styled.div`
+  width: 12px;
+  height: 7px;
+  left: 3px;
+  top: 2.50px;
+  position: absolute;
+  outline: 2px #181C2E solid;
+  outline-offset: -1px;
+`;
+
+const StyledAgentecarlos05span = styled.span`
+  color: #0097B2;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  text-transform: uppercase;
+  word-wrap: break-word;
+`;
+
+const StyledFinalizadospan = styled.span`
+  color: #676767;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledVector37 = styled.div`
+  width: 13.50px;
+  height: 15px;
+  left: 2.25px;
+  top: 1.50px;
+  position: absolute;
+  outline: 2px white solid;
+  outline-offset: -1px;
+`;
+
+const StyledRectangle = styled.div`
+  width: 375px;
+  height: 812px;
+  left: 0px;
+  top: 0px;
+  position: absolute;
+  background: rgba(18, 18, 35, 0.25);
+`;
+
+const StyledVector38 = styled.div`
+  width: 29.33px;
+  height: 20.17px;
+  left: 7.33px;
+  top: 11px;
+  position: absolute;
+  outline: 2px white solid;
+  outline-offset: -1px;
+`;
+
+const StyledValidaoconcludaspan = styled.span`
+  color: #1E1D1D;
+  font-size: 22px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledValidaoConcluda = styled.p`
+  align-self: stretch;
+  text-align: center;
+`;
+
+const Styled1000000ptsspanSuccess = styled.span`
+  color: #00BF63;
+  font-size: 18px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledUtilizadorbeneficiadospan = styled.span`
+  color: #676767;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledNguizechiwololo04span = styled.span`
+  color: #1E1D1D;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledFecharspan = styled.span`
+  color: white;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  text-transform: uppercase;
+  word-wrap: break-word;
+`;
+
+const StyledTime06span = styled.span`
+  color: #181C2E;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledVector39 = styled.div`
+  width: 16.32px;
+  height: 6.73px;
+  left: 0px;
+  top: 2.41px;
+  position: absolute;
+  background: #181C2E;
+`;
+
+const StyledVector40 = styled.div`
+  width: 12.86px;
+  height: 6.78px;
+  left: 0.75px;
+  top: 1.83px;
+  position: absolute;
+  background: #181C2E;
+`;
+
+const StyledVector41 = styled.div`
+  width: 24.40px;
+  height: 7.15px;
+  left: 0px;
+  top: 2.20px;
+  position: absolute;
+  background: #181C2E;
+`;
+
+const StyledVector42 = styled.div`
+  width: 12px;
+  height: 7px;
+  left: 3px;
+  top: 2.50px;
+  position: absolute;
+  outline: 2px #181C2E solid;
+  outline-offset: -1px;
+`;
+
+const StyledAgentecarlos06span = styled.span`
+  color: #0097B2;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  text-transform: uppercase;
+  word-wrap: break-word;
+`;
+
+const StyledPaineldecontrole01span = styled.span`
+  color: #676767;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledVector43 = styled.div`
+  width: 13.50px;
+  height: 15px;
+  left: 2.25px;
+  top: 1.50px;
+  position: absolute;
+  outline: 2px white solid;
+  outline-offset: -1px;
+`;
+
+const StyledResumodeatividades01span = styled.span`
+  color: #181C2E;
+  font-size: 16px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledResumodeAtividades01 = styled.p`
+  align-self: stretch;
+`;
+
+const Styled14501span = styled.span`
+  color: #0097B2;
+  font-size: 20px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledValidaes01span = styled.span`
+  color: #676767;
+  font-size: 10px;
+  font-family: Sen;
+  font-weight: 700;
+  text-transform: uppercase;
+  word-wrap: break-word;
+`;
+
+const Styled2span = styled.span`
+  color: #B8870A;
+  font-size: 20px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledPendentes01span = styled.span`
+  color: #676767;
+  font-size: 10px;
+  font-family: Sen;
+  font-weight: 700;
+  text-transform: uppercase;
+  word-wrap: break-word;
+`;
+
+const Styled143span = styled.span`
+  color: #00BF63;
+  font-size: 20px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledAprovadas01span = styled.span`
+  color: #676767;
+  font-size: 10px;
+  font-family: Sen;
+  font-weight: 700;
+  text-transform: uppercase;
+  word-wrap: break-word;
+`;
+
+const StyledSolicitaesrecentes01span = styled.span`
+  color: #1E1D1D;
+  font-size: 16px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledVertodas01span = styled.span`
+  color: #0097B2;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledVector44 = styled.div`
+  width: 14.99px;
+  height: 15.83px;
+  left: 2.50px;
+  top: 2.50px;
+  position: absolute;
+  outline: 2px #0097B2 solid;
+  outline-offset: -1px;
+`;
+
+const StyledNguizechiwololo05span = styled.span`
+  color: #1E1D1D;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledNGUIZECHIWOLOLO05 = styled.p`
+  align-self: stretch;
+`;
+
+const StyledPlsticogarrafas15l28600g01span = styled.span`
+  color: #676767;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledPlsticoGarrafas15L28600g01 = styled.p`
+  align-self: stretch;
+`;
+
+const StyledHoje121501span = styled.span`
+  color: #A0A5BA;
+  font-size: 10px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledAprovado02span = styled.span`
+  color: #00BF63;
+  font-size: 10px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledVector45 = styled.div`
+  width: 14.99px;
+  height: 15.83px;
+  left: 2.50px;
+  top: 2.50px;
+  position: absolute;
+  outline: 2px #0097B2 solid;
+  outline-offset: -1px;
+`;
+
+const StyledAnasilva01span = styled.span`
+  color: #1E1D1D;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledANASILVA01 = styled.p`
+  align-self: stretch;
+`;
+
+const StyledVidrogarrafasepotes12400g01span = styled.span`
+  color: #676767;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledVidroGarrafasePotes12400g01 = styled.p`
+  align-self: stretch;
+`;
+
+const StyledHoje103001span = styled.span`
+  color: #A0A5BA;
+  font-size: 10px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledAprovado03span = styled.span`
+  color: #00BF63;
+  font-size: 10px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledVector46 = styled.div`
+  width: 14.99px;
+  height: 15.83px;
+  left: 2.50px;
+  top: 2.50px;
+  position: absolute;
+  outline: 2px #0097B2 solid;
+  outline-offset: -1px;
+`;
+
+const StyledMarcoscosta01span = styled.span`
+  color: #1E1D1D;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledMARCOSCOSTA01 = styled.p`
+  align-self: stretch;
+`;
+
+const StyledPapelocarto8500g01span = styled.span`
+  color: #676767;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledPapeloCarto8500g01 = styled.p`
+  align-self: stretch;
+`;
+
+const StyledOntem164501span = styled.span`
+  color: #A0A5BA;
+  font-size: 10px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledAprovado04span = styled.span`
+  color: #00BF63;
+  font-size: 10px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledVector47 = styled.div`
+  width: 14.99px;
+  height: 15.83px;
+  left: 2.50px;
+  top: 2.50px;
+  position: absolute;
+  outline: 2px #0097B2 solid;
+  outline-offset: -1px;
+`;
+
+const StyledAlbertomateus01span = styled.span`
+  color: #1E1D1D;
+  font-size: 14px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledALBERTOMATEUS01 = styled.p`
+  align-self: stretch;
+`;
+
+const StyledMetaislatas4200g01span = styled.span`
+  color: #676767;
+  font-size: 12px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledMetaisLatas4200g01 = styled.p`
+  align-self: stretch;
+`;
+
+const StyledOntem112001span = styled.span`
+  color: #A0A5BA;
+  font-size: 10px;
+  font-family: Sen;
+  font-weight: 400;
+  word-wrap: break-word;
+`;
+
+const StyledRejeitado01span = styled.span`
+  color: #FF3326;
+  font-size: 10px;
+  font-family: Sen;
+  font-weight: 700;
+  word-wrap: break-word;
+`;
+
+const StyledTextWrapper = styled.div`
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 2px;
+  display: inline-flex;
+`;
+
+const StyledMetricItem = styled.div`
+  flex: 1 1 0;
+  padding: 12px;
+  background: #F6F8FB;
+  border-radius: 12px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 4px;
+  display: inline-flex;
+`;
+
+const StyledMetricItem01 = styled.div`
+  flex: 1 1 0;
+  padding: 12px;
+  background: #F6F8FB;
+  border-radius: 12px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 4px;
+  display: inline-flex;
+`;
+
+const StyledMetricItem02 = styled.div`
+  flex: 1 1 0;
+  padding: 12px;
+  background: #F6F8FB;
+  border-radius: 12px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 4px;
+  display: inline-flex;
+`;
+
+const StyledSectionTitleRow = styled.div`
+  align-self: stretch;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledTextColumn = styled.div`
+  flex: 1 1 0;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 2px;
+  display: inline-flex;
+`;
+
+const StyledStatusBadge = styled.div`
+  padding-left: 8px;
+  padding-right: 8px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  background: rgba(255, 194, 44, 0.08);
+  border-radius: 6px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledTextColumn01 = styled.div`
+  flex: 1 1 0;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 2px;
+  display: inline-flex;
+`;
+
+const StyledStatusBadge01 = styled.div`
+  padding-left: 8px;
+  padding-right: 8px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  background: rgba(0, 191, 99, 0.08);
+  border-radius: 6px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledTextColumn02 = styled.div`
+  flex: 1 1 0;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 2px;
+  display: inline-flex;
+`;
+
+const StyledStatusBadge02 = styled.div`
+  padding-left: 8px;
+  padding-right: 8px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  background: rgba(0, 191, 99, 0.08);
+  border-radius: 6px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledTextColumn03 = styled.div`
+  flex: 1 1 0;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 2px;
+  display: inline-flex;
+`;
+
+const StyledStatusBadge03 = styled.div`
+  padding-left: 8px;
+  padding-right: 8px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  background: rgba(255, 51, 38, 0.08);
+  border-radius: 6px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledTextWrapper01 = styled.div`
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 2px;
+  display: inline-flex;
+`;
+
+const StyledUserInfo = styled.div`
+  flex: 1 1 0;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 2px;
+  display: inline-flex;
+`;
+
+const StyledDetailRow = styled.div`
+  align-self: stretch;
+  justify-content: space-between;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledDetailRow01 = styled.div`
+  align-self: stretch;
+  justify-content: space-between;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledDetailRow02 = styled.div`
+  align-self: stretch;
+  justify-content: space-between;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledDetailRow03 = styled.div`
+  align-self: stretch;
+  justify-content: space-between;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledButton = styled.button`
+  flex: 1 1 0;
+  padding-top: 18px;
+  padding-bottom: 18px;
+  background: white;
+  border-radius: 12px;
+  outline: 1px #FF3326 solid;
+  outline-offset: -1px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledButton01 = styled.button`
+  flex: 1 1 0;
+  padding-top: 18px;
+  padding-bottom: 18px;
+  background: #00BF63;
+  border-radius: 12px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledTextWrapper02 = styled.div`
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 2px;
+  display: inline-flex;
+`;
+
+const StyledButton02 = styled.button`
+  align-self: stretch;
+  padding-top: 18px;
+  padding-bottom: 18px;
+  background: #00BF63;
+  border-radius: 12px;
+  justify-content: center;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledTextWrapper03 = styled.div`
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 2px;
+  display: inline-flex;
+`;
+
+const StyledRow = styled.div`
+  align-self: stretch;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 4px;
+  display: flex;
+`;
+
+const StyledRow01 = styled.div`
+  align-self: stretch;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 4px;
+  display: flex;
+`;
+
+const StyledRow02 = styled.div`
+  align-self: stretch;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 4px;
+  display: flex;
+`;
+
+const StyledBadge = styled.div`
+  padding-left: 12px;
+  padding-right: 12px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  background: rgba(0, 191, 99, 0.08);
+  border-radius: 8px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledButton03 = styled.button`
+  align-self: stretch;
+  padding-top: 18px;
+  padding-bottom: 18px;
+  background: #00BF63;
+  border-radius: 12px;
+  justify-content: center;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledTextWrapper04 = styled.div`
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 2px;
+  display: inline-flex;
+`;
+
+const StyledReceiverDetails = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: white;
+  border-radius: 12px;
+  outline: 1px #ECF0F4 solid;
+  outline-offset: -1px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 12px;
+  display: flex;
+`;
+
+const StyledButton04 = styled.button`
+  align-self: stretch;
+  padding-top: 18px;
+  padding-bottom: 18px;
+  background: #00BF63;
+  border-radius: 12px;
+  justify-content: center;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledTextWrapper05 = styled.div`
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 2px;
+  display: inline-flex;
+`;
+
+const StyledPointsSuccess = styled.div`
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  background: rgba(0, 191, 99, 0.08);
+  border-radius: 8px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledUserInfoGroup = styled.div`
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 4px;
+  display: flex;
+`;
+
+const StyledButton05 = styled.button`
+  align-self: stretch;
+  padding-top: 18px;
+  padding-bottom: 18px;
+  background: #0097B2;
+  border-radius: 12px;
+  justify-content: center;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledTextWrapper06 = styled.div`
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 2px;
+  display: inline-flex;
+`;
+
+const StyledMetricItem03 = styled.div`
+  flex: 1 1 0;
+  padding: 12px;
+  background: #F6F8FB;
+  border-radius: 12px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 4px;
+  display: inline-flex;
+`;
+
+const StyledMetricItem04 = styled.div`
+  flex: 1 1 0;
+  padding: 12px;
+  background: #F6F8FB;
+  border-radius: 12px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 4px;
+  display: inline-flex;
+`;
+
+const StyledMetricItem05 = styled.div`
+  flex: 1 1 0;
+  padding: 12px;
+  background: #F6F8FB;
+  border-radius: 12px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 4px;
+  display: inline-flex;
+`;
+
+const StyledSectionTitleRow01 = styled.div`
+  align-self: stretch;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledTextColumn04 = styled.div`
+  flex: 1 1 0;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 2px;
+  display: inline-flex;
+`;
+
+const StyledStatusBadge04 = styled.div`
+  padding-left: 8px;
+  padding-right: 8px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  background: rgba(0, 191, 99, 0.08);
+  border-radius: 6px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledTextColumn05 = styled.div`
+  flex: 1 1 0;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 2px;
+  display: inline-flex;
+`;
+
+const StyledStatusBadge05 = styled.div`
+  padding-left: 8px;
+  padding-right: 8px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  background: rgba(0, 191, 99, 0.08);
+  border-radius: 6px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledTextColumn06 = styled.div`
+  flex: 1 1 0;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 2px;
+  display: inline-flex;
+`;
+
+const StyledStatusBadge06 = styled.div`
+  padding-left: 8px;
+  padding-right: 8px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  background: rgba(0, 191, 99, 0.08);
+  border-radius: 6px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledTextColumn07 = styled.div`
+  flex: 1 1 0;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 2px;
+  display: inline-flex;
+`;
+
+const StyledStatusBadge07 = styled.div`
+  padding-left: 8px;
+  padding-right: 8px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  background: rgba(255, 51, 38, 0.08);
+  border-radius: 6px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledIossignal = styled.div`
+  width: 17px;
+  height: 11px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledIoswifisignal = styled.div`
+  width: 15px;
+  height: 11px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledIosbatteryfull = styled.div`
+  width: 25px;
+  height: 11px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledMenu = styled.div`
+  width: 18px;
+  height: 12px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledBell = styled.div`
+  width: 18px;
+  height: 18px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledRecycle = styled.div`
+  width: 20px;
+  height: 20px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledRecycle01 = styled.div`
+  width: 20px;
+  height: 20px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledRecycle02 = styled.div`
+  width: 20px;
+  height: 20px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledRecycle03 = styled.div`
+  width: 20px;
+  height: 20px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledIossignal01 = styled.div`
+  width: 17px;
+  height: 11px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledIoswifisignal01 = styled.div`
+  width: 15px;
+  height: 11px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledIosbatteryfull01 = styled.div`
+  width: 25px;
+  height: 11px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledMenu01 = styled.div`
+  width: 18px;
+  height: 12px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledBell01 = styled.div`
+  width: 18px;
+  height: 18px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledImage = styled.img`
+  width: 32px;
+  height: 32px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledIossignal02 = styled.div`
+  width: 17px;
+  height: 11px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledIoswifisignal02 = styled.div`
+  width: 15px;
+  height: 11px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledIosbatteryfull02 = styled.div`
+  width: 25px;
+  height: 11px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledMenu02 = styled.div`
+  width: 18px;
+  height: 12px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledBell02 = styled.div`
+  width: 18px;
+  height: 18px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledQrcode = styled.div`
+  width: 80px;
+  height: 80px;
+  position: relative;
+  opacity: 0.30;
+  overflow: hidden;
+`;
+
+const StyledCheck = styled.div`
+  width: 20px;
+  height: 20px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledIossignal03 = styled.div`
+  width: 17px;
+  height: 11px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledIoswifisignal03 = styled.div`
+  width: 15px;
+  height: 11px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledIosbatteryfull03 = styled.div`
+  width: 25px;
+  height: 11px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledMenu03 = styled.div`
+  width: 18px;
+  height: 12px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledBell03 = styled.div`
+  width: 18px;
+  height: 18px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledIossignal04 = styled.div`
+  width: 17px;
+  height: 11px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledIoswifisignal04 = styled.div`
+  width: 15px;
+  height: 11px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledIosbatteryfull04 = styled.div`
+  width: 25px;
+  height: 11px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledMenu04 = styled.div`
+  width: 18px;
+  height: 12px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledBell04 = styled.div`
+  width: 18px;
+  height: 18px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledAward = styled.div`
+  width: 32px;
+  height: 32px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledIossignal05 = styled.div`
+  width: 17px;
+  height: 11px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledIoswifisignal05 = styled.div`
+  width: 15px;
+  height: 11px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledIosbatteryfull05 = styled.div`
+  width: 25px;
+  height: 11px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledMenu05 = styled.div`
+  width: 18px;
+  height: 12px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledBell05 = styled.div`
+  width: 18px;
+  height: 18px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledCheck01 = styled.div`
+  width: 44px;
+  height: 44px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledIossignal06 = styled.div`
+  width: 17px;
+  height: 11px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledIoswifisignal06 = styled.div`
+  width: 15px;
+  height: 11px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledIosbatteryfull06 = styled.div`
+  width: 25px;
+  height: 11px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledMenu06 = styled.div`
+  width: 18px;
+  height: 12px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledBell06 = styled.div`
+  width: 18px;
+  height: 18px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledRecycle04 = styled.div`
+  width: 20px;
+  height: 20px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledRecycle05 = styled.div`
+  width: 20px;
+  height: 20px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledRecycle06 = styled.div`
+  width: 20px;
+  height: 20px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledRecycle07 = styled.div`
+  width: 20px;
+  height: 20px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledMetricsRow = styled.div`
+  align-self: stretch;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  display: inline-flex;
+`;
+
+const StyledUserCard = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: white;
+  border-radius: 12px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  display: inline-flex;
+`;
+
+const StyledDetailsBox = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: white;
+  border-radius: 12px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 12px;
+  display: flex;
+`;
+
+const StyledActionButtons = styled.div`
+  align-self: stretch;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 12px;
+  display: inline-flex;
+`;
+
+const StyledPointsRow = styled.div`
+  align-self: stretch;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 6px;
+  display: flex;
+`;
+
+const StyledSpacer = styled.div`
+  align-self: stretch;
+  padding-top: 20px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 12px;
+  display: flex;
+`;
+
+const StyledBottomArea = styled.div`
+  align-self: stretch;
+  padding-top: 40px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 12px;
+  display: flex;
+`;
+
+const StyledModalContent = styled.div`
+  align-self: stretch;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  display: flex;
+`;
+
+const StyledMetricsRow01 = styled.div`
+  align-self: stretch;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  display: inline-flex;
+`;
+
+const StyledIcons = styled.div`
+  justify-content: flex-start;
+  align-items: center;
+  gap: 6px;
+  display: flex;
+`;
+
+const StyledMenuCircle = styled.div`
+  width: 40px;
+  height: 40px;
+  background: #ECF0F4;
+  border-radius: 20px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledNotificationBell = styled.div`
+  width: 40px;
+  height: 40px;
+  background: #181C2E;
+  border-radius: 20px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledIconCircle = styled.div`
+  width: 40px;
+  height: 40px;
+  background: rgba(0, 151, 178, 0.08);
+  border-radius: 20px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledIconCircle01 = styled.div`
+  width: 40px;
+  height: 40px;
+  background: rgba(0, 151, 178, 0.08);
+  border-radius: 20px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledIconCircle02 = styled.div`
+  width: 40px;
+  height: 40px;
+  background: rgba(0, 151, 178, 0.08);
+  border-radius: 20px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledIconCircle03 = styled.div`
+  width: 40px;
+  height: 40px;
+  background: rgba(0, 151, 178, 0.08);
+  border-radius: 20px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledIcons01 = styled.div`
+  justify-content: flex-start;
+  align-items: center;
+  gap: 6px;
+  display: flex;
+`;
+
+const StyledMenuCircle01 = styled.div`
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  background: #ECF0F4;
+  border-radius: 20px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledNotificationBell01 = styled.div`
+  width: 40px;
+  height: 40px;
+  background: #181C2E;
+  border-radius: 20px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledPhotoProof = styled.div`
+  align-self: stretch;
+  height: 160px;
+  padding: 12px;
+  background: white;
+  border-radius: 12px;
+  outline: 1px #ECF0F4 solid;
+  outline-offset: -1px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  display: flex;
+`;
+
+const StyledIcons02 = styled.div`
+  justify-content: flex-start;
+  align-items: center;
+  gap: 6px;
+  display: flex;
+`;
+
+const StyledMenuCircle02 = styled.div`
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  background: #ECF0F4;
+  border-radius: 20px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledNotificationBell02 = styled.div`
+  width: 40px;
+  height: 40px;
+  background: #181C2E;
+  border-radius: 20px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledScannerView = styled.div`
+  width: 240px;
+  height: 240px;
+  position: relative;
+  background: #181C2E;
+  overflow: hidden;
+  border-radius: 24px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledInputField = styled.div`
+  align-self: stretch;
+  padding: 18px;
+  background: white;
+  border-radius: 12px;
+  outline: 1px #ECF0F4 solid;
+  outline-offset: -1px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledIcons03 = styled.div`
+  justify-content: flex-start;
+  align-items: center;
+  gap: 6px;
+  display: flex;
+`;
+
+const StyledMenuCircle03 = styled.div`
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  background: #ECF0F4;
+  border-radius: 20px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledNotificationBell03 = styled.div`
+  width: 40px;
+  height: 40px;
+  background: #181C2E;
+  border-radius: 20px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledIcons04 = styled.div`
+  justify-content: flex-start;
+  align-items: center;
+  gap: 6px;
+  display: flex;
+`;
+
+const StyledMenuCircle04 = styled.div`
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  background: #ECF0F4;
+  border-radius: 20px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledNotificationBell04 = styled.div`
+  width: 40px;
+  height: 40px;
+  background: #181C2E;
+  border-radius: 20px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledAwardCircle = styled.div`
+  width: 64px;
+  height: 64px;
+  background: rgba(0, 151, 178, 0.13);
+  border-radius: 32px;
+  justify-content: center;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledIcons05 = styled.div`
+  justify-content: flex-start;
+  align-items: center;
+  gap: 6px;
+  display: flex;
+`;
+
+const StyledMenuCircle05 = styled.div`
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  background: #ECF0F4;
+  border-radius: 20px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledNotificationBell05 = styled.div`
+  width: 40px;
+  height: 40px;
+  background: #181C2E;
+  border-radius: 20px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledCelebrationCoins = styled.div`
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledIcons06 = styled.div`
+  justify-content: flex-start;
+  align-items: center;
+  gap: 6px;
+  display: flex;
+`;
+
+const StyledMenuCircle06 = styled.div`
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  background: #ECF0F4;
+  border-radius: 20px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledNotificationBell06 = styled.div`
+  width: 40px;
+  height: 40px;
+  background: #181C2E;
+  border-radius: 20px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledIconCircle04 = styled.div`
+  width: 40px;
+  height: 40px;
+  background: rgba(0, 151, 178, 0.08);
+  border-radius: 20px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledIconCircle05 = styled.div`
+  width: 40px;
+  height: 40px;
+  background: rgba(0, 151, 178, 0.08);
+  border-radius: 20px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledIconCircle06 = styled.div`
+  width: 40px;
+  height: 40px;
+  background: rgba(0, 151, 178, 0.08);
+  border-radius: 20px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledIconCircle07 = styled.div`
+  width: 40px;
+  height: 40px;
+  background: rgba(0, 151, 178, 0.08);
+  border-radius: 20px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledStatsCard = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: white;
+  box-shadow: 0px 8px 24px rgba(150, 150, 154, 0.08);
+  border-radius: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 16px;
+  display: flex;
+`;
+
+const StyledSummaryCard = styled.div`
+  align-self: stretch;
+  padding: 20px;
+  background: white;
+  border-radius: 16px;
+  outline: 1px #ECF0F4 solid;
+  outline-offset: -1px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 16px;
+  display: flex;
+`;
+
+const StyledStatsCard01 = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: white;
+  box-shadow: 0px 8px 24px rgba(150, 150, 154, 0.08);
+  border-radius: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 16px;
+  display: flex;
+`;
+
+const StyledStatusbar = styled.div`
+  align-self: stretch;
+  height: 44px;
+  padding-left: 20px;
+  padding-right: 20px;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledLeftInfo = styled.div`
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  display: flex;
+`;
+
+const StyledRequestListItem = styled.div`
+  align-self: stretch;
+  cursor: pointer;
+  padding: 16px;
+  background: white;
+  border-radius: 12px;
+  outline: 1px #ECF0F4 solid;
+  outline-offset: -1px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  display: inline-flex;
+`;
+
+const StyledRequestListItem01 = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: white;
+  border-radius: 12px;
+  outline: 1px #ECF0F4 solid;
+  outline-offset: -1px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  display: inline-flex;
+`;
+
+const StyledRequestListItem02 = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: white;
+  border-radius: 12px;
+  outline: 1px #ECF0F4 solid;
+  outline-offset: -1px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  display: inline-flex;
+`;
+
+const StyledRequestListItem03 = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: white;
+  border-radius: 12px;
+  outline: 1px #ECF0F4 solid;
+  outline-offset: -1px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  display: inline-flex;
+`;
+
+const StyledStatusbar01 = styled.div`
+  align-self: stretch;
+  height: 44px;
+  padding-left: 20px;
+  padding-right: 20px;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledLeftInfo01 = styled.div`
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  display: flex;
+`;
+
+const StyledScreenBody01 = styled.div`
+  align-self: stretch;
+  padding: 20px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 16px;
+  display: flex;
+`;
+
+const StyledStatusbar02 = styled.div`
+  align-self: stretch;
+  height: 44px;
+  padding-left: 20px;
+  padding-right: 20px;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledLeftInfo02 = styled.div`
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  display: flex;
+`;
+
+const StyledInputSection = styled.div`
+  align-self: stretch;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px;
+  display: flex;
+`;
+
+const StyledStatusbar03 = styled.div`
+  align-self: stretch;
+  height: 44px;
+  padding-left: 20px;
+  padding-right: 20px;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledLeftInfo03 = styled.div`
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  display: flex;
+`;
+
+const StyledStatusbar04 = styled.div`
+  align-self: stretch;
+  height: 44px;
+  padding-left: 20px;
+  padding-right: 20px;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledLeftInfo04 = styled.div`
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  display: flex;
+`;
+
+const StyledAwardBox = styled.div`
+  align-self: stretch;
+  padding: 24px;
+  background: #181C2E;
+  border-radius: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 16px;
+  display: flex;
+`;
+
+const StyledStatusbar05 = styled.div`
+  align-self: stretch;
+  height: 44px;
+  padding-left: 20px;
+  padding-right: 20px;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledLeftInfo05 = styled.div`
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  display: flex;
+`;
+
+const StyledTealToGreenGlow = styled.div`
+  align-self: stretch;
+  height: 160px;
+  background: linear-gradient(135deg, #0097B2 0%, #FFEB34 100%);
+  border-radius: 16px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledStatusbar06 = styled.div`
+  align-self: stretch;
+  height: 44px;
+  padding-left: 20px;
+  padding-right: 20px;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledLeftInfo06 = styled.div`
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  display: flex;
+`;
+
+const StyledRequestListItem04 = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: white;
+  border-radius: 12px;
+  outline: 1px #ECF0F4 solid;
+  outline-offset: -1px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  display: inline-flex;
+`;
+
+const StyledRequestListItem05 = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: white;
+  border-radius: 12px;
+  outline: 1px #ECF0F4 solid;
+  outline-offset: -1px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  display: inline-flex;
+`;
+
+const StyledRequestListItem06 = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: white;
+  border-radius: 12px;
+  outline: 1px #ECF0F4 solid;
+  outline-offset: -1px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  display: inline-flex;
+`;
+
+const StyledRequestListItem07 = styled.div`
+  align-self: stretch;
+  padding: 16px;
+  background: white;
+  border-radius: 12px;
+  outline: 1px #ECF0F4 solid;
+  outline-offset: -1px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  display: inline-flex;
+`;
+
+const StyledScreenBody03 = styled.div`
+  align-self: stretch;
+  padding: 20px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 20px;
+  display: flex;
+`;
+
+const StyledAgentHeader = styled.div`
+  align-self: stretch;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  background: white;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledRequestList = styled.div`
+  align-self: stretch;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: flex;
+`;
+
+const StyledAgentHeader01 = styled.div`
+  align-self: stretch;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  background: white;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledAgentHeader02 = styled.div`
+  align-self: stretch;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  background: white;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledScreenBody02 = styled.div`
+  align-self: stretch;
+  padding: 20px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 24px;
+  display: flex;
+`;
+
+const StyledAgentHeader03 = styled.div`
+  align-self: stretch;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  background: white;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledAgentHeader04 = styled.div`
+  align-self: stretch;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  background: white;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledScreenBody04 = styled.div`
+  align-self: stretch;
+  padding: 20px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 24px;
+  display: flex;
+`;
+
+const StyledAgentHeader05 = styled.div`
+  align-self: stretch;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  background: white;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledSuccessModal = styled.div`
+  width: 335px;
+  padding: 24px;
+  left: 20px;
+  top: 150px;
+  position: absolute;
+  background: white;
+  box-shadow: 0px 12px 32px rgba(0, 0, 0, 0.13);
+  border-radius: 24px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 20px;
+  display: flex;
+`;
+
+const StyledAgentHeader06 = styled.div`
+  align-self: stretch;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  background: white;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledRequestList01 = styled.div`
+  align-self: stretch;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  display: flex;
+`;
+
+const StyledScreenBody = styled.div`
+  align-self: stretch;
+  padding: 20px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 20px;
+  display: flex;
+`;
+
+const StyledScreen2DetalhesReciclagem = styled.div`
+  width: min(375px, 100vw);
+  min-height: 812px;
+  background: #F6F8FB;
+  overflow: hidden;
+  border-radius: 24px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledScreen3ValidacaoQRCode = styled.div`
+  width: min(375px, 100vw);
+  min-height: 812px;
+  background: #F6F8FB;
+  overflow: hidden;
+  border-radius: 24px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledScreen4ConfirmarValidacao = styled.div`
+  width: min(375px, 100vw);
+  min-height: 812px;
+  background: #F6F8FB;
+  overflow: hidden;
+  border-radius: 24px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledScreen5AtribuirPontos = styled.div`
+  width: min(375px, 100vw);
+  min-height: 812px;
+  background: #F6F8FB;
+  overflow: hidden;
+  border-radius: 24px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledScreen6NotificacaoSucesso = styled.div`
+  width: min(375px, 100vw);
+  min-height: 812px;
+  position: relative;
+  background: #F6F8FB;
+  overflow: hidden;
+  border-radius: 24px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledScreenBody05 = styled.div`
+  align-self: stretch;
+  padding: 20px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 20px;
+  display: flex;
+`;
+
+const StyledScreen1PainelAgent = styled.div`
+  width: min(375px, 100vw);
+  min-height: 812px;
+  background: #F6F8FB;
+  overflow: hidden;
+  border-radius: 24px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledScreen7PainelAtualizado = styled.div`
+  width: min(375px, 100vw);
+  min-height: 812px;
+  background: #F6F8FB;
+  overflow: hidden;
+  border-radius: 24px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledFigmaCanvas = styled.div`
+  width: 100%;
+  min-height: 100vh;
+  box-sizing: border-box;
+  background: white;
+  justify-content: center;
+  align-items: flex-start;
+  display: flex;
+`;
+
+export const Figmacanvas = () => {
+  const [activeScreen, setActiveScreen] = useState("dashboard");
+  const openRequest = () => setActiveScreen("details");
+  const handleRequestKeyDown = (event) => {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      openRequest();
+    }
+  };
+  const handleNavigationKeyDown = (screen) => (event) => {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      setActiveScreen(screen);
+    }
+  };
+
+  return (
+    <StyledFigmaCanvas>
+      {activeScreen === "dashboard" && (
+      <StyledScreen1PainelAgent>
+        <StyledStatusbar>
+          <div><StyledTimespan>12:30</StyledTimespan></div>
+          <StyledIcons>
+            <StyledIossignal>
+              <StyledVector />
+            </StyledIossignal>
+            <StyledIoswifisignal>
+              <StyledVector01 />
+            </StyledIoswifisignal>
+            <StyledIosbatteryfull>
+              <StyledVector02 />
+            </StyledIosbatteryfull>
+          </StyledIcons>
+        </StyledStatusbar>
+        <StyledAgentHeader>
+          <StyledLeftInfo>
+            <StyledMenuCircle>
+              <StyledMenu>
+                <StyledVector03 />
+              </StyledMenu>
+            </StyledMenuCircle>
+            <StyledTextWrapper>
+              <div><StyledAgentecarlosspan>Agente Carlos</StyledAgentecarlosspan></div>
+              <div><StyledPaineldecontrolespan>Painel de Controle</StyledPaineldecontrolespan></div>
+            </StyledTextWrapper>
+          </StyledLeftInfo>
+          <StyledNotificationBell>
+            <StyledBell>
+              <StyledVector04 />
+            </StyledBell>
+          </StyledNotificationBell>
+        </StyledAgentHeader>
+        <StyledScreenBody>
+          <StyledStatsCard>
+            <StyledResumodeAtividades><StyledResumodeatividadesspan>Resumo de Atividades</StyledResumodeatividadesspan></StyledResumodeAtividades>
+            <StyledMetricsRow>
+              <StyledMetricItem>
+                <div><Styled145span>145</Styled145span></div>
+                <div><StyledValidaesspan>Validações</StyledValidaesspan></div>
+              </StyledMetricItem>
+              <StyledMetricItem01>
+                <div><Styled3span>3</Styled3span></div>
+                <div><StyledPendentesspan>Pendentes</StyledPendentesspan></div>
+              </StyledMetricItem01>
+              <StyledMetricItem02>
+                <div><Styled142span>142</Styled142span></div>
+                <div><StyledAprovadasspan>Aprovadas</StyledAprovadasspan></div>
+              </StyledMetricItem02>
+            </StyledMetricsRow>
+          </StyledStatsCard>
+          <StyledSectionTitleRow>
+            <div><StyledSolicitaesrecentesspan>Solicitações Recentes</StyledSolicitaesrecentesspan></div>
+            <div><StyledVertodasspan>Ver todas</StyledVertodasspan></div>
+          </StyledSectionTitleRow>
+          <StyledRequestList>
+            <StyledRequestListItem role="button" tabIndex={0} onClick={openRequest} onKeyDown={handleRequestKeyDown}>
+              <StyledIconCircle>
+                <StyledRecycle>
+                  <StyledVector05 />
+                </StyledRecycle>
+              </StyledIconCircle>
+              <StyledTextColumn>
+                <StyledNGUIZECHIWOLOLO><StyledNguizechiwololospan>NGUIZE CHIWOLOLO</StyledNguizechiwololospan></StyledNGUIZECHIWOLOLO>
+                <StyledPlsticoGarrafas15L28600g><StyledPlsticogarrafas15l28600gspan>Plástico - Garrafas 1,5L • 28600g</StyledPlsticogarrafas15l28600gspan></StyledPlsticoGarrafas15L28600g>
+                <div><StyledHoje1215span>Hoje, 12:15</StyledHoje1215span></div>
+              </StyledTextColumn>
+              <StyledStatusBadge>
+                <div><StyledPendentespan>Pendente</StyledPendentespan></div>
+              </StyledStatusBadge>
+            </StyledRequestListItem>
+            <StyledRequestListItem01>
+              <StyledIconCircle01>
+                <StyledRecycle01>
+                  <StyledVector06 />
+                </StyledRecycle01>
+              </StyledIconCircle01>
+              <StyledTextColumn01>
+                <StyledANASILVA><StyledAnasilvaspan>ANA SILVA</StyledAnasilvaspan></StyledANASILVA>
+                <StyledVidroGarrafasePotes12400g><StyledVidrogarrafasepotes12400gspan>Vidro - Garrafas e Potes • 12400g</StyledVidrogarrafasepotes12400gspan></StyledVidroGarrafasePotes12400g>
+                <div><StyledHoje1030span>Hoje, 10:30</StyledHoje1030span></div>
+              </StyledTextColumn01>
+              <StyledStatusBadge01>
+                <div><StyledAprovadospan>Aprovado</StyledAprovadospan></div>
+              </StyledStatusBadge01>
+            </StyledRequestListItem01>
+            <StyledRequestListItem02>
+              <StyledIconCircle02>
+                <StyledRecycle02>
+                  <StyledVector07 />
+                </StyledRecycle02>
+              </StyledIconCircle02>
+              <StyledTextColumn02>
+                <StyledMARCOSCOSTA><StyledMarcoscostaspan>MARCOS COSTA</StyledMarcoscostaspan></StyledMARCOSCOSTA>
+                <StyledPapeloCarto8500g><StyledPapelocarto8500gspan>Papelão / Cartão • 8500g</StyledPapelocarto8500gspan></StyledPapeloCarto8500g>
+                <div><StyledOntem1645span>Ontem, 16:45</StyledOntem1645span></div>
+              </StyledTextColumn02>
+              <StyledStatusBadge02>
+                <div><StyledAprovado01span>Aprovado</StyledAprovado01span></div>
+              </StyledStatusBadge02>
+            </StyledRequestListItem02>
+            <StyledRequestListItem03>
+              <StyledIconCircle03>
+                <StyledRecycle03>
+                  <StyledVector08 />
+                </StyledRecycle03>
+              </StyledIconCircle03>
+              <StyledTextColumn03>
+                <StyledALBERTOMATEUS><StyledAlbertomateusspan>ALBERTO MATEUS</StyledAlbertomateusspan></StyledALBERTOMATEUS>
+                <StyledMetaisLatas4200g><StyledMetaislatas4200gspan>Metais - Latas • 4200g</StyledMetaislatas4200gspan></StyledMetaisLatas4200g>
+                <div><StyledOntem1120span>Ontem, 11:20</StyledOntem1120span></div>
+              </StyledTextColumn03>
+              <StyledStatusBadge03>
+                <div><StyledRejeitadospan>Rejeitado</StyledRejeitadospan></div>
+              </StyledStatusBadge03>
+            </StyledRequestListItem03>
+          </StyledRequestList>
+        </StyledScreenBody>
+      </StyledScreen1PainelAgent>
+      )}
+      {activeScreen === "details" && (
+      <StyledScreen2DetalhesReciclagem>
+        <StyledStatusbar01>
+          <div><StyledTime01span>12:30</StyledTime01span></div>
+          <StyledIcons01>
+            <StyledIossignal01>
+              <StyledVector09 />
+            </StyledIossignal01>
+            <StyledIoswifisignal01>
+              <StyledVector10 />
+            </StyledIoswifisignal01>
+            <StyledIosbatteryfull01>
+              <StyledVector11 />
+            </StyledIosbatteryfull01>
+          </StyledIcons01>
+        </StyledStatusbar01>
+        <StyledAgentHeader01>
+          <StyledLeftInfo01>
+            <StyledMenuCircle01 onClick={() => setActiveScreen("dashboard")} onKeyDown={handleNavigationKeyDown("dashboard")} role="button" tabIndex={0} aria-label="Voltar ao painel">
+              <StyledMenu01>
+                <StyledVector12 />
+              </StyledMenu01>
+            </StyledMenuCircle01>
+            <StyledTextWrapper01>
+              <div><StyledAgentecarlos01span>Agente Carlos</StyledAgentecarlos01span></div>
+              <div><StyledDetalhesdopedidospan>Detalhes do Pedido</StyledDetalhesdopedidospan></div>
+            </StyledTextWrapper01>
+          </StyledLeftInfo01>
+          <StyledNotificationBell01>
+            <StyledBell01>
+              <StyledVector13 />
+            </StyledBell01>
+          </StyledNotificationBell01>
+        </StyledAgentHeader01>
+        <StyledScreenBody01>
+          <StyledUserCard>
+            <StyledEllipse />
+            <StyledUserInfo>
+              <StyledNGUIZECHIWOLOLO01><StyledNguizechiwololo01span>NGUIZE CHIWOLOLO</StyledNguizechiwololo01span></StyledNGUIZECHIWOLOLO01>
+              <StyledUtilizadorComum><StyledUtilizadorcomumspan>Utilizador Comum</StyledUtilizadorcomumspan></StyledUtilizadorComum>
+            </StyledUserInfo>
+          </StyledUserCard>
+          <StyledDetailsBox>
+            <StyledEspecificaesdoResduo><StyledEspecificaesdoresduospan>Especificações do Resíduo</StyledEspecificaesdoresduospan></StyledEspecificaesdoResduo>
+            <div></div>
+            <StyledDetailRow>
+              <div><StyledMaterialspan>Material</StyledMaterialspan></div>
+              <div><StyledPlsticogarrafas15lspan>Plástico - Garrafas 1,5L</StyledPlsticogarrafas15lspan></div>
+            </StyledDetailRow>
+            <StyledDetailRow01>
+              <div><StyledPesoinformadospan>Peso Informado</StyledPesoinformadospan></div>
+              <div><Styled28600gspan>28.600g</Styled28600gspan></div>
+            </StyledDetailRow01>
+            <StyledDetailRow02>
+              <div><StyledDataenviospan>Data Envio</StyledDataenviospan></div>
+              <div><Styled130720261215span>13.07.2026 12:15</Styled130720261215span></div>
+            </StyledDetailRow02>
+            <StyledDetailRow03>
+              <div><StyledCdigoqrspan>Código QR</StyledCdigoqrspan></div>
+              <div><StyledEcobeta214523span>ECO-BETA-214523</StyledEcobeta214523span></div>
+            </StyledDetailRow03>
+          </StyledDetailsBox>
+          <StyledPhotoProof>
+            <StyledImage>
+              <StyledVector14 />
+            </StyledImage>
+            <div><StyledFotodecomprovaodoresduospan>Foto de comprovação do resíduo</StyledFotodecomprovaodoresduospan></div>
+          </StyledPhotoProof>
+          <StyledActionButtons>
+            <StyledButton onClick={() => setActiveScreen("dashboard")}>
+              <div><StyledRejeitarspan>Rejeitar</StyledRejeitarspan></div>
+            </StyledButton>
+            <StyledButton01 onClick={() => setActiveScreen("scan")}>
+              <div><StyledAprovarspan>Aprovar</StyledAprovarspan></div>
+            </StyledButton01>
+          </StyledActionButtons>
+        </StyledScreenBody01>
+      </StyledScreen2DetalhesReciclagem>
+      )}
+      {activeScreen === "scan" && (
+      <StyledScreen3ValidacaoQRCode>
+        <StyledStatusbar02>
+          <div><StyledTime02span>12:30</StyledTime02span></div>
+          <StyledIcons02>
+            <StyledIossignal02>
+              <StyledVector15 />
+            </StyledIossignal02>
+            <StyledIoswifisignal02>
+              <StyledVector16 />
+            </StyledIoswifisignal02>
+            <StyledIosbatteryfull02>
+              <StyledVector17 />
+            </StyledIosbatteryfull02>
+          </StyledIcons02>
+        </StyledStatusbar02>
+        <StyledAgentHeader02>
+          <StyledLeftInfo02>
+            <StyledMenuCircle02 onClick={() => setActiveScreen("details")} onKeyDown={handleNavigationKeyDown("details")} role="button" tabIndex={0} aria-label="Voltar aos detalhes">
+              <StyledMenu02>
+                <StyledVector18 />
+              </StyledMenu02>
+            </StyledMenuCircle02>
+            <StyledTextWrapper02>
+              <div><StyledAgentecarlos02span>Agente Carlos</StyledAgentecarlos02span></div>
+              <div><StyledScannerdeqrcodespan>Scanner de QR Code</StyledScannerdeqrcodespan></div>
+            </StyledTextWrapper02>
+          </StyledLeftInfo02>
+          <StyledNotificationBell02>
+            <StyledBell02>
+              <StyledVector19 />
+            </StyledBell02>
+          </StyledNotificationBell02>
+        </StyledAgentHeader02>
+        <StyledScreenBody02>
+          <StyledValidarCdigoQR><StyledValidarcdigoqrspan>Validar Código QR</StyledValidarcdigoqrspan></StyledValidarCdigoQR>
+          <StyledScannerView>
+            <StyledIndicator />
+            <StyledIndicator01 />
+            <StyledIndicator02 />
+            <StyledIndicator03 />
+            <StyledQrcode>
+              <StyledVector20 />
+            </StyledQrcode>
+            <div></div>
+          </StyledScannerView>
+          <StyledInputSection>
+            <StyledDigiteocdigorecebidosepreferir><StyledDigiteocdigorecebidosepreferirspan>Digite o código recebido se preferir:</StyledDigiteocdigorecebidosepreferirspan></StyledDigiteocdigorecebidosepreferir>
+            <StyledInputField>
+              <StyledECOBETA21452301><StyledEcobeta21452301span>ECO-BETA-214523</StyledEcobeta21452301span></StyledECOBETA21452301>
+              <StyledCheck>
+                <StyledVector21 />
+              </StyledCheck>
+            </StyledInputField>
+          </StyledInputSection>
+          <StyledInsiraouescaneieocdigoQRdoutilizadorparaautenticar><StyledInsiraouescaneieocdigoqrdoutilizadorparaautenticarspan>Insira ou escaneie o código QR do utilizador para autenticar.</StyledInsiraouescaneieocdigoqrdoutilizadorparaautenticarspan></StyledInsiraouescaneieocdigoQRdoutilizadorparaautenticar>
+          <StyledButton02 onClick={() => setActiveScreen("confirm")}>
+            <div><StyledValidarspan>Validar</StyledValidarspan></div>
+          </StyledButton02>
+        </StyledScreenBody02>
+      </StyledScreen3ValidacaoQRCode>
+      )}
+      {activeScreen === "confirm" && (
+      <StyledScreen4ConfirmarValidacao>
+        <StyledStatusbar03>
+          <div><StyledTime03span>12:30</StyledTime03span></div>
+          <StyledIcons03>
+            <StyledIossignal03>
+              <StyledVector22 />
+            </StyledIossignal03>
+            <StyledIoswifisignal03>
+              <StyledVector23 />
+            </StyledIoswifisignal03>
+            <StyledIosbatteryfull03>
+              <StyledVector24 />
+            </StyledIosbatteryfull03>
+          </StyledIcons03>
+        </StyledStatusbar03>
+        <StyledAgentHeader03>
+          <StyledLeftInfo03>
+            <StyledMenuCircle03 onClick={() => setActiveScreen("scan")} onKeyDown={handleNavigationKeyDown("scan")} role="button" tabIndex={0} aria-label="Voltar ao scanner">
+              <StyledMenu03>
+                <StyledVector25 />
+              </StyledMenu03>
+            </StyledMenuCircle03>
+            <StyledTextWrapper03>
+              <div><StyledAgentecarlos03span>Agente Carlos</StyledAgentecarlos03span></div>
+              <div><StyledConfirmaroperaospan>Confirmar Operação</StyledConfirmaroperaospan></div>
+            </StyledTextWrapper03>
+          </StyledLeftInfo03>
+          <StyledNotificationBell03>
+            <StyledBell03>
+              <StyledVector26 />
+            </StyledBell03>
+          </StyledNotificationBell03>
+        </StyledAgentHeader03>
+        <StyledScreenBody03>
+          <div><StyledResumodevalidaospan>Resumo de Validação</StyledResumodevalidaospan></div>
+          <StyledSummaryCard>
+            <StyledRow>
+              <div><StyledUtilizadorspan>Utilizador</StyledUtilizadorspan></div>
+              <div><StyledNguizechiwololo02span>NGUIZE CHIWOLOLO</StyledNguizechiwololo02span></div>
+            </StyledRow>
+            <div></div>
+            <StyledRow01>
+              <div><StyledMaterialrecicladospan>Material Reciclado</StyledMaterialrecicladospan></div>
+              <div><StyledPlsticogarrafas15l01span>Plástico - Garrafas 1,5L</StyledPlsticogarrafas15l01span></div>
+            </StyledRow01>
+            <div></div>
+            <StyledRow02>
+              <div><StyledPesototalspan>Peso Total</StyledPesototalspan></div>
+              <div><Styled28600g286kgspan>28.600g (28,6 Kg)</Styled28600g286kgspan></div>
+            </StyledRow02>
+            <div></div>
+            <StyledPointsRow>
+              <div><StyledPontosaatribuirspan>Pontos a Atribuir</StyledPontosaatribuirspan></div>
+              <StyledBadge>
+                <div><Styled1000000ptsspan>10.000,00 PTS</Styled1000000ptsspan></div>
+              </StyledBadge>
+            </StyledPointsRow>
+          </StyledSummaryCard>
+          <StyledSpacer>
+            <StyledButton03 onClick={() => setActiveScreen("credit")}>
+              <div><StyledConfirmarspan>Confirmar</StyledConfirmarspan></div>
+            </StyledButton03>
+            <StyledCANCELAR onClick={() => setActiveScreen("details")} onKeyDown={handleNavigationKeyDown("details")} role="button" tabIndex={0}><StyledCancelarspan>CANCELAR</StyledCancelarspan></StyledCANCELAR>
+          </StyledSpacer>
+        </StyledScreenBody03>
+      </StyledScreen4ConfirmarValidacao>
+      )}
+      {activeScreen === "credit" && (
+      <StyledScreen5AtribuirPontos>
+        <StyledStatusbar04>
+          <div><StyledTime04span>12:30</StyledTime04span></div>
+          <StyledIcons04>
+            <StyledIossignal04>
+              <StyledVector27 />
+            </StyledIossignal04>
+            <StyledIoswifisignal04>
+              <StyledVector28 />
+            </StyledIoswifisignal04>
+            <StyledIosbatteryfull04>
+              <StyledVector29 />
+            </StyledIosbatteryfull04>
+          </StyledIcons04>
+        </StyledStatusbar04>
+        <StyledAgentHeader04>
+          <StyledLeftInfo04>
+            <StyledMenuCircle04 onClick={() => setActiveScreen("confirm")} onKeyDown={handleNavigationKeyDown("confirm")} role="button" tabIndex={0} aria-label="Voltar à confirmação">
+              <StyledMenu04>
+                <StyledVector30 />
+              </StyledMenu04>
+            </StyledMenuCircle04>
+            <StyledTextWrapper04>
+              <div><StyledAgentecarlos04span>Agente Carlos</StyledAgentecarlos04span></div>
+              <div><StyledCrditodebenefciospan>Crédito de Benefício</StyledCrditodebenefciospan></div>
+            </StyledTextWrapper04>
+          </StyledLeftInfo04>
+          <StyledNotificationBell04>
+            <StyledBell04>
+              <StyledVector31 />
+            </StyledBell04>
+          </StyledNotificationBell04>
+        </StyledAgentHeader04>
+        <StyledScreenBody04>
+          <StyledAwardBox>
+            <StyledAwardCircle>
+              <StyledAward>
+                <StyledVector32 />
+              </StyledAward>
+            </StyledAwardCircle>
+            <StyledProntoparaatribuio><StyledProntoparaatribuiospan>Pronto para atribuição</StyledProntoparaatribuiospan></StyledProntoparaatribuio>
+            <div><Styled1000000pts01span>10.000,00 PTS</Styled1000000pts01span></div>
+          </StyledAwardBox>
+          <StyledReceiverDetails>
+            <StyledDestinatrio><StyledDestinatriospan>Destinatário</StyledDestinatriospan></StyledDestinatrio>
+            <div></div>
+            <StyledNGUIZECHIWOLOLO03><StyledNguizechiwololo03span>NGUIZE CHIWOLOLO</StyledNguizechiwololo03span></StyledNGUIZECHIWOLOLO03>
+            <StyledContadedestinovinculadaviaQRCodevalidadocomsucesso><StyledContadedestinovinculadaviaqrcodevalidadocomsucessospan>Conta de destino vinculada via QR Code validado com sucesso.</StyledContadedestinovinculadaviaqrcodevalidadocomsucessospan></StyledContadedestinovinculadaviaQRCodevalidadocomsucesso>
+          </StyledReceiverDetails>
+          <StyledBottomArea>
+            <StyledButton04 onClick={() => setActiveScreen("success")}>
+              <div><StyledFinalizarvalidaospan>Finalizar Validação</StyledFinalizarvalidaospan></div>
+            </StyledButton04>
+            <StyledEstaaocreditarinstantaneamenteospontosnacarteiradoutilizador><StyledEstaaocreditarinstantaneamenteospontosnacarteiradoutilizadorspan>Esta ação creditará instantaneamente os pontos na carteira do utilizador.</StyledEstaaocreditarinstantaneamenteospontosnacarteiradoutilizadorspan></StyledEstaaocreditarinstantaneamenteospontosnacarteiradoutilizador>
+          </StyledBottomArea>
+        </StyledScreenBody04>
+      </StyledScreen5AtribuirPontos>
+      )}
+      {activeScreen === "success" && (
+      <StyledScreen6NotificacaoSucesso>
+        <StyledStatusbar05>
+          <div><StyledTime05span>12:30</StyledTime05span></div>
+          <StyledIcons05>
+            <StyledIossignal05>
+              <StyledVector33 />
+            </StyledIossignal05>
+            <StyledIoswifisignal05>
+              <StyledVector34 />
+            </StyledIoswifisignal05>
+            <StyledIosbatteryfull05>
+              <StyledVector35 />
+            </StyledIosbatteryfull05>
+          </StyledIcons05>
+        </StyledStatusbar05>
+        <StyledAgentHeader05>
+          <StyledLeftInfo05>
+            <StyledMenuCircle05 onClick={() => setActiveScreen("credit")} onKeyDown={handleNavigationKeyDown("credit")} role="button" tabIndex={0} aria-label="Voltar ao crédito">
+              <StyledMenu05>
+                <StyledVector36 />
+              </StyledMenu05>
+            </StyledMenuCircle05>
+            <StyledTextWrapper05>
+              <div><StyledAgentecarlos05span>Agente Carlos</StyledAgentecarlos05span></div>
+              <div><StyledFinalizadospan>Finalizado</StyledFinalizadospan></div>
+            </StyledTextWrapper05>
+          </StyledLeftInfo05>
+          <StyledNotificationBell05>
+            <StyledBell05>
+              <StyledVector37 />
+            </StyledBell05>
+          </StyledNotificationBell05>
+        </StyledAgentHeader05>
+        <StyledRectangle />
+        <StyledSuccessModal>
+          <StyledTealToGreenGlow>
+            <StyledCelebrationCoins>
+              <StyledCheck01>
+                <StyledVector38 />
+              </StyledCheck01>
+            </StyledCelebrationCoins>
+          </StyledTealToGreenGlow>
+          <StyledModalContent>
+            <StyledValidaoConcluda><StyledValidaoconcludaspan>Validação Concluída!</StyledValidaoconcludaspan></StyledValidaoConcluda>
+            <StyledPointsSuccess>
+              <div><Styled1000000ptsspanSuccess>+ 10.000,00 PTS</Styled1000000ptsspanSuccess></div>
+            </StyledPointsSuccess>
+            <StyledUserInfoGroup>
+              <div><StyledUtilizadorbeneficiadospan>Utilizador beneficiado:</StyledUtilizadorbeneficiadospan></div>
+              <div><StyledNguizechiwololo04span>NGUIZE CHIWOLOLO</StyledNguizechiwololo04span></div>
+            </StyledUserInfoGroup>
+          </StyledModalContent>
+          <StyledButton05 onClick={() => setActiveScreen("updated")}>
+            <div><StyledFecharspan>Fechar</StyledFecharspan></div>
+          </StyledButton05>
+        </StyledSuccessModal>
+      </StyledScreen6NotificacaoSucesso>
+      )}
+      {activeScreen === "updated" && (
+      <StyledScreen7PainelAtualizado>
+        <StyledStatusbar06>
+          <div><StyledTime06span>12:30</StyledTime06span></div>
+          <StyledIcons06>
+            <StyledIossignal06>
+              <StyledVector39 />
+            </StyledIossignal06>
+            <StyledIoswifisignal06>
+              <StyledVector40 />
+            </StyledIoswifisignal06>
+            <StyledIosbatteryfull06>
+              <StyledVector41 />
+            </StyledIosbatteryfull06>
+          </StyledIcons06>
+        </StyledStatusbar06>
+        <StyledAgentHeader06>
+          <StyledLeftInfo06>
+            <StyledMenuCircle06 onClick={() => setActiveScreen("dashboard")} onKeyDown={handleNavigationKeyDown("dashboard")} role="button" tabIndex={0} aria-label="Voltar ao painel">
+              <StyledMenu06>
+                <StyledVector42 />
+              </StyledMenu06>
+            </StyledMenuCircle06>
+            <StyledTextWrapper06>
+              <div><StyledAgentecarlos06span>Agente Carlos</StyledAgentecarlos06span></div>
+              <div><StyledPaineldecontrole01span>Painel de Controle</StyledPaineldecontrole01span></div>
+            </StyledTextWrapper06>
+          </StyledLeftInfo06>
+          <StyledNotificationBell06>
+            <StyledBell06>
+              <StyledVector43 />
+            </StyledBell06>
+          </StyledNotificationBell06>
+        </StyledAgentHeader06>
+        <StyledScreenBody05>
+          <StyledStatsCard01>
+            <StyledResumodeAtividades01><StyledResumodeatividades01span>Resumo de Atividades</StyledResumodeatividades01span></StyledResumodeAtividades01>
+            <StyledMetricsRow01>
+              <StyledMetricItem03>
+                <div><Styled14501span>145</Styled14501span></div>
+                <div><StyledValidaes01span>Validações</StyledValidaes01span></div>
+              </StyledMetricItem03>
+              <StyledMetricItem04>
+                <div><Styled2span>2</Styled2span></div>
+                <div><StyledPendentes01span>Pendentes</StyledPendentes01span></div>
+              </StyledMetricItem04>
+              <StyledMetricItem05>
+                <div><Styled143span>143</Styled143span></div>
+                <div><StyledAprovadas01span>Aprovadas</StyledAprovadas01span></div>
+              </StyledMetricItem05>
+            </StyledMetricsRow01>
+          </StyledStatsCard01>
+          <StyledSectionTitleRow01>
+            <div><StyledSolicitaesrecentes01span>Solicitações Recentes</StyledSolicitaesrecentes01span></div>
+            <div><StyledVertodas01span>Ver todas</StyledVertodas01span></div>
+          </StyledSectionTitleRow01>
+          <StyledRequestList01>
+            <StyledRequestListItem04>
+              <StyledIconCircle04>
+                <StyledRecycle04>
+                  <StyledVector44 />
+                </StyledRecycle04>
+              </StyledIconCircle04>
+              <StyledTextColumn04>
+                <StyledNGUIZECHIWOLOLO05><StyledNguizechiwololo05span>NGUIZE CHIWOLOLO</StyledNguizechiwololo05span></StyledNGUIZECHIWOLOLO05>
+                <StyledPlsticoGarrafas15L28600g01><StyledPlsticogarrafas15l28600g01span>Plástico - Garrafas 1,5L • 28600g</StyledPlsticogarrafas15l28600g01span></StyledPlsticoGarrafas15L28600g01>
+                <div><StyledHoje121501span>Hoje, 12:15</StyledHoje121501span></div>
+              </StyledTextColumn04>
+              <StyledStatusBadge04>
+                <div><StyledAprovado02span>Aprovado</StyledAprovado02span></div>
+              </StyledStatusBadge04>
+            </StyledRequestListItem04>
+            <StyledRequestListItem05>
+              <StyledIconCircle05>
+                <StyledRecycle05>
+                  <StyledVector45 />
+                </StyledRecycle05>
+              </StyledIconCircle05>
+              <StyledTextColumn05>
+                <StyledANASILVA01><StyledAnasilva01span>ANA SILVA</StyledAnasilva01span></StyledANASILVA01>
+                <StyledVidroGarrafasePotes12400g01><StyledVidrogarrafasepotes12400g01span>Vidro - Garrafas e Potes • 12400g</StyledVidrogarrafasepotes12400g01span></StyledVidroGarrafasePotes12400g01>
+                <div><StyledHoje103001span>Hoje, 10:30</StyledHoje103001span></div>
+              </StyledTextColumn05>
+              <StyledStatusBadge05>
+                <div><StyledAprovado03span>Aprovado</StyledAprovado03span></div>
+              </StyledStatusBadge05>
+            </StyledRequestListItem05>
+            <StyledRequestListItem06>
+              <StyledIconCircle06>
+                <StyledRecycle06>
+                  <StyledVector46 />
+                </StyledRecycle06>
+              </StyledIconCircle06>
+              <StyledTextColumn06>
+                <StyledMARCOSCOSTA01><StyledMarcoscosta01span>MARCOS COSTA</StyledMarcoscosta01span></StyledMARCOSCOSTA01>
+                <StyledPapeloCarto8500g01><StyledPapelocarto8500g01span>Papelão / Cartão • 8500g</StyledPapelocarto8500g01span></StyledPapeloCarto8500g01>
+                <div><StyledOntem164501span>Ontem, 16:45</StyledOntem164501span></div>
+              </StyledTextColumn06>
+              <StyledStatusBadge06>
+                <div><StyledAprovado04span>Aprovado</StyledAprovado04span></div>
+              </StyledStatusBadge06>
+            </StyledRequestListItem06>
+            <StyledRequestListItem07>
+              <StyledIconCircle07>
+                <StyledRecycle07>
+                  <StyledVector47 />
+                </StyledRecycle07>
+              </StyledIconCircle07>
+              <StyledTextColumn07>
+                <StyledALBERTOMATEUS01><StyledAlbertomateus01span>ALBERTO MATEUS</StyledAlbertomateus01span></StyledALBERTOMATEUS01>
+                <StyledMetaisLatas4200g01><StyledMetaislatas4200g01span>Metais - Latas • 4200g</StyledMetaislatas4200g01span></StyledMetaisLatas4200g01>
+                <div><StyledOntem112001span>Ontem, 11:20</StyledOntem112001span></div>
+              </StyledTextColumn07>
+              <StyledStatusBadge07>
+                <div><StyledRejeitado01span>Rejeitado</StyledRejeitado01span></div>
+              </StyledStatusBadge07>
+            </StyledRequestListItem07>
+          </StyledRequestList01>
+        </StyledScreenBody05>
+      </StyledScreen7PainelAtualizado>
+      )}
+    </StyledFigmaCanvas>
+  );
+};
