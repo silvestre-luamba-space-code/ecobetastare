@@ -2,3 +2,6 @@ name = "ecobeta"
 main = "src/worker.ts"
 compatibility_date = "2026-08-04"
 compatibility_flags = ["nodejs_compat"]
+
+[alias]
+"iconv-lite" = "./src/shims/iconv-lite.cjs"
