@@ -21,18 +21,17 @@ Manager login requires an active `manager` or `admin` row in `public.users`
 with a scrypt-hashed access code. Account provisioning and the API's required
 database migration are documented in the shared API README.
 
-## Cloudflare Pages
+## Cloudflare Workers
 
-Deploy this portal as its own Cloudflare Pages project. Set the project root
-directory to `eco-beta-portal-do-manager`, the build command to `npm run build`,
-and the build output directory to `dist`. The checked-in `.env.production`
-sets `VITE_API_BASE_URL` to `https://ecobeta.silvestreluamba8.workers.dev/api`;
-Cloudflare Pages can use that value or override it with the same variable. Add
-this portal's deployed origin to the API's `CORS_ORIGINS`.
+Deploy from this directory with `npm run build` followed by
+`npx wrangler deploy`. The `wrangler.jsonc` config publishes `dist/` as static
+assets and enables SPA routing. The checked-in `.env.production` sets
+`VITE_API_BASE_URL` to `https://ecobeta.silvestreluamba8.workers.dev/api`.
+The Worker URL is
+`https://eco-beta-portal-do-manager.silvestreluamba8.workers.dev`; its origin
+is included in the API's `CORS_ORIGINS`.
 
-In the Pages project, open **Custom domains** > **Set up a domain** and add a
-domain such as `admin.example.com`. If the domain's DNS is managed by
-Cloudflare, Pages can configure the DNS record. Otherwise, add the CNAME record
-requested by Pages, pointing to the project's `<project>.pages.dev` hostname.
-The `public/_redirects` file provides the SPA fallback for direct visits to
-client-side routes. No `vercel.json` or `netlify.toml` is used.
+To use a custom domain, add it to this Worker under **Settings** >
+**Domains & Routes** in the Cloudflare dashboard. The Wrangler assets
+configuration supplies the SPA fallback for direct visits to client-side
+routes.

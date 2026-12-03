@@ -25,20 +25,21 @@ Run `npm run build`, then serve `dist/` from the web host. Set
 API's `CORS_ORIGINS` with the exact deployed portal origin. Supabase service
 credentials must remain server-side in the API environment.
 
-## Cloudflare Pages
+## Cloudflare Workers
 
-Deploy this portal as its own Cloudflare Pages project. Set the project root
-directory to `eco-beta-portal-do-participante`, the build command to
-`npm run build`, and the build output directory to `dist`. Set
-`VITE_API_BASE_URL` to the deployed API URL at build time and allow this
-portal's custom-domain origin in the API's `CORS_ORIGINS`.
+Deploy from this directory with `npm run build` followed by
+`npx wrangler deploy`. The `wrangler.toml` config publishes `dist/` as static
+assets and enables SPA routing. The checked-in `.env.production` sets
+`VITE_API_BASE_URL` to `https://ecobeta.silvestreluamba8.workers.dev`. This
+portal includes `/api` in its request paths, so do not append `/api` to this
+value. The Worker URL is
+`https://eco-beta-portal-do-participante.silvestreluamba8.workers.dev`; its
+origin is included in the API's `CORS_ORIGINS`.
 
-In the Pages project, open **Custom domains** > **Set up a domain** and add a
-domain such as `participant.example.com`. If the domain's DNS is managed by
-Cloudflare, Pages can configure the DNS record. Otherwise, add the CNAME record
-requested by Pages, pointing to the project's `<project>.pages.dev` hostname.
-The `public/_redirects` file provides the SPA fallback for direct visits to
-client-side routes. No `vercel.json` or `netlify.toml` is used.
+To use a custom domain, add it to this Worker under **Settings** >
+**Domains & Routes** in the Cloudflare dashboard. The Wrangler assets
+configuration supplies the SPA fallback for direct visits to client-side
+routes.
 
 ## Badge QR codes
 

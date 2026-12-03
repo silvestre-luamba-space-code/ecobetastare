@@ -34,6 +34,15 @@ For a deployed frontend, set `VITE_API_BASE_URL` to the public API base URL
 (including `/api`). Do not put admin passcodes or Supabase credentials in
 frontend environment variables.
 
+## Cloudflare Workers
+
+Deploy from this directory with `npm run build` followed by
+`npx wrangler deploy`. The `wrangler.toml` config publishes `dist/` as static
+assets and enables SPA routing. The checked-in `.env.production` sets
+`VITE_API_BASE_URL` to `https://ecobeta.silvestreluamba8.workers.dev/api`.
+The Worker URL is `https://eco-beta-net.silvestreluamba8.workers.dev`; its
+origin is included in the API's `CORS_ORIGINS`.
+
 The dashboard reads and writes the `manager` resources `users`, `agents`,
 `transactions`, `settings`, `notifications`, and `schedules`. Marketplace
 products and orders are managed through the dedicated authenticated routes,

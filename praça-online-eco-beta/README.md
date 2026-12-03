@@ -35,3 +35,13 @@ production.
 The storefront refreshes public catalog/settings/events, signed-in account
 data, and administrative orders/users every 30 seconds. This is polling, not a
 websocket subscription.
+
+## Cloudflare Workers
+
+Deploy from this directory with `npm run build` followed by
+`npx wrangler deploy`. The `wrangler.toml` config publishes `dist/` as static
+assets and enables SPA routing. The checked-in `.env.production` sets
+`VITE_API_BASE_URL` to `https://ecobeta.silvestreluamba8.workers.dev`; the
+storefront adds `/api` to its requests. The Worker URL is
+`https://praca-online-eco-beta.silvestreluamba8.workers.dev`; its origin is
+included in the API's `CORS_ORIGINS`.

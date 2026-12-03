@@ -31,13 +31,19 @@ Node.js entry point. In the Cloudflare dashboard, set the project's root
 directory to `api` and use `npm run deploy` as the deploy command. The
 `wrangler.toml` file identifies the Worker and enables the Node.js HTTP server
 compatibility required by Express.
+For the Worker bundle, Wrangler aliases `iconv-lite` to a small
+`TextDecoder`-based shim used by Express JSON body parsing. The shim supports
+the encodings available to the runtime's `TextDecoder`; the local Node.js
+server continues to use the full `iconv-lite` package.
 
 Before deploying, add `SUPABASE_URL`, `SUPABASE_SECRET_KEY`, and
 `MARKETPLACE_ADMIN_PASSCODE` as Worker secrets in **Settings → Variables and
-Secrets**. Set `CORS_ORIGINS` there to the comma-separated, exact production
-origins of the portals. Never copy secrets from a committed file or expose
-them in the frontend. Install dependencies from this directory with
-`npm install`; use `npm run typecheck` to check the API and Worker entry points.
+Secrets**. `CORS_ORIGINS` is configured as a Worker variable in `wrangler.toml`;
+keep it as a comma-separated list of exact portal origins and add any additional
+deployed portals before publishing. Do not include the API's own origin in this
+list. Never copy secrets from a committed file or expose them in the frontend.
+Install dependencies from this directory with `npm install`; use
+`npm run typecheck` to check the API and Worker entry points.
 
 ## API
 
