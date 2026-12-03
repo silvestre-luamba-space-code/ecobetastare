@@ -25,9 +25,10 @@ database migration are documented in the shared API README.
 
 Deploy this portal as its own Cloudflare Pages project. Set the project root
 directory to `eco-beta-portal-do-manager`, the build command to `npm run build`,
-and the build output directory to `dist`. Set `VITE_API_BASE_URL` to the
-deployed API URL at build time and allow this portal's custom-domain origin in
-the API's `CORS_ORIGINS`.
+and the build output directory to `dist`. The checked-in `.env.production`
+sets `VITE_API_BASE_URL` to `https://ecobeta.silvestreluamba8.workers.dev/api`;
+Cloudflare Pages can use that value or override it with the same variable. Add
+this portal's deployed origin to the API's `CORS_ORIGINS`.
 
 In the Pages project, open **Custom domains** > **Set up a domain** and add a
 domain such as `admin.example.com`. If the domain's DNS is managed by
