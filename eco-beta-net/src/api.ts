@@ -298,6 +298,21 @@ export async function markAllNetNotificationsRead(): Promise<void> {
   await client.post('/manager/notifications/read-all');
 }
 
+export async function getMarketplaceAdminStatus(): Promise<{ configured: boolean }> {
+  const response = await client.get<{ configured: boolean }>('/marketplace/admin-status');
+  return response.data;
+}
+
+export async function loginMarketplaceAdmin(
+  passcode: string,
+): Promise<{ token: string; name: string }> {
+  const response = await client.post<{
+    token: string;
+    user: { name: string };
+  }>('/marketplace/admin/login', { passcode });
+  return { token: response.data.token, name: response.data.user.name };
+}
+
 export async function listMarketplaceAdminProducts(token: string): Promise<MarketProduct[]> {
   const response = await client.get<{ products: MarketplaceApiProduct[] }>(
     '/marketplace/admin/catalog',
