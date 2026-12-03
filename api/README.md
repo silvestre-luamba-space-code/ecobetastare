@@ -24,6 +24,21 @@ the `manager` app require an authenticated Manager or Administrator session.
 Other generic CRUD resources still need app-specific authorization before
 public exposure.
 
+## Cloudflare Workers deployment
+
+The Worker entry point is `src/worker.ts`; `src/server.ts` remains the local
+Node.js entry point. In the Cloudflare dashboard, set the project's root
+directory to `api` and use `npm run deploy` as the deploy command. The
+`wrangler.toml` file identifies the Worker and enables the Node.js HTTP server
+compatibility required by Express.
+
+Before deploying, add `SUPABASE_URL`, `SUPABASE_SECRET_KEY`, and
+`MARKETPLACE_ADMIN_PASSCODE` as Worker secrets in **Settings → Variables and
+Secrets**. Set `CORS_ORIGINS` there to the comma-separated, exact production
+origins of the portals. Never copy secrets from a committed file or expose
+them in the frontend. Install dependencies from this directory with
+`npm install`; use `npm run typecheck` to check the API and Worker entry points.
+
 ## API
 
 `GET /api/v1` lists the supported app and resource names. Resources are scoped
