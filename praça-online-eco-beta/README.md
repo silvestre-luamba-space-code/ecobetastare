@@ -43,5 +43,5 @@ Deploy from this directory with `npm run build` followed by
 assets and enables SPA routing. The checked-in `.env.production` sets
 `VITE_API_BASE_URL` to `https://ecobeta.silvestreluamba8.workers.dev`; the
 storefront adds `/api` to its requests. The Worker URL is
-`https://praca-online-eco-beta.silvestreluamba8.workers.dev`; its origin is
-included in the API's `CORS_ORIGINS`.
+`https://market-online-eco-beta.silvestreluamba8.workers.dev`, and its origin
+must be allowed by the API's `CORS_ORIGINS`.

@@ -1,11 +1,17 @@
 import axios from 'axios';
 
-const apiBaseUrl =
-  import.meta.env.VITE_API_BASE_URL ||
-  (import.meta.env.DEV ? 'http://127.0.0.1:4000' : undefined);
+function resolveApiBaseUrl(): string {
+  const configured = (import.meta.env.VITE_API_BASE_URL || '')
+    .trim()
+    .replace(/\/+$/, '');
+  const baseUrl =
+    configured || (import.meta.env.DEV ? 'http://127.0.0.1:4000' : '');
 
-if (!apiBaseUrl) {
-  throw new Error('Configure VITE_API_BASE_URL before building for production.');
+  if (!baseUrl) {
+    throw new Error('Configure VITE_API_BASE_URL before building for production.');
+  }
+
+  return baseUrl.endsWith('/api') ? baseUrl : `${baseUrl}/api`;
 }
 
 export class HttpError extends Error {
@@ -18,7 +24,7 @@ export class HttpError extends Error {
 }
 
 const apiClient = axios.create({
-  baseURL: apiBaseUrl,
+  baseURL: resolveApiBaseUrl(),
   headers: { 'Content-Type': 'application/json' },
 });
 
@@ -32,7 +38,7 @@ export async function apiRequest<T>(
 ): Promise<T> {
   try {
     const response = await apiClient.request<T>({
-      url: path,
+      url: path.replace(/^\/api(?=\/|$)/, ''),
       method: options.method ?? 'GET',
       data: options.body,
       headers: options.token

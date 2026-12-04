@@ -31,8 +31,8 @@ Deploy from this directory with `npm run build` followed by
 `npx wrangler deploy`. The `wrangler.toml` config publishes `dist/` as static
 assets and enables SPA routing. The checked-in `.env.production` sets
 `VITE_API_BASE_URL` to `https://ecobeta.silvestreluamba8.workers.dev`. This
-portal includes `/api` in its request paths, so do not append `/api` to this
-value. The Worker URL is
+portal accepts the shared API origin with or without the `/api` suffix. The
+Worker URL is
 `https://eco-beta-portal-do-participante.silvestreluamba8.workers.dev`; its
 origin is included in the API's `CORS_ORIGINS`.
 

@@ -4,7 +4,7 @@ compatibility_date = "2026-08-04"
 compatibility_flags = ["nodejs_compat"]
 
 [vars]
-CORS_ORIGINS = "https://eco-beta-portal-do-manager.silvestreluamba8.workers.dev,https://eco-beta-portal-do-agente-stare-beach.silvestreluamba8.workers.dev,https://eco-beta-portal-do-participante.silvestreluamba8.workers.dev,https://eco-beta-net.silvestreluamba8.workers.dev,https://praca-online-eco-beta.silvestreluamba8.workers.dev"
+CORS_ORIGINS = "https://eco-beta-portal-do-manager.silvestreluamba8.workers.dev,https://eco-beta-portal-do-agente-stare-beach.silvestreluamba8.workers.dev,https://eco-beta-portal-do-participante.silvestreluamba8.workers.dev,https://eco-beta-net.silvestreluamba8.workers.dev,https://praca-online-eco-beta.silvestreluamba8.workers.dev,https://market-online-eco-beta.silvestreluamba8.workers.dev"
 
 [alias]
 "iconv-lite" = "./src/shims/iconv-lite.cjs"
