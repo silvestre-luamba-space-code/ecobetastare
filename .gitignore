@@ -4,3 +4,6 @@ dist/
 .env.local
 .wrangler/
 .dev.vars
+
+bun.lock
+bun.lockb
