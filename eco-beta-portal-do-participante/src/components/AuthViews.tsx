@@ -8,6 +8,7 @@ interface AuthViewsProps {
   onNavigate: (screen: AuthScreen) => void;
   onAuthenticated: (user: User, token: string, nextScreen?: AuthScreen) => void;
   userName?: string;
+  publicDataError?: string;
   onEnterPortal: () => void;
   events: EcoEvent[];
 }
@@ -17,6 +18,7 @@ export function AuthViews({
   onNavigate,
   onAuthenticated,
   userName,
+  publicDataError,
   onEnterPortal,
   events,
 }: AuthViewsProps) {
@@ -32,6 +34,14 @@ export function AuthViews({
   const [keepSignedIn, setKeepSignedIn] = useState(true);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
+  const publicDataErrorBanner = publicDataError ? (
+    <div
+      role="alert"
+      className="mb-6 rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-800"
+    >
+      {publicDataError}
+    </div>
+  ) : null;
 
   const handleLogin = async (e: FormEvent) => {
     e.preventDefault();
@@ -83,6 +93,7 @@ export function AuthViews({
     return (
       <div className="min-h-screen bg-[#F4F7F9] flex items-center justify-center p-4 sm:p-8">
         <div className="w-full max-w-md rounded-3xl bg-white p-8 sm:p-10 shadow-sm border border-slate-200 text-center">
+          {publicDataErrorBanner}
           <div className="mx-auto mb-6 flex h-20 w-20 items-center justify-center rounded-full bg-[#0097B2]/10 text-[#0097B2]">
             <CheckCircle2 className="h-11 w-11 text-[#059C6A]" />
           </div>
@@ -166,6 +177,7 @@ export function AuthViews({
         </header>
 
         <main className="flex-1 mx-auto w-full max-w-6xl px-6 py-10 lg:py-16">
+          {publicDataErrorBanner}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
             <div className="lg:col-span-6 flex flex-col justify-center">
               <p className="text-sm font-medium text-[#0097B2]">
@@ -303,6 +315,7 @@ export function AuthViews({
 
       <div className="flex-1 lg:col-span-7 bg-white rounded-t-3xl lg:rounded-none lg:rounded-l-3xl px-6 py-8 sm:p-12 flex items-center justify-center">
         <div className="w-full max-w-md">
+          {publicDataErrorBanner}
           {error && (
             <div
               role="alert"

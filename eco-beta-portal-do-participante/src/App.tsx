@@ -39,6 +39,10 @@ const EMPTY_SETTINGS: PlatformSettings = {
   pointsPerKg: {},
 };
 
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === 'object' && value !== null && !Array.isArray(value);
+}
+
 export default function App() {
   const [authScreen, setAuthScreen] = useState<AuthScreen>('landing');
   const [token, setToken] = useState<string | null>(null);
@@ -74,11 +78,27 @@ export default function App() {
           recentHistory: CommunityHistoryEntry[];
         }>('/api/ranking'),
       ]);
+
+      if (
+        !Array.isArray(eventsRes?.events) ||
+        !Array.isArray(eventsRes?.settings?.acceptedMaterials) ||
+        !isRecord(eventsRes?.settings?.materialLabels) ||
+        !isRecord(eventsRes?.settings?.pointsPerKg) ||
+        !Array.isArray(rewardsRes?.rewards) ||
+        !Array.isArray(rankingRes?.leaderboard) ||
+        !Array.isArray(rankingRes?.recentHistory)
+      ) {
+        throw new Error(
+          'A resposta da API não corresponde ao portal do participante. Verifique a configuração da API ECO BETA.'
+        );
+      }
+
       setEvents(eventsRes.events);
       setSettings(eventsRes.settings);
       setRewards(rewardsRes.rewards);
       setLeaderboard(rankingRes.leaderboard);
       setRecentHistory(rankingRes.recentHistory);
+      setDataError('');
     } catch (error) {
       setDataError(
         error instanceof Error ? error.message : 'Não foi possível carregar os dados.'
@@ -107,6 +127,16 @@ export default function App() {
             { token: authToken }
           ),
         ]);
+
+        if (
+          !Array.isArray(depRes?.deposits) ||
+          !Array.isArray(txRes?.transactions)
+        ) {
+          throw new Error(
+            'A API do participante devolveu depósitos ou transações num formato inválido.'
+          );
+        }
+
         setUser(meRes.user);
         setDeposits(depRes.deposits);
         setTransactions(txRes.transactions);
@@ -177,6 +207,7 @@ export default function App() {
         onNavigate={setAuthScreen}
         onAuthenticated={handleAuthenticated}
         userName={user?.name}
+        publicDataError={dataError}
         events={events}
         onEnterPortal={() => {
           setAuthScreen('landing');
