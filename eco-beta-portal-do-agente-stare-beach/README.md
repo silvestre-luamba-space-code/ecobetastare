@@ -9,7 +9,8 @@ not include a local mock server or seeded agent data.
 2. From this directory, install dependencies with `npm install`.
 3. Start the portal with `npm run dev`.
 4. Open the Vite URL shown in the terminal. The `/api` requests are proxied to
-   `http://127.0.0.1:4000`.
+   `http://127.0.0.1:4000`. Set `ECO_BETA_API_URL` before starting Vite if the
+   API runs at a different address.
 
 The API requires its server-side `SUPABASE_SECRET_KEY` in `api/.env`. Apply the
 latest [`api/schema.sql`](../api/schema.sql) to the Supabase project before

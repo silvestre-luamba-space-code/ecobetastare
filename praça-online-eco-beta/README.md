@@ -13,7 +13,8 @@ seeded product, order, user, or points data.
 3. Install storefront dependencies with `npm install`.
 4. Set `VITE_API_BASE_URL` to `/api` for same-origin requests (Vite proxies
    them to `http://127.0.0.1:4000` in development), or to the shared API origin
-   when it is hosted separately.
+   when it is hosted separately. Set `ECO_BETA_API_URL` before starting Vite to
+   use a different local API address.
 5. Start the frontend with `npm run dev`.
 
 The Supabase catalog and `bank_settings` row must be populated for
@@ -25,10 +26,10 @@ states, not replaced with sample data.
 
 Before building, set `VITE_API_BASE_URL` to the deployed shared API origin
 (for example `https://api.example.com`) or leave it empty when production
-routes `/api` through a same-origin reverse proxy. A `/api` suffix is removed
-from the configured base so requests use the API's `/api/...` endpoints only
-once. Configure the API's `CORS_ORIGINS` to include the production storefront
-origin when using a separate API host. Then run `npm run build` and serve
+routes `/api` through a same-origin reverse proxy. The client accepts the API
+origin with or without the `/api` suffix and appends the API path exactly once.
+Configure the API's `CORS_ORIGINS` to include the production storefront origin
+when using a separate API host. Then run `npm run build` and serve
 `dist/` with a static host. The Vite development proxy is not used in
 production.
 

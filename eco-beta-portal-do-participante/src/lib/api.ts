@@ -4,14 +4,8 @@ function resolveApiBaseUrl(): string {
   const configured = (import.meta.env.VITE_API_BASE_URL || '')
     .trim()
     .replace(/\/+$/, '');
-  const baseUrl =
-    configured || (import.meta.env.DEV ? 'http://127.0.0.1:4000' : '');
-
-  if (!baseUrl) {
-    throw new Error('Configure VITE_API_BASE_URL before building for production.');
-  }
-
-  return baseUrl.endsWith('/api') ? baseUrl : `${baseUrl}/api`;
+  if (!configured) return '/api';
+  return configured.endsWith('/api') ? configured : `${configured}/api`;
 }
 
 export class HttpError extends Error {

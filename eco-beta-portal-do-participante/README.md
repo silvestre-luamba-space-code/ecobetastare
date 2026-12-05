@@ -8,11 +8,11 @@ events, rankings, and wallet transactions are read from the shared API in
 
 1. Configure and start the shared API using its [README](../api/README.md).
 2. From this directory, install dependencies with `npm install`.
-3. Copy `.env.example` to `.env`. Set `VITE_API_BASE_URL` to the shared API
-   origin, for example `http://127.0.0.1:4000`.
+3. Start the portal with `npm run dev`. The Vite server proxies `/api` to
+   `http://127.0.0.1:4000`; set `ECO_BETA_API_URL` before starting Vite if the
+   API runs at a different address.
 4. Add the portal origin (usually `http://localhost:5173`) to the API's
    `CORS_ORIGINS` environment variable.
-5. Run `npm run dev`.
 
 The authenticated dashboard refreshes account data every 30 seconds and also
 refreshes it after write operations. Deposit QR codes are validated by the
@@ -21,8 +21,9 @@ Agent Portal; participants cannot credit their own points.
 ## Build and deployment
 
 Run `npm run build`, then serve `dist/` from the web host. Set
-`VITE_API_BASE_URL` to the deployed shared API URL at build time. Configure the
-API's `CORS_ORIGINS` with the exact deployed portal origin. Supabase service
+`VITE_API_BASE_URL` to the deployed shared API URL at build time when it is on a
+different origin; the value may include or omit `/api`. Configure the API's
+`CORS_ORIGINS` with the exact deployed portal origin. Supabase service
 credentials must remain server-side in the API environment.
 
 ## Cloudflare Workers

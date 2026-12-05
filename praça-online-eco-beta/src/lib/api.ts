@@ -11,15 +11,20 @@ import type {
   UserProfile,
 } from '../types.ts';
 
-const configuredApiBaseUrl = import.meta.env.VITE_API_BASE_URL?.trim();
-const apiBaseUrl = (
-  configuredApiBaseUrl || (import.meta.env.DEV ? 'http://127.0.0.1:4000' : '')
-)
-  .replace(/\/api\/?$/, '')
-  .replace(/\/$/, '');
+function resolveApiBaseUrl(): string {
+  const configured = (import.meta.env.VITE_API_BASE_URL || '')
+    .trim()
+    .replace(/\/+$/, '');
+  if (!configured) return '/api';
+  return configured.endsWith('/api') ? configured : `${configured}/api`;
+}
+
+function normalizeApiPath(path: string): string {
+  return path.replace(/^\/api(?=\/|$)/, '');
+}
 
 const client = axios.create({
-  baseURL: apiBaseUrl,
+  baseURL: resolveApiBaseUrl(),
   headers: { 'Content-Type': 'application/json' },
 });
 
@@ -30,7 +35,7 @@ async function request<T>(
 ): Promise<T> {
   try {
     const response = await client.request<T>({
-      url,
+      url: normalizeApiPath(url),
       method: options.method ?? 'GET',
       data: options.body,
       headers: token ? { Authorization: `Bearer ${token}` } : undefined,
@@ -122,8 +127,12 @@ export const api = {
     });
   },
 
-  getEvents(): Promise<{ events: EcoEvent[] }> {
-    return request('/api/events');
+  async getEvents(): Promise<{ events: EcoEvent[] }> {
+    const response = await request<{ events?: EcoEvent[] } | null>('/api/events');
+    if (!response || !Array.isArray(response.events)) {
+      throw new Error('A API ECO BETA devolveu uma lista de eventos inválida.');
+    }
+    return { events: response.events };
   },
 
   getMe(token: string): Promise<{ user: UserProfile; transactions: PointsTransaction[] }> {
@@ -149,8 +158,16 @@ export const api = {
     );
   },
 
-  getOrders(token: string): Promise<{ total: number; orders: Order[] }> {
-    return request('/api/marketplace/orders', {}, token);
+  async getOrders(token: string): Promise<{ total: number; orders: Order[] }> {
+    const response = await request<{ total: number; orders?: Order[] } | null>(
+      '/api/marketplace/orders',
+      {},
+      token,
+    );
+    if (!response || !Array.isArray(response.orders)) {
+      throw new Error('A API ECO BETA devolveu uma lista de pedidos inválida.');
+    }
+    return { ...response, orders: response.orders };
   },
 
   uploadOrderProof(
@@ -169,10 +186,13 @@ export const api = {
   },
 
   async fetchProofBlobUrl(token: string, proofId: string): Promise<{ url: string; mimeType: string }> {
-    const response = await client.get<Blob>(`/api/marketplace/proofs/${proofId}`, {
-      headers: { Authorization: `Bearer ${token}` },
-      responseType: 'blob',
-    });
+    const response = await client.get<Blob>(
+      normalizeApiPath(`/api/marketplace/proofs/${proofId}`),
+      {
+        headers: { Authorization: `Bearer ${token}` },
+        responseType: 'blob',
+      },
+    );
     const contentType = response.headers['content-type'];
     const mimeType = typeof contentType === 'string' ? contentType : 'application/octet-stream';
     const blob = response.data;
