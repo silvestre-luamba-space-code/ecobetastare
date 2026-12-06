@@ -74,6 +74,13 @@ async function request<T>(
   }
 }
 
+function requireArray<T>(value: T[] | undefined, resource: string): T[] {
+  if (!Array.isArray(value)) {
+    throw new Error(`A API ECO BETA devolveu uma lista inválida de ${resource}.`);
+  }
+  return value;
+}
+
 export const api = {
   login(phone: string, accessCode: string) {
     return request<{ token: string; agent: AgentProfile }>('/auth/login', {
@@ -97,10 +104,13 @@ export const api = {
   getSummary() {
     return request<AgentSummary>('/agent/me/summary');
   },
-  getRequests(status: string = 'all', q: string = '') {
-    return request<{ requests: DepositRequest[] }>('/agent/requests', {
+  async getRequests(status: string = 'all', q: string = '') {
+    const response = await request<{ requests?: DepositRequest[] }>('/agent/requests', {
       params: { status, q },
     });
+    return {
+      requests: requireArray(response?.requests, 'solicitações de depósito'),
+    };
   },
   createRequest(payload: {
     participantName: string;
@@ -164,8 +174,11 @@ export const api = {
       data: { depositId, reason },
     });
   },
-  getBagSales() {
-    return request<{ sales: BagSale[] }>('/agent/bags');
+  async getBagSales() {
+    const response = await request<{ sales?: BagSale[] }>('/agent/bags');
+    return {
+      sales: requireArray(response?.sales, 'vendas de sacolas'),
+    };
   },
   createBagSale(payload: {
     itemType: 'resma' | 'sacola' | 'passe';
@@ -178,8 +191,11 @@ export const api = {
       data: payload,
     });
   },
-  getSchedule() {
-    return request<{ items: ScheduleItem[] }>('/agent/schedule');
+  async getSchedule() {
+    const response = await request<{ items?: ScheduleItem[] }>('/agent/schedule');
+    return {
+      items: requireArray(response?.items, 'itens da agenda'),
+    };
   },
   updateScheduleItem(
     id: string,

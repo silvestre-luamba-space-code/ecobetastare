@@ -81,6 +81,9 @@ export default function App() {
 
       if (
         !Array.isArray(eventsRes?.events) ||
+        !eventsRes.events.every(
+          (event) => isRecord(event) && Array.isArray(event.schedule)
+        ) ||
         !Array.isArray(eventsRes?.settings?.acceptedMaterials) ||
         !isRecord(eventsRes?.settings?.materialLabels) ||
         !isRecord(eventsRes?.settings?.pointsPerKg) ||
@@ -129,11 +132,13 @@ export default function App() {
         ]);
 
         if (
+          !isRecord(meRes?.user) ||
+          !Array.isArray(meRes.user.addresses) ||
           !Array.isArray(depRes?.deposits) ||
           !Array.isArray(txRes?.transactions)
         ) {
           throw new Error(
-            'A API do participante devolveu depósitos ou transações num formato inválido.'
+            'A API do participante devolveu um perfil, depósitos ou transações num formato inválido.'
           );
         }
 

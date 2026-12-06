@@ -92,12 +92,34 @@ export const api = {
     return request('/api/participants/logout', { method: 'POST' }, token);
   },
 
-  getProducts(params?: { category?: string; search?: string }): Promise<{ total: number; products: Product[] }> {
+  async getProducts(params?: { category?: string; search?: string }): Promise<{
+    total: number;
+    products: Product[];
+  }> {
     const query = new URLSearchParams();
     if (params?.category && params.category !== 'Todos') query.set('category', params.category);
     if (params?.search?.trim()) query.set('search', params.search.trim());
     const qs = query.toString();
-    return request(`/api/marketplace/products${qs ? `?${qs}` : ''}`);
+    const response = await request<{ total?: number; products?: Product[] } | null>(
+      `/api/marketplace/products${qs ? `?${qs}` : ''}`,
+    );
+    if (
+      !response ||
+      typeof response.total !== 'number' ||
+      !Array.isArray(response.products) ||
+      !response.products.every((product) =>
+        product &&
+        typeof product === 'object' &&
+        Array.isArray(product.ingredients) &&
+        Array.isArray(product.allergens),
+      )
+    ) {
+      throw new Error('A API ECO BETA devolveu uma lista de produtos inválida.');
+    }
+    return {
+      total: response.total,
+      products: response.products,
+    };
   },
 
   registerParticipant(name: string, phone: string, accessCode: string): Promise<{

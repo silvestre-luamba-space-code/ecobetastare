@@ -106,6 +106,13 @@ interface MarketplaceApiOrder {
   createdAt: string;
 }
 
+function requireArray<T>(value: T[] | undefined, resource: string): T[] {
+  if (!Array.isArray(value)) {
+    throw new Error(`A API ECO BETA devolveu uma lista inválida de ${resource}.`);
+  }
+  return value;
+}
+
 function mapMarketplaceProduct(product: MarketplaceApiProduct): MarketProduct {
   return {
     id: product.id,
@@ -147,7 +154,9 @@ function mapMarketplaceOrder(order: MarketplaceApiOrder): ManualPaymentOrder {
     id: order.id,
     orderCode: order.orderCode,
     customerName: order.customerName,
-    itemsSummary: order.items.map((item) => `${item.quantity} × ${item.name}`).join(', '),
+    itemsSummary: requireArray(order.items, 'itens do pedido')
+      .map((item) => `${item.quantity} × ${item.name}`)
+      .join(', '),
     amountKz: Number(order.totals.moneyTotalKz ?? 0),
     pointsReserved: Number(order.totals.points ?? 0),
     timeAgo: new Date(order.createdAt).toLocaleString('pt-PT'),
@@ -185,7 +194,7 @@ export async function logoutNetAdmin(): Promise<void> {
 
 export async function listNetParticipants(): Promise<EcoUser[]> {
   const response = await client.get<{ users: EcoUser[] }>('/manager/participants');
-  return response.data.users;
+  return requireArray(response.data?.users, 'participantes');
 }
 
 export async function createNetParticipant(payload: {
@@ -214,7 +223,7 @@ export async function updateNetParticipant(
 
 export async function listNetAgents(): Promise<EcoAgent[]> {
   const response = await client.get<{ agents: EcoAgent[] }>('/manager/agents');
-  return response.data.agents;
+  return requireArray(response.data?.agents, 'agentes');
 }
 
 export async function createNetAgent(payload: {
@@ -243,7 +252,7 @@ export async function listNetAgentApplications(): Promise<AgentApplicationItem[]
   const response = await client.get<{ applications: AgentApplicationItem[] }>(
     '/manager/agent-applications',
   );
-  return response.data.applications;
+  return requireArray(response.data?.applications, 'candidaturas');
 }
 
 export async function reviewNetAgentApplication(
@@ -262,7 +271,7 @@ export async function listNetTransactions(): Promise<RecyclingTransaction[]> {
   const response = await client.get<{ transactions: RecyclingTransaction[] }>(
     '/manager/transactions',
   );
-  return response.data.transactions;
+  return requireArray(response.data?.transactions, 'transações');
 }
 
 export async function approveNetDeposit(depositId: string): Promise<void> {
@@ -290,14 +299,18 @@ export async function saveNetPlatformSettings(settings: SystemSettings): Promise
 
 export async function listNetEvents(): Promise<EventOverview[]> {
   const response = await client.get<{ events: EventOverview[] }>('/manager/events');
-  return response.data.events;
+  const events = requireArray(response.data?.events, 'eventos');
+  if (!events.every((event) => Array.isArray(event.schedule))) {
+    throw new Error('A API ECO BETA devolveu um cronograma de eventos inválido.');
+  }
+  return events;
 }
 
 export async function listNetNotifications(): Promise<NotificationItem[]> {
   const response = await client.get<{ notifications: NotificationItem[] }>(
     '/manager/notifications',
   );
-  return response.data.notifications;
+  return requireArray(response.data?.notifications, 'notificações');
 }
 
 export async function markNetNotificationRead(id: string): Promise<void> {
@@ -328,7 +341,8 @@ export async function listMarketplaceAdminProducts(token: string): Promise<Marke
     '/marketplace/admin/catalog',
     { headers: { Authorization: `Bearer ${token}` } },
   );
-  return response.data.products.map(mapMarketplaceProduct);
+  return requireArray(response.data?.products, 'produtos do marketplace')
+    .map(mapMarketplaceProduct);
 }
 
 export async function createMarketplaceProduct(
@@ -360,7 +374,7 @@ export async function listMarketplaceAdminOrders(token: string): Promise<ManualP
     '/marketplace/admin/orders',
     { headers: { Authorization: `Bearer ${token}` } },
   );
-  return response.data.orders
+  return requireArray(response.data?.orders, 'pedidos do marketplace')
     .filter((order) => order.paymentMethod === 'manual')
     .map(mapMarketplaceOrder);
 }
