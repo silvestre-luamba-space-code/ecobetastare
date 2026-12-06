@@ -11,10 +11,26 @@ import type {
   WasteReportResponse,
 } from '../types/portal';
 
+/**
+ * Chave usada apenas para guardar o token do utilizador no localStorage/sessionStorage.
+ * NÃO deve conter nenhum segredo real (token de API, password, etc.).
+ */
 const TOKEN_STORAGE_KEY = 'eco_beta_manager_token';
 
+/**
+ * URL base da API.
+ * - Em desenvolvimento local, o fallback aponta para o Worker em produção.
+ * - Em produção no Cloudflare Pages, define a variável de ambiente `VITE_API_URL`
+ *   (ex.: https://ecobeta.silvestreluamba8.workers.dev) em Settings → Environment variables.
+ */
+const API_BASE_URL = (
+  import.meta.env.VITE_API_URL || 'https://ecobeta.silvestreluamba8.workers.dev'
+)
+  .trim()
+  .replace(/\/$/, '');
+
 const http = axios.create({
-  baseURL: import.meta.env.VITE_API_BASE_URL || '/api',
+  baseURL: `${API_BASE_URL}/api`,
   headers: { 'Content-Type': 'application/json' },
 });
 

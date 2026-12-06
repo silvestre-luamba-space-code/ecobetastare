@@ -2,8 +2,9 @@ node_modules/
 dist/
 .env
 .env.local
+.env.prodution
+.env.example
 .wrangler/
 .dev.vars
-
 bun.lock
 bun.lockb

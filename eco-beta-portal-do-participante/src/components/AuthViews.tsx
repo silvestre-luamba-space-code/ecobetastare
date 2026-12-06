@@ -188,10 +188,10 @@ export function AuthViews({
                   : 'Programa de reciclagem ECO BETA'}
               </p>
               <h1 className="mt-3 font-display text-3xl sm:text-5xl font-extrabold tracking-tight text-[#121223] leading-[1.12] text-balance">
-                Portal do Participante ECO BETA
+                ECO BETA 
               </h1>
               <p className="mt-5 text-base leading-relaxed text-[#646982] max-w-xl">
-                A sua melhor experiência de reciclagem em Luanda começa aqui. Registe os
+                A sua melhor experiência de reciclagem em Luanda começa hoje. Registe os
                 seus resíduos, gere o código QR de validação, acumule pontos e troque por
                 levantamentos ATM ou produtos na Praça Online.
               </p>
@@ -291,10 +291,7 @@ export function AuthViews({
             <ArrowLeft className="h-5 w-5" />
           </button>
 
-          <div className="flex items-center gap-2 text-sm font-medium text-white/80">
-            <Recycle className="h-4 w-4 text-[#00BF63]" />
-            <span>ECO BETA Luanda</span>
-          </div>
+          
         </div>
 
         <div className="mt-8 lg:my-auto">
@@ -443,7 +440,7 @@ export function AuthViews({
               </button>
 
               <p className="pt-2 text-center text-sm text-[#646982]">
-                Já tem uma conta ECO?{' '}
+                Já tem uma conta ECO BETA?{' '}
                 <button
                   type="button"
                   onClick={() => {
@@ -528,7 +525,7 @@ export function AuthViews({
               </button>
 
               <p className="pt-2 text-center text-sm text-[#646982]">
-                Não tem uma conta ECO?{' '}
+                Não tem uma conta ECO BETA?{' '}
                 <button
                   type="button"
                   onClick={() => {

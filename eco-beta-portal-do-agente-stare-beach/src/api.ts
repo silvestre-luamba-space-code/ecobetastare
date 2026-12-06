@@ -11,34 +11,50 @@ interface ApiError {
   error?: string;
 }
 
-function resolveApiBaseUrl(): string {
-  const configured = (import.meta.env.VITE_API_BASE_URL || '')
-    .trim()
-    .replace(/\/+$/, '');
+/**
+ * Chave usada apenas para guardar o token do utilizador no localStorage/sessionStorage.
+ * NÃO deve conter nenhum segredo real (token de API, password, etc.).
+ */
+const TOKEN_STORAGE_KEY = 'eco_beta_agent_token';
 
-  if (!configured) return '/api';
-  return configured.endsWith('/api') ? configured : `${configured}/api`;
-}
+/**
+ * URL base da API.
+ * - Em desenvolvimento local, o fallback aponta para o Worker em produção.
+ * - Em produção no Cloudflare Pages, define a variável de ambiente `VITE_API_URL`
+ *   (ex.: https://ecobeta.silvestreluamba8.workers.dev) em Settings → Environment variables.
+ */
+const API_BASE_URL = (
+  import.meta.env.VITE_API_URL || 'https://ecobeta.silvestreluamba8.workers.dev'
+)
+  .trim()
+  .replace(/\/$/, '');
 
 const client = axios.create({
-  baseURL: resolveApiBaseUrl(),
+  baseURL: `${API_BASE_URL}/api`,
 });
 
-let inMemoryToken: string | null = null;
-
 client.interceptors.request.use((config) => {
-  if (inMemoryToken) {
-    config.headers.set('Authorization', `Bearer ${inMemoryToken}`);
+  const token = getStoredNetToken();
+  if (token && !config.headers.Authorization) {
+    config.headers.Authorization = `Bearer ${token}`;
   }
   return config;
 });
 
-export function setAuthToken(token: string | null): void {
-  inMemoryToken = token;
+export function getStoredNetToken(): string | null {
+  return localStorage.getItem(TOKEN_STORAGE_KEY) || sessionStorage.getItem(TOKEN_STORAGE_KEY);
 }
 
-export function getAuthToken(): string | null {
-  return inMemoryToken;
+export function setAuthToken(token: string, remember: boolean): void {
+  localStorage.removeItem(TOKEN_STORAGE_KEY);
+  sessionStorage.removeItem(TOKEN_STORAGE_KEY);
+  if (remember) localStorage.setItem(TOKEN_STORAGE_KEY, token);
+  else sessionStorage.setItem(TOKEN_STORAGE_KEY, token);
+}
+
+export function clearStoredNetToken(): void {
+  localStorage.removeItem(TOKEN_STORAGE_KEY);
+  sessionStorage.removeItem(TOKEN_STORAGE_KEY);
 }
 
 async function request<T>(

@@ -9,7 +9,7 @@ import { MarketplaceApiError, registerMarketplaceRoutes } from './marketplace-ro
 const app = express();
 const allowedOrigins = new Set(
   (process.env.CORS_ORIGINS ??
-    'http://localhost:3000,http://127.0.0.1:3000,http://localhost:5173,http://127.0.0.1:5173,http://localhost:4173,http://127.0.0.1:4173')
+    'http://localhost:3000,http://127.0.0.1:3000,http://localhost:5173,http://127.0.0.1:5173,http://localhost:4173,http://127.0.0.1:4173,https://eco-beta-net.silvestreluamba8.workers.dev,https://eco-beta-portal-do-participante.silvestreluamba8.workers.dev,https://eco-beta-portal-do-agente.silvestreluamba8.workers.dev,https://market-online-eco-beta.silvestreluamba8.workers.dev,')
     .split(',')
     .map((origin) => origin.trim())
     .filter(Boolean),

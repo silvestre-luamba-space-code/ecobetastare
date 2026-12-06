@@ -1,12 +1,16 @@
 import axios from 'axios';
 
-function resolveApiBaseUrl(): string {
-  const configured = (import.meta.env.VITE_API_BASE_URL || '')
-    .trim()
-    .replace(/\/+$/, '');
-  if (!configured) return '/api';
-  return configured.endsWith('/api') ? configured : `${configured}/api`;
-}
+/**
+ * URL base da API.
+ * - Em desenvolvimento local, o fallback aponta para o Worker em produção.
+ * - Em produção no Cloudflare Pages, define a variável de ambiente `VITE_API_URL`
+ *   (ex.: https://ecobeta.silvestreluamba8.workers.dev) em Settings → Environment variables.
+ */
+const API_BASE_URL = (
+  import.meta.env.VITE_API_URL || 'https://ecobeta.silvestreluamba8.workers.dev'
+)
+  .trim()
+  .replace(/\/$/, '');
 
 export class HttpError extends Error {
   status: number;
@@ -18,7 +22,7 @@ export class HttpError extends Error {
 }
 
 const apiClient = axios.create({
-  baseURL: resolveApiBaseUrl(),
+  baseURL: `${API_BASE_URL}/api`,
   headers: { 'Content-Type': 'application/json' },
 });
 
@@ -28,7 +32,7 @@ export async function apiRequest<T>(
     method?: string;
     token?: string | null;
     body?: unknown;
-  } = {}
+  } = {},
 ): Promise<T> {
   try {
     const response = await apiClient.request<T>({

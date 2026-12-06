@@ -189,7 +189,7 @@ export function AdminConsoleView({
           </h1>
           <p className="mt-2 text-sm text-[#687086] leading-relaxed">
             {adminStatus === 'unconfigured'
-              ? 'A administração ainda não está configurada. Defina MARKETPLACE_ADMIN_PASSCODE no ambiente seguro da API.'
+              ? 'A administração ainda não está configurada.'
               : 'Introduza a senha administrativa da ECO BETA para validar comprovativos de transferência e gerir pontos.'}
           </p>
 

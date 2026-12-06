@@ -60,7 +60,7 @@ export const AuthPortalModal: React.FC<AuthPortalModalProps> = ({
 
           <h1 className="text-2xl font-bold">Entrar no Backoffice</h1>
           <p className="text-sm text-white/75 mt-1">
-            Acesso reservado a contas de Administrador ou Gestor ECO BETA.
+            Acesso reservado a Administração da ECO BETA.
           </p>
         </div>
 
@@ -124,7 +124,7 @@ export const AuthPortalModal: React.FC<AuthPortalModalProps> = ({
               onChange={(e) => setRemember(e.target.checked)}
               className="w-4 h-4 rounded border-[#E3EBF2] accent-[#267773]"
             />
-            <span>Manter sessão iniciada neste navegador</span>
+            <span>Manter sessão permanente</span>
           </label>
 
           <button
@@ -145,9 +145,7 @@ export const AuthPortalModal: React.FC<AuthPortalModalProps> = ({
             )}
           </button>
 
-          <p className="text-[11px] text-center text-[#687086] pt-2 border-t border-[#ECF0F4]">
-            Provisione contas administrativas com <code className="font-mono">npm run provision:manager</code> na API.
-          </p>
+
         </form>
       </div>
     </div>
