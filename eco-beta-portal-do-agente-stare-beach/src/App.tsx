@@ -4,7 +4,7 @@
  */
 
 import { useState } from 'react';
-import { setAuthToken } from './api';
+import { clearStoredNetToken, setAuthToken } from './api';
 import { AgentPortal } from './components/AgentPortal';
 import { AuthFlow } from './components/AuthFlow';
 import type { AgentProfile } from './types';
@@ -13,12 +13,12 @@ export default function App() {
   const [agent, setAgent] = useState<AgentProfile | null>(null);
 
   const handleAuthenticated = (token: string, profile: AgentProfile) => {
-    setAuthToken(token);
+    setAuthToken(token, false);
     setAgent(profile);
   };
 
   const handleLogout = () => {
-    setAuthToken(null);
+    clearStoredNetToken();
     setAgent(null);
   };
 
