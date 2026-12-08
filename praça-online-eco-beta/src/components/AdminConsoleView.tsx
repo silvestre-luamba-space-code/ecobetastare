@@ -11,7 +11,7 @@ import {
 import { api } from '../lib/api.ts';
 import { formatBytes, formatDateTime, formatKz, formatPoints } from '../lib/format.ts';
 import { ProofPreviewModal } from './ProofPreviewModal.tsx';
-import type { Order, Product, UserProfile } from '../types.ts';
+import type { BankSettings, Order, Product, UserProfile } from '../types.ts';
 
 interface AdminConsoleViewProps {
   user: UserProfile | null;
@@ -35,7 +35,7 @@ export function AdminConsoleView({
   const [authError, setAuthError] = useState<string | null>(null);
   const [authLoading, setAuthLoading] = useState(false);
 
-  const [tab, setTab] = useState<'validations' | 'operations'>('validations');
+  const [tab, setTab] = useState<'validations' | 'operations' | 'settings'>('validations');
   const [filter, setFilter] = useState<'review' | 'all' | 'approved' | 'rejected'>('review');
   const [orders, setOrders] = useState<Order[]>([]);
   const [users, setUsers] = useState<UserProfile[]>([]);
@@ -50,6 +50,14 @@ export function AdminConsoleView({
   const [creditUserId, setCreditUserId] = useState('');
   const [creditAmount, setCreditAmount] = useState('');
   const [creditReason, setCreditReason] = useState('');
+  const [bankSettings, setBankSettings] = useState<BankSettings>({
+    bankName: 'Banco BAI',
+    beneficiary: '',
+    iban: '',
+    deliveryFeeKz: 50,
+    pickupLocation: 'A combinar após a encomenda',
+  });
+  const [savingSettings, setSavingSettings] = useState(false);
 
   const isAdmin = user?.role === 'admin' && Boolean(token);
 
@@ -73,13 +81,15 @@ export function AdminConsoleView({
 
     const refreshAdminData = async () => {
       try {
-        const [ordersRes, usersRes] = await Promise.all([
+        const [ordersRes, usersRes, settingsRes] = await Promise.all([
           api.getAdminOrders(token),
           api.getAdminUsers(token),
+          api.getAdminSettings(token),
         ]);
         if (!active) return;
         setOrders(ordersRes.orders);
         setUsers(usersRes.users);
+        if (settingsRes.settings) setBankSettings(settingsRes.settings);
       } catch (err) {
         if (!active) return;
         setActionError(err instanceof Error ? err.message : 'Erro ao carregar dados administrativos.');
@@ -157,6 +167,23 @@ export function AdminConsoleView({
       );
     } catch (err) {
       setActionError(err instanceof Error ? err.message : 'Erro ao creditar pontos.');
+    }
+  }
+
+  async function handleSaveSettings(e: FormEvent) {
+    e.preventDefault();
+    if (!token) return;
+    setActionError(null);
+    setActionMessage(null);
+    setSavingSettings(true);
+    try {
+      const result = await api.updateAdminSettings(token, bankSettings);
+      setBankSettings(result.settings);
+      setActionMessage('Dados bancários e informações de levantamento atualizados.');
+    } catch (err) {
+      setActionError(err instanceof Error ? err.message : 'Erro ao guardar as definições da loja.');
+    } finally {
+      setSavingSettings(false);
     }
   }
 
@@ -276,6 +303,17 @@ export function AdminConsoleView({
             }`}
           >
             Pontos e Stock
+          </button>
+          <button
+            type="button"
+            onClick={() => setTab('settings')}
+            className={`px-4 py-2 text-xs font-display font-bold rounded-lg transition-colors cursor-pointer whitespace-nowrap ${
+              tab === 'settings'
+                ? 'bg-white text-[#181C2E] shadow-sm'
+                : 'text-[#687086] hover:text-[#181C2E]'
+            }`}
+          >
+            Dados da loja
           </button>
         </div>
       </div>
@@ -460,7 +498,7 @@ export function AdminConsoleView({
             </div>
           )}
         </div>
-      ) : (
+      ) : tab === 'operations' ? (
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Credit Points Form */}
           <div className="lg:col-span-5 bg-[#F0F5FA] rounded-3xl p-6 space-y-4">
@@ -572,6 +610,97 @@ export function AdminConsoleView({
             </div>
           </div>
         </div>
+      ) : (
+        <form onSubmit={handleSaveSettings} className="max-w-3xl bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 space-y-5">
+          <div>
+            <h2 className="text-lg font-display font-bold text-[#181C2E]">
+              Pagamento e levantamento
+            </h2>
+            <p className="mt-1 text-sm text-[#687086]">
+              Estes dados serão apresentados aos clientes no checkout. O IBAN é guardado nas definições da API, não no código do portal.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label htmlFor="store-bank-name" className="block text-xs font-semibold text-[#32343E] mb-1">
+                Banco
+              </label>
+              <input
+                id="store-bank-name"
+                required
+                maxLength={120}
+                value={bankSettings.bankName}
+                onChange={(e) => setBankSettings((current) => ({ ...current, bankName: e.target.value }))}
+                className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 text-sm text-[#181C2E]"
+              />
+            </div>
+            <div>
+              <label htmlFor="store-beneficiary" className="block text-xs font-semibold text-[#32343E] mb-1">
+                Titular da conta
+              </label>
+              <input
+                id="store-beneficiary"
+                required
+                maxLength={160}
+                autoComplete="off"
+                value={bankSettings.beneficiary}
+                onChange={(e) => setBankSettings((current) => ({ ...current, beneficiary: e.target.value }))}
+                className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 text-sm text-[#181C2E]"
+              />
+            </div>
+            <div className="sm:col-span-2">
+              <label htmlFor="store-iban" className="block text-xs font-semibold text-[#32343E] mb-1">
+                IBAN
+              </label>
+              <input
+                id="store-iban"
+                required
+                maxLength={80}
+                autoComplete="off"
+                value={bankSettings.iban}
+                onChange={(e) => setBankSettings((current) => ({ ...current, iban: e.target.value }))}
+                className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 text-sm font-mono text-[#181C2E]"
+              />
+            </div>
+            <div>
+              <label htmlFor="store-delivery-fee" className="block text-xs font-semibold text-[#32343E] mb-1">
+                Taxa de entrega (Kz)
+              </label>
+              <input
+                id="store-delivery-fee"
+                type="number"
+                min={0}
+                step="any"
+                required
+                value={bankSettings.deliveryFeeKz}
+                onChange={(e) => setBankSettings((current) => ({ ...current, deliveryFeeKz: Number(e.target.value) }))}
+                className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 text-sm text-[#181C2E]"
+              />
+            </div>
+            <div>
+              <label htmlFor="store-pickup-location" className="block text-xs font-semibold text-[#32343E] mb-1">
+                Local de levantamento
+              </label>
+              <input
+                id="store-pickup-location"
+                required
+                maxLength={300}
+                value={bankSettings.pickupLocation}
+                onChange={(e) => setBankSettings((current) => ({ ...current, pickupLocation: e.target.value }))}
+                className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 text-sm text-[#181C2E]"
+              />
+            </div>
+          </div>
+
+          <button
+            type="submit"
+            disabled={savingSettings}
+            className="w-full sm:w-auto py-3 px-5 rounded-xl bg-[#181C2E] hover:bg-slate-800 disabled:opacity-60 text-white font-display font-bold text-sm transition-colors cursor-pointer"
+          >
+            {savingSettings ? 'A guardar...' : 'Guardar dados da loja'}
+          </button>
+        </form>
       )}
 
       {previewProof && token && (

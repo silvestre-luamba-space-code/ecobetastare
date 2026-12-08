@@ -170,6 +170,21 @@ export const api = {
     });
   },
 
+  getAdminSettings(token: string): Promise<{ settings: BankSettings | null }> {
+    return request('/api/marketplace/admin/settings', {}, token);
+  },
+
+  updateAdminSettings(token: string, settings: BankSettings): Promise<{ settings: BankSettings }> {
+    return request(
+      '/api/marketplace/admin/settings',
+      {
+        method: 'PUT',
+        body: settings,
+      },
+      token,
+    );
+  },
+
   async getEvents(): Promise<{ events: EcoEvent[] }> {
     const response = await request<{ events?: EcoEvent[] } | null>('/api/events');
     if (!response || !Array.isArray(response.events)) {
