@@ -25,23 +25,24 @@ browser localStorage or bundled sample datasets. Marketplace management uses
 the shared API's authenticated admin session and the same normalized catalog,
 payment review, and bank/pickup settings as Praça Online. Set
 `MARKETPLACE_ADMIN_PASSCODE` only in the API's secure environment and restart
-the API after changing it. The separate access/login modal for the manager
-dashboard remains a client-side flow because the shared API does not expose
-manager authentication routes.
+the API after changing it. Manager login and dashboard requests use the shared
+API's `/api/manager` endpoints.
 
 If the API runs on another address, set `ECO_BETA_API_URL` before starting Vite.
-For a deployed frontend, set `VITE_API_BASE_URL` to the public API base URL
-(including `/api`). Do not put admin passcodes or Supabase credentials in
-frontend environment variables.
+For a deployed frontend, set `VITE_API_URL` to the public API origin, with or
+without `/api` (for example, `https://ecobeta.silvestreluamba8.workers.dev`).
+Do not include literal quote characters in Cloudflare's environment-variable
+value. Do not put admin passcodes or Supabase credentials in frontend
+environment variables.
 
 ## Cloudflare Workers
 
 Deploy from this directory with `npm run build` followed by
 `npx wrangler deploy`. The `wrangler.toml` config publishes `dist/` as static
 assets and enables SPA routing. The checked-in `.env.production` sets
-`VITE_API_BASE_URL` to `https://ecobeta.silvestreluamba8.workers.dev/api`.
-The Worker URL is `https://eco-beta-net.silvestreluamba8.workers.dev`; its
-origin is included in the API's `CORS_ORIGINS`.
+`VITE_API_URL` to `https://ecobeta.silvestreluamba8.workers.dev`. The API
+Worker URL is `https://eco-beta-net.silvestreluamba8.workers.dev`; its origin
+is included in the API's `CORS_ORIGINS`.
 
 The dashboard reads and writes the `manager` resources `users`, `agents`,
 `transactions`, `settings`, `notifications`, and `schedules`. Marketplace

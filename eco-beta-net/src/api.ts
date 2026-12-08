@@ -25,11 +25,14 @@ const TOKEN_STORAGE_KEY = 'eco_beta_net_token';
  * - Em produção no Cloudflare Pages, define a variável de ambiente `VITE_API_URL`
  *   (ex.: https://ecobeta.silvestreluamba8.workers.dev) em Settings → Environment variables.
  */
-const API_BASE_URL = (
+const configuredApiUrl = (
   import.meta.env.VITE_API_URL || 'https://ecobeta.silvestreluamba8.workers.dev'
 )
   .trim()
-  .replace(/\/$/, '');
+  .replace(/^(['"])(.*)\1$/, '$2')
+  .trim()
+  .replace(/\/+$/, '');
+const API_BASE_URL = configuredApiUrl.replace(/\/api$/i, '');
 
 const client = axios.create({ baseURL: `${API_BASE_URL}/api` });
 
