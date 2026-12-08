@@ -21,6 +21,7 @@ const API_BASE_URL = (
   import.meta.env.VITE_API_URL || 'https://ecobeta.silvestreluamba8.workers.dev'
 )
   .trim()
+  .replace(/^(['"])(.*)\1$/, '$2')
   .replace(/\/$/, '');
 
 function normalizeApiPath(path: string): string {
