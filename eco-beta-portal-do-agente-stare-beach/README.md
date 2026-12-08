@@ -29,8 +29,9 @@ assets and enables SPA routing. The checked-in `.env.production` sets
 `VITE_API_BASE_URL` to `https://ecobeta.silvestreluamba8.workers.dev/api`.
 The API client also accepts the API origin without the `/api` suffix.
 The Worker URL is
-`https://eco-beta-portal-do-agente-stare-beach.silvestreluamba8.workers.dev`;
-its origin is included in the API's `CORS_ORIGINS`.
+`https://eco-beta-portal-do-agente-stare-beach.silvestreluamba8.workers.dev`.
+Both this origin and `https://eco-beta-portal-do-agente.silvestreluamba8.workers.dev`
+are included in the API's `CORS_ORIGINS`.
 
 To use a custom domain, add it to this Worker under **Settings** >
 **Domains & Routes** in the Cloudflare dashboard. The Wrangler assets
