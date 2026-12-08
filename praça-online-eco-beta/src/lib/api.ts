@@ -27,6 +27,19 @@ function normalizeApiPath(path: string): string {
   return path.replace(/^\/api(?=\/|$)/, '');
 }
 
+function isBankSettings(value: unknown): value is BankSettings {
+  if (!value || typeof value !== 'object') return false;
+  const settings = value as Record<string, unknown>;
+  return (
+    typeof settings.bankName === 'string' &&
+    typeof settings.beneficiary === 'string' &&
+    typeof settings.iban === 'string' &&
+    typeof settings.deliveryFeeKz === 'number' &&
+    Number.isFinite(settings.deliveryFeeKz) &&
+    typeof settings.pickupLocation === 'string'
+  );
+}
+
 const client = axios.create({
   baseURL: `${API_BASE_URL}/api`,
   headers: { 'Content-Type': 'application/json' },
@@ -84,8 +97,12 @@ function mapParticipant(user: ParticipantAccount): UserProfile {
 }
 
 export const api = {
-  getSettings(): Promise<{ settings: BankSettings }> {
-    return request('/api/marketplace/settings');
+  async getSettings(): Promise<{ settings: BankSettings }> {
+    const response = await request<{ settings?: unknown } | null>('/api/marketplace/settings');
+    if (!response || !isBankSettings(response.settings)) {
+      throw new Error('A API ECO BETA devolveu definições da loja inválidas.');
+    }
+    return { settings: response.settings };
   },
 
   logoutParticipant(token: string): Promise<void> {
